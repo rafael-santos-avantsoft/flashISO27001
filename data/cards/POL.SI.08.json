@@ -1,0 +1,471 @@
+{
+  "doc": "POL.SI.08",
+  "title": "Política de Senhas",
+  "file": "POL.SI.08 - Política de Senhas.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações",
+  "cards": [
+    {
+      "id": "POL.SI.08-001",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "POL.SI.08 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é a classificação da POL.SI.08 – Política de Senhas?",
+      "a": "Interno.",
+      "choices": ["Público.", "Restrito.", "Confidencial."],
+      "tf": { "s": "A Política de Senhas (POL.SI.08) está na versão 1.0, de 16/12/2026.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-002",
+      "section": "Histórico de Alterações",
+      "page": 1,
+      "quote": "troca periódica somente nos sistemas sem MFA, a cada 12 meses (10)",
+      "q": "Segundo o histórico da versão 1.0, em quais sistemas passou a se aplicar a troca periódica de senhas?",
+      "a": "Somente nos sistemas sem MFA, a cada 12 meses.",
+      "choices": ["Em todos os sistemas, a cada 90 dias.", "Somente nos sistemas com MFA, a cada 6 meses.", "Em todos os sistemas, a cada 12 meses."]
+    },
+    {
+      "id": "POL.SI.08-003",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "A finalidade deste documento é estabelecer as regras para o gerenciamento e o uso seguro de senhas na AvantSoft Soluções de Tecnologia Ltda., de forma a proteger o acesso a sistemas, plataformas, ambientes de desenvolvimento e demais recursos tecnológicos utilizados pela organização.",
+      "q": "Qual é a finalidade da Política de Senhas?",
+      "a": "Estabelecer regras para o gerenciamento e o uso seguro de senhas, protegendo o acesso a sistemas, plataformas, ambientes de desenvolvimento e demais recursos tecnológicos.",
+      "tf": { "s": "A Política de Senhas visa proteger o acesso a sistemas, plataformas e ambientes de desenvolvimento da AvantSoft.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-004",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "abrangendo todos os locais de trabalho (inclusive o modelo 100% remoto) e todos os sistemas e ferramentas em nuvem utilizados na organização.",
+      "q": "A Política de Senhas abrange o trabalho remoto?",
+      "a": "Sim, abrange todos os locais de trabalho, inclusive o modelo 100% remoto, e todos os sistemas e ferramentas em nuvem.",
+      "tf": { "s": "A Política de Senhas não se aplica ao trabalho 100% remoto.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-005",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "Os usuários deste documento são todos os colaboradores, estagiários e prestadores de serviço da AvantSoft que utilizam credenciais de acesso a qualquer sistema, plataforma, repositório, ferramenta de colaboração ou ambiente de desenvolvimento no escopo do SGSI.",
+      "q": "Quem são os usuários da Política de Senhas?",
+      "a": "Todos os colaboradores, estagiários e prestadores de serviço que utilizam credenciais de acesso no escopo do SGSI.",
+      "choices": ["Apenas a equipe de TI.", "Apenas colaboradores CLT.", "Apenas administradores de sistemas."]
+    },
+    {
+      "id": "POL.SI.08-006",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "Norma ISO/IEC 27001:2022, controle A.5.17 – Informações de autenticação",
+      "q": "Qual controle da ISO/IEC 27001:2022 é referenciado pela Política de Senhas?",
+      "a": "A.5.17 – Informações de autenticação.",
+      "choices": ["A.8.5 – Autenticação segura.", "A.5.15 – Controle de acesso.", "A.8.1 – Dispositivos de usuário final."],
+      "cloze": { "text": "Norma ISO/IEC 27001:2022, controle ___ – Informações de autenticação.", "a": "A.5.17" }
+    },
+    {
+      "id": "POL.SI.08-007",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "POL.SI.03 – Política de Classificação e Transferência de Informações",
+      "q": "Qual é o título da POL.SI.03, referenciada pela Política de Senhas?",
+      "a": "Política de Classificação e Transferência de Informações.",
+      "choices": ["Política de Uso Aceitável de Ativos.", "Política de Privacidade.", "Política de Controle de Acesso."]
+    },
+    {
+      "id": "POL.SI.08-008",
+      "section": "3. Definições sobre Senhas",
+      "page": 3,
+      "quote": "Senhas de Uso Pessoal: credenciais individuais de cada colaborador para acesso a qualquer sistema, plataforma ou aplicação.",
+      "q": "Quais são os três tipos de senhas reconhecidos na Política de Senhas?",
+      "a": "Senhas de Uso Pessoal, Senhas de Uso Compartilhado Interno e Senhas Compartilhadas com Clientes.",
+      "tf": { "s": "A lista de tipos de senhas da Política de Senhas é exaustiva e não pode ser complementada.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-009",
+      "section": "3. Definições sobre Senhas",
+      "page": 4,
+      "quote": "Senhas de Uso Compartilhado Interno: credenciais utilizadas por mais de um colaborador da AvantSoft para acesso a ambientes ou ferramentas em que não é possível a criação de contas individuais. Seu uso deve ser formalmente autorizado pelo Diretor de Operações, e as credenciais ficam em cofre do gerenciador de senhas homologado.",
+      "q": "Quem autoriza formalmente o uso de Senhas de Uso Compartilhado Interno?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O gestor do projeto.", "A Responsável de RH."],
+      "tf": { "s": "As Senhas de Uso Compartilhado Interno ficam em cofre do gerenciador de senhas homologado.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-010",
+      "section": "3. Definições sobre Senhas",
+      "page": 4,
+      "quote": "Senhas Compartilhadas com Clientes: credenciais necessárias para atividades executadas em ambientes do cliente, quando este não disponibiliza acesso individual. Devem ser compartilhadas exclusivamente pelo gerenciador de senhas homologado.",
+      "q": "Como devem ser compartilhadas as Senhas Compartilhadas com Clientes?",
+      "a": "Exclusivamente pelo gerenciador de senhas homologado.",
+      "choices": ["Por e-mail criptografado.", "Por mensagem no Slack.", "Em planilha protegida por senha."]
+    },
+    {
+      "id": "POL.SI.08-011",
+      "section": "3. Definições sobre Senhas",
+      "page": 4,
+      "quote": "credenciais de acesso a sistemas e ambientes como Restrita e credenciais de administração de ambientes de produção como Confidencial.",
+      "q": "Como são classificadas as credenciais de administração de ambientes de produção, conforme a POL.SI.03?",
+      "a": "Confidencial.",
+      "choices": ["Restrita.", "Interno.", "Público."],
+      "tf": { "s": "Credenciais de acesso a sistemas e ambientes são classificadas como Restrita.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-012",
+      "section": "3. Definições sobre Senhas",
+      "page": 4,
+      "quote": "credenciais de acesso a sistemas e ambientes como Restrita",
+      "q": "Como são classificadas as credenciais de acesso a sistemas e ambientes (não de administração de produção)?",
+      "a": "Restrita.",
+      "choices": ["Confidencial.", "Interno.", "Público."],
+      "cloze": { "text": "As senhas são classificadas conforme a POL.SI.03: credenciais de acesso a sistemas e ambientes como ___.", "a": "Restrita" }
+    },
+    {
+      "id": "POL.SI.08-013",
+      "section": "4. Obrigações do Usuário",
+      "page": 4,
+      "quote": "As senhas são pessoais e intransferíveis e não devem ser divulgadas a nenhuma outra pessoa, incluindo gestores, colegas e administradores de sistemas.",
+      "q": "Um colaborador pode divulgar sua senha ao seu gestor?",
+      "a": "Não. As senhas são pessoais e intransferíveis, inclusive em relação a gestores, colegas e administradores.",
+      "tf": { "s": "As senhas podem ser divulgadas aos administradores de sistemas quando solicitado.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-014",
+      "section": "4. Obrigações do Usuário",
+      "page": 4,
+      "quote": "As senhas não devem ser anotadas em papel, post-its, arquivos de texto simples ou qualquer meio não seguro, a menos que sob método de proteção previamente aprovado pelo Diretor de Operações.",
+      "q": "Quem pode aprovar previamente um método de proteção para anotar senhas fora de meio seguro?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O gestor imediato.", "O próprio usuário."]
+    },
+    {
+      "id": "POL.SI.08-015",
+      "section": "4. Obrigações do Usuário",
+      "page": 4,
+      "quote": "Senhas não devem ser enviadas por e-mail, mensagens ou arquivos, em nenhum canal, interno ou com cliente. Quando for necessário compartilhar uma senha, usa-se o gerenciador de senhas homologado, conforme a POL.SI.03.",
+      "q": "Qual é o meio correto para compartilhar uma senha quando necessário?",
+      "a": "O gerenciador de senhas homologado.",
+      "choices": ["E-mail interno.", "Mensagem direta no chat corporativo.", "Arquivo compactado com senha."],
+      "tf": { "s": "Senhas podem ser enviadas por e-mail desde que seja um canal interno.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-016",
+      "section": "4. Obrigações do Usuário",
+      "page": 4,
+      "quote": "Ao menor sinal de comprometimento de uma senha, o colaborador deve alterá-la imediatamente e relatar o ocorrido pelo e-mail seguranca@avantsoft.com.br, conforme o PRC.SI.03.",
+      "q": "O que o colaborador deve fazer ao menor sinal de comprometimento de uma senha?",
+      "a": "Alterá-la imediatamente e relatar pelo e-mail seguranca@avantsoft.com.br, conforme o PRC.SI.03.",
+      "choices": ["Aguardar a próxima troca periódica.", "Avisar apenas o gestor imediato.", "Abrir chamado e aguardar o TI trocar a senha."],
+      "cloze": { "text": "Ao menor sinal de comprometimento, o colaborador deve alterá-la imediatamente e relatar pelo e-mail ___.", "a": "seguranca@avantsoft.com.br" }
+    },
+    {
+      "id": "POL.SI.08-017",
+      "section": "4. Obrigações do Usuário",
+      "page": 4,
+      "quote": "Senhas utilizadas para fins pessoais não devem ser reutilizadas para acesso a sistemas da AvantSoft ou de clientes.",
+      "q": "Uma senha usada para fins pessoais pode ser reutilizada em sistemas da AvantSoft?",
+      "a": "Não.",
+      "tf": { "s": "As senhas devem ser alteradas no primeiro acesso ao sistema quando uma senha temporária for fornecida.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-018",
+      "section": "4. Obrigações do Usuário",
+      "page": 5,
+      "quote": "Não é permitido armazenar senhas em sistemas de entrada automatizada (ex.: macros, scripts) nem em navegadores ou gerenciadores de senhas não homologados (seção 8).",
+      "q": "É permitido salvar senhas corporativas no navegador?",
+      "a": "Não. É proibido armazenar senhas em navegadores, macros, scripts ou gerenciadores não homologados.",
+      "tf": { "s": "É permitido armazenar senhas em scripts de entrada automatizada se o repositório for privado.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-019",
+      "section": "5. Requisitos de Complexidade das Senhas",
+      "page": 5,
+      "quote": "Comprimento mínimo de doze (12) caracteres.",
+      "q": "Qual é o comprimento mínimo de uma senha na AvantSoft?",
+      "a": "12 caracteres.",
+      "choices": ["8 caracteres.", "10 caracteres.", "16 caracteres."],
+      "tf": { "s": "As senhas devem ter no mínimo 8 caracteres.", "v": false },
+      "cloze": { "text": "As senhas devem ter comprimento mínimo de ___ caracteres.", "a": "12" }
+    },
+    {
+      "id": "POL.SI.08-020",
+      "section": "5. Requisitos de Complexidade das Senhas",
+      "page": 5,
+      "quote": "Ao menos um caractere numérico (0–9). Ao menos uma letra maiúscula e uma letra minúscula. Ao menos um caractere especial (ex.: !, @, #, $, %, &, *).",
+      "q": "Quais tipos de caracteres uma senha deve conter obrigatoriamente?",
+      "a": "Ao menos um número, uma letra maiúscula, uma letra minúscula e um caractere especial.",
+      "tf": { "s": "A senha deve conter ao menos um caractere especial, como !, @ ou #.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-021",
+      "section": "5. Requisitos de Complexidade das Senhas",
+      "page": 5,
+      "quote": "Não deve conter palavras de dicionário, jargões, dialetos ou sequências óbvias (ex.: \"123456\", \"abcdef\", \"senha\"). Não deve ser baseada em dados pessoais do usuário (ex.: nome, data de nascimento, CPF, nome de familiar).",
+      "q": "Uma senha pode conter a data de nascimento do usuário?",
+      "a": "Não. A senha não deve ser baseada em dados pessoais (nome, data de nascimento, CPF, nome de familiar).",
+      "tf": { "s": "Senhas com sequências óbvias como \"123456\" são permitidas se tiverem 12 caracteres.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-022",
+      "section": "5. Requisitos de Complexidade das Senhas",
+      "page": 5,
+      "quote": "As últimas três (3) senhas utilizadas não devem ser reutilizadas.",
+      "q": "Quantas das últimas senhas utilizadas não podem ser reutilizadas?",
+      "a": "As últimas 3.",
+      "choices": ["As últimas 5.", "As últimas 10.", "Apenas a última."],
+      "tf": { "s": "As últimas cinco senhas utilizadas não devem ser reutilizadas.", "v": false },
+      "cloze": { "text": "As últimas ___ senhas utilizadas não devem ser reutilizadas.", "a": "três (3)" }
+    },
+    {
+      "id": "POL.SI.08-023",
+      "section": "5. Requisitos de Complexidade das Senhas",
+      "page": 5,
+      "quote": "Quando os sistemas permitirem, as regras acima devem ser aplicadas de forma automatizada, impedindo o cadastro de senhas que não atendam aos critérios definidos.",
+      "q": "Quando os sistemas permitirem, como as regras de complexidade devem ser aplicadas?",
+      "a": "De forma automatizada, impedindo o cadastro de senhas fora dos critérios.",
+      "tf": { "s": "Quando os sistemas permitirem, as regras de complexidade devem ser aplicadas de forma automatizada.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-024",
+      "section": "6. Gerenciamento de Senhas",
+      "page": 5,
+      "quote": "Cada colaborador deve utilizar exclusivamente seu próprio identificador de usuário (login), sem compartilhamento de contas.",
+      "q": "É permitido compartilhar um login de usuário entre colaboradores?",
+      "a": "Não. Cada colaborador deve usar exclusivamente seu próprio identificador (login).",
+      "tf": { "s": "Cada colaborador deve utilizar exclusivamente seu próprio identificador de usuário, sem compartilhamento de contas.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-025",
+      "section": "6. Gerenciamento de Senhas",
+      "page": 5,
+      "quote": "Sempre que possível as senhas temporárias fornecidas no primeiro acesso devem ser únicas, atender aos requisitos de complexidade descritos na seção 5 e ser comunicadas ao usuário por canal seguro com criptografia, após verificação de identidade.",
+      "q": "Como devem ser comunicadas as senhas temporárias de primeiro acesso?",
+      "a": "Por canal seguro com criptografia, após verificação de identidade.",
+      "choices": ["Por e-mail comum, logo após a contratação.", "Verbalmente, pelo gestor.", "Por SMS, sem verificação."],
+      "cloze": { "text": "As senhas temporárias devem ser comunicadas ao usuário por canal seguro com criptografia, após verificação de ___.", "a": "identidade" }
+    },
+    {
+      "id": "POL.SI.08-026",
+      "section": "6. Gerenciamento de Senhas",
+      "page": 5,
+      "quote": "Senhas padrão de fábrica (default) de equipamentos, sistemas ou softwares devem ser obrigatoriamente alteradas durante a instalação ou primeira configuração.",
+      "q": "Quando as senhas padrão de fábrica (default) devem ser alteradas?",
+      "a": "Durante a instalação ou primeira configuração.",
+      "choices": ["Em até 30 dias após a instalação.", "Na primeira troca periódica.", "Somente se houver incidente."],
+      "tf": { "s": "As senhas não devem ser exibidas em texto visível durante a digitação nos sistemas.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-027",
+      "section": "7. Autenticação Multifator (MFA)",
+      "page": 6,
+      "quote": "A AvantSoft determina que o uso de Autenticação Multifator (MFA) é obrigatório sempre que a plataforma ou sistema permitir.",
+      "q": "Quando o uso de MFA é obrigatório na AvantSoft?",
+      "a": "Sempre que a plataforma ou sistema permitir.",
+      "choices": ["Apenas em sistemas de produção.", "Apenas para administradores.", "Apenas em acessos fora da rede corporativa."],
+      "tf": { "s": "O MFA é obrigatório apenas para contas de administração.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-028",
+      "section": "7. Autenticação Multifator (MFA)",
+      "page": 6,
+      "quote": "O MFA consiste na combinação de dois ou mais fatores de verificação distintos, como: Senha + aplicativo autenticador (ex.: Google Authenticator, Microsoft Authenticator); Senha + token físico ou digital; Senha + biometria; Senha + certificado digital.",
+      "q": "Cite exemplos de combinações de MFA aceitas pela Política de Senhas.",
+      "a": "Senha + aplicativo autenticador; senha + token físico ou digital; senha + biometria; senha + certificado digital.",
+      "cloze": { "text": "O MFA consiste na combinação de ___ ou mais fatores de verificação distintos.", "a": "dois" }
+    },
+    {
+      "id": "POL.SI.08-029",
+      "section": "7. Autenticação Multifator (MFA)",
+      "page": 6,
+      "quote": "O login pela conta Google corporativa, que tem verificação em duas etapas obrigatória, atende a este requisito.",
+      "q": "O login pela conta Google corporativa atende ao requisito de MFA?",
+      "a": "Sim, pois tem verificação em duas etapas obrigatória.",
+      "tf": { "s": "O login pela conta Google corporativa atende ao requisito de MFA por ter verificação em duas etapas obrigatória.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-030",
+      "section": "7. Autenticação Multifator (MFA)",
+      "page": 6,
+      "quote": "O Diretor de Operações avalia os sistemas utilizados pela AvantSoft ao menos uma vez por ano, identifica aqueles que suportam MFA e providencia sua ativação. A avaliação fica registrada no FOR.SI.03 – Inventário de Ativos.",
+      "q": "Com que frequência o Diretor de Operações avalia quais sistemas suportam MFA?",
+      "a": "Ao menos uma vez por ano.",
+      "choices": ["Ao menos uma vez por trimestre.", "Ao menos uma vez por semestre.", "A cada dois anos."],
+      "tf": { "s": "A avaliação de MFA dos sistemas fica registrada no sistema de chamados.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-031",
+      "section": "7. Autenticação Multifator (MFA)",
+      "page": 6,
+      "quote": "Qualquer exceção ao uso de MFA deve ser justificada e aprovada pelo Diretor de Operações, com registro no mesmo inventário.",
+      "q": "Quem aprova exceções ao uso de MFA e onde elas são registradas?",
+      "a": "O Diretor de Operações; registro no FOR.SI.03 – Inventário de Ativos.",
+      "choices": ["O CTO; registro no sistema de chamados.", "A Alta Direção; registro em ata.", "O gestor do projeto; registro no Jira."]
+    },
+    {
+      "id": "POL.SI.08-032",
+      "section": "8. Sistema de Gerenciamento de Senhas",
+      "page": 6,
+      "quote": "A AvantSoft autoriza o uso de gerenciadores de senhas para armazenamento seguro de credenciais, desde que as ferramentas utilizadas sejam previamente aprovadas pelo Diretor de Operações, após análise de riscos associados.",
+      "q": "Quem aprova os gerenciadores de senhas e com base em quê?",
+      "a": "O Diretor de Operações, após análise de riscos associados.",
+      "choices": ["O CTO, após teste técnico.", "Cada colaborador, conforme preferência.", "A Responsável de RH, após treinamento."],
+      "tf": { "s": "Os gerenciadores de senhas devem ser aprovados previamente pelo Diretor de Operações após análise de riscos.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-033",
+      "section": "8. Sistema de Gerenciamento de Senhas",
+      "page": 6,
+      "quote": "Os gerenciadores de senhas aprovados devem oferecer, no mínimo: criptografia forte dos dados armazenados, proteção por senha mestra ou MFA, e mecanismos de backup seguro dos cofres de senhas.",
+      "q": "Quais requisitos mínimos um gerenciador de senhas aprovado deve oferecer?",
+      "a": "Criptografia forte, proteção por senha mestra ou MFA, e backup seguro dos cofres.",
+      "tf": { "s": "Um gerenciador de senhas aprovado deve oferecer mecanismos de backup seguro dos cofres de senhas.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-034",
+      "section": "8. Sistema de Gerenciamento de Senhas",
+      "page": 6,
+      "quote": "A relação de ferramentas homologadas é mantida pelo Diretor de Operações no FOR.SI.03 – Inventário de Ativos, com os tipos de dispositivo em que cada uma pode ser usada.",
+      "q": "Onde é mantida a relação de gerenciadores de senhas homologados?",
+      "a": "No FOR.SI.03 – Inventário de Ativos.",
+      "choices": ["No DOC.SI.01 – Manual de Gestão do SGSI.", "No sistema de chamados.", "Na POL.SI.05."],
+      "cloze": { "text": "A relação de ferramentas homologadas é mantida pelo Diretor de Operações no ___ – Inventário de Ativos.", "a": "FOR.SI.03" }
+    },
+    {
+      "id": "POL.SI.08-035",
+      "section": "8. Sistema de Gerenciamento de Senhas",
+      "page": 6,
+      "quote": "O colaborador que precisar armazenar credenciais e não tiver acesso a um gerenciador homologado solicita o acesso pelo sistema de chamados.",
+      "q": "Como o colaborador sem acesso a um gerenciador homologado solicita esse acesso?",
+      "a": "Pelo sistema de chamados.",
+      "choices": ["Por e-mail para seguranca@avantsoft.com.br.", "Diretamente ao CTO por mensagem.", "Instalando um gerenciador de sua escolha."]
+    },
+    {
+      "id": "POL.SI.08-036",
+      "section": "9. Transferência e Compartilhamento de Senhas com Clientes",
+      "page": 7,
+      "quote": "O cliente deve ser informado sobre sua responsabilidade em relação às credenciais recebidas e orientado a alterá-las assim que possível.",
+      "q": "Ao receber credenciais da AvantSoft, o que o cliente deve ser orientado a fazer?",
+      "a": "Alterá-las assim que possível, sendo informado de sua responsabilidade sobre elas.",
+      "tf": { "s": "Senhas podem ser compartilhadas com clientes por e-mail, desde que o cliente as altere depois.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-037",
+      "section": "9. Transferência e Compartilhamento de Senhas com Clientes",
+      "page": 7,
+      "quote": "Incidentes relacionados a senhas de clientes devem ser relatados imediatamente pelo canal oficial (seguranca@avantsoft.com.br), conforme o PRC.SI.03.",
+      "q": "Por qual canal devem ser relatados incidentes relacionados a senhas de clientes?",
+      "a": "seguranca@avantsoft.com.br, conforme o PRC.SI.03.",
+      "choices": ["Pelo sistema de chamados do cliente.", "Pelo gerente de contas do cliente.", "Pelo chat interno do projeto."]
+    },
+    {
+      "id": "POL.SI.08-038",
+      "section": "10. Troca Periódica de Senhas",
+      "page": 7,
+      "quote": "Nos sistemas com MFA ativo ou com login pela conta Google corporativa, a AvantSoft não exige a troca periódica de senhas.",
+      "q": "A AvantSoft exige troca periódica de senha em sistemas com MFA ativo?",
+      "a": "Não.",
+      "tf": { "s": "Nos sistemas com login pela conta Google corporativa, a AvantSoft exige troca de senha a cada 12 meses.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-039",
+      "section": "10. Troca Periódica de Senhas",
+      "page": 7,
+      "quote": "Renovação a cada doze (12) meses, no máximo.",
+      "q": "Nos sistemas sem MFA, qual é o prazo máximo para renovação das senhas?",
+      "a": "12 meses.",
+      "choices": ["90 dias.", "6 meses.", "24 meses."],
+      "cloze": { "text": "Nos sistemas sem MFA: renovação a cada ___ meses, no máximo.", "a": "doze (12)" }
+    },
+    {
+      "id": "POL.SI.08-040",
+      "section": "10. Troca Periódica de Senhas",
+      "page": 7,
+      "quote": "Para sistemas sem mecanismo automatizado, o Diretor de Operações solicita a troca aos usuários uma vez por ano, com registro no sistema de chamados.",
+      "q": "Em sistemas sem MFA e sem expiração automática, como ocorre a troca de senha?",
+      "a": "O Diretor de Operações solicita a troca aos usuários uma vez por ano, com registro no sistema de chamados.",
+      "tf": { "s": "Para sistemas que suportam expiração automática, o mecanismo deve ser configurado para forçar a troca dentro de 12 meses.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-041",
+      "section": "10. Troca Periódica de Senhas",
+      "page": 7,
+      "quote": "Senhas comprometidas ou suspeitas devem ser trocadas imediatamente, independentemente do prazo acima.",
+      "q": "Quando devem ser trocadas senhas comprometidas ou suspeitas?",
+      "a": "Imediatamente, independentemente do prazo de renovação.",
+      "choices": ["Na próxima troca anual.", "Em até 30 dias.", "Somente após aprovação do Diretor de Operações."]
+    },
+    {
+      "id": "POL.SI.08-042",
+      "section": "11. Atividades Proibidas no Uso de Senhas",
+      "page": 7,
+      "quote": "Registrar senhas em planilhas, documentos de texto simples, e-mails ou qualquer meio não criptografado. Utilizar a mesma senha para múltiplos sistemas (reutilização de credenciais).",
+      "q": "Cite atividades proibidas no uso de senhas.",
+      "a": "Armazenar em navegadores/gerenciadores não homologados; usar senhas pessoais em sistemas da empresa; compartilhar sem autorização formal; registrar em meios não criptografados; reutilizar senhas; criar senhas fora dos requisitos.",
+      "tf": { "s": "Utilizar a mesma senha para múltiplos sistemas é uma atividade expressamente proibida.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-043",
+      "section": "11. Atividades Proibidas no Uso de Senhas",
+      "page": 7,
+      "quote": "Compartilhar credenciais com colegas, gestores, terceiros ou clientes sem autorização formal.",
+      "q": "Compartilhar credenciais com clientes é proibido em qualquer caso?",
+      "a": "É proibido sem autorização formal.",
+      "tf": { "s": "Registrar senhas em uma planilha é permitido se ela estiver no Google Drive corporativo.", "v": false }
+    },
+    {
+      "id": "POL.SI.08-044",
+      "section": "11. Atividades Proibidas no Uso de Senhas",
+      "page": 8,
+      "quote": "O descumprimento das regras estabelecidas nesta política poderá resultar em medidas disciplinares, incluindo advertência formal, suspensão temporária ou rescisão do contrato de trabalho ou prestação de serviços, conforme a gravidade da infração e o previsto nos instrumentos contratuais, na legislação trabalhista vigente e no PRC.SI.03, item 7.",
+      "q": "Quais medidas disciplinares podem resultar do descumprimento da Política de Senhas?",
+      "a": "Advertência formal, suspensão temporária ou rescisão do contrato de trabalho ou prestação de serviços.",
+      "tf": { "s": "As medidas disciplinares da Política de Senhas seguem, entre outros, o item 7 do PRC.SI.03.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-045",
+      "section": "12. Gestão de Registros",
+      "page": 8,
+      "quote": "Registro de incidentes relacionados a credenciais | Sistema de chamados | Diretor de Operações | Controle de acesso por usuário e senha; backup. | 3 anos",
+      "q": "Onde é armazenado o registro de incidentes relacionados a credenciais e por quanto tempo?",
+      "a": "No sistema de chamados, por 3 anos.",
+      "choices": ["No FOR.SI.03, por 1 ano.", "No Google Drive corporativo, por 5 anos.", "No sistema de chamados, por 1 ano."]
+    },
+    {
+      "id": "POL.SI.08-046",
+      "section": "12. Gestão de Registros",
+      "page": 8,
+      "quote": "Avaliação de MFA por sistema e exceções aprovadas | FOR.SI.03 – Inventário de Ativos (Google Drive corporativo) | Diretor de Operações | Controle de acesso por usuário e senha; backup. | 3 anos",
+      "q": "Qual é o tempo de retenção da avaliação de MFA por sistema e exceções aprovadas?",
+      "a": "3 anos.",
+      "choices": ["1 ano.", "5 anos.", "Enquanto o sistema estiver em uso."],
+      "tf": { "s": "Todos os registros da Política de Senhas têm como responsável o Diretor de Operações.", "v": true }
+    },
+    {
+      "id": "POL.SI.08-047",
+      "section": "12. Gestão de Registros",
+      "page": 8,
+      "quote": "Solicitação anual de troca de senha nos sistemas sem MFA | Sistema de chamados | Diretor de Operações",
+      "q": "Onde fica registrada a solicitação anual de troca de senha nos sistemas sem MFA?",
+      "a": "No sistema de chamados.",
+      "choices": ["No FOR.SI.03 – Inventário de Ativos.", "No gerenciador de senhas.", "Em planilha do RH."]
+    },
+    {
+      "id": "POL.SI.08-048",
+      "section": "12. Gestão de Registros",
+      "page": 8,
+      "quote": "Registro de aprovação de ferramentas de gerenciamento de senhas | FOR.SI.03 – Inventário de Ativos (Google Drive corporativo) | Diretor de Operações",
+      "q": "Onde é armazenado o registro de aprovação de ferramentas de gerenciamento de senhas?",
+      "a": "No FOR.SI.03 – Inventário de Ativos (Google Drive corporativo).",
+      "choices": ["No sistema de chamados.", "No GitHub.", "No próprio gerenciador de senhas."]
+    },
+    {
+      "id": "POL.SI.08-049",
+      "section": "13. Validade e Gestão de Documentos",
+      "page": 8,
+      "quote": "O proprietário do documento é o Diretor de Operações da AvantSoft, que deve verificar e, se necessário, atualizar o documento pelo menos uma vez a cada doze (12) meses",
+      "q": "Quem é o proprietário da Política de Senhas e qual a frequência mínima de revisão?",
+      "a": "O Diretor de Operações; pelo menos uma vez a cada 12 meses.",
+      "choices": ["O CTO; a cada 6 meses.", "O CEO; a cada 24 meses.", "A Responsável de RH; a cada 12 meses."],
+      "tf": { "s": "A Política de Senhas deve ser revisada pelo menos uma vez a cada seis meses.", "v": false }
+    }
+  ]
+}

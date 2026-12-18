@@ -1,0 +1,840 @@
+{
+  "doc": "POL.SI.02",
+  "title": "Política de Privacidade",
+  "file": "POL.SI.02 - Política de Privacidade.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações (DPO)",
+  "cards": [
+    {
+      "id": "POL.SI.02-001",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "POL.SI.02 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é a versão atual e a classificação da POL.SI.02 – Política de Privacidade?",
+      "a": "Versão 1.0, classificação Interno.",
+      "choices": ["Versão 2.0, classificação Restrita.", "Versão 0.1, classificação Pública.", "Versão 1.0, classificação Confidencial."],
+      "tf": { "s": "A POL.SI.02 é classificada como Restrita.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-002",
+      "section": "Histórico de Alterações",
+      "page": 1,
+      "quote": "16/12/2026 | 1.0 | Versão aprovada. [...] prazo de comunicação de incidente à ANPD conforme a Resolução CD/ANPD nº 15/2024 e referência ao PRC.SI.03 (11)",
+      "q": "Segundo o histórico, a versão 1.0 da POL.SI.02 incluiu o prazo de comunicação de incidente à ANPD conforme qual norma?",
+      "a": "Resolução CD/ANPD nº 15/2024.",
+      "choices": ["Lei nº 15.352/2026.", "Lei nº 14.063/2020.", "ISO/IEC 27701."],
+      "tf": { "s": "A versão inicial (0.1) da POL.SI.02 foi aprovada em 12/08/2026.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-003",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 4,
+      "quote": "Esta Política visa assegurar conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD – Lei nº 13.709/2018) e atender aos controles de privacidade previstos na norma ABNT NBR ISO/IEC 27001:2022.",
+      "q": "Com qual lei e qual norma a POL.SI.02 visa assegurar conformidade?",
+      "a": "LGPD (Lei nº 13.709/2018) e ABNT NBR ISO/IEC 27001:2022.",
+      "choices": ["Marco Civil da Internet e ISO 9001.", "GDPR e ISO/IEC 27002.", "Lei nº 14.063/2020 e ISO/IEC 20000."],
+      "tf": { "s": "A POL.SI.02 visa atender aos controles de privacidade previstos na ABNT NBR ISO/IEC 27001:2022.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-004",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 4,
+      "quote": "Estão excluídos do escopo desta Política os ambientes tecnológicos gerenciados diretamente pelos clientes da AvantSoft.",
+      "q": "O que está excluído do escopo da Política de Privacidade?",
+      "a": "Os ambientes tecnológicos gerenciados diretamente pelos clientes da AvantSoft.",
+      "choices": ["Os serviços de nuvem de terceiros.", "As atividades de design de software.", "Os dados de colaboradores."],
+      "tf": { "s": "Os serviços de nuvem de terceiros estão excluídos do escopo da POL.SI.02.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-005",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 4,
+      "quote": "A Política cobre o tratamento de dados pessoais realizado nos ambientes tecnológicos gerenciados pela AvantSoft, incluindo os serviços de nuvem de terceiros.",
+      "q": "A Política de Privacidade cobre o tratamento de dados em serviços de nuvem de terceiros usados pela AvantSoft?",
+      "a": "Sim, inclui os serviços de nuvem de terceiros.",
+      "choices": ["Não, apenas servidores próprios.", "Somente se o cliente autorizar.", "Somente para dados sensíveis."],
+      "tf": { "s": "A POL.SI.02 cobre ambientes gerenciados pela AvantSoft, incluindo serviços de nuvem de terceiros.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-006",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 4,
+      "quote": "Esta Política também é aplicável às relações com fornecedores e parceiros que tratem dados pessoais em nome da AvantSoft.",
+      "q": "A POL.SI.02 se aplica a fornecedores e parceiros?",
+      "a": "Sim, às relações com fornecedores e parceiros que tratem dados pessoais em nome da AvantSoft.",
+      "choices": ["Não, apenas a colaboradores CLT.", "Somente a fornecedores internacionais.", "Somente a clientes."],
+      "tf": { "s": "A POL.SI.02 não se aplica a fornecedores e parceiros.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-007",
+      "section": "2. Documentos de Referência",
+      "page": 4,
+      "quote": "ABNT NBR ISO/IEC 27001:2022 – Cláusulas A.5.12, A.5.34, A.8.10 e A.8.11",
+      "q": "Quais controles da ABNT NBR ISO/IEC 27001:2022 são referenciados pela POL.SI.02?",
+      "a": "A.5.12, A.5.34, A.8.10 e A.8.11.",
+      "choices": ["A.5.1 e A.5.2.", "A.5.12, A.5.13 e A.5.14.", "5.1, 5.2 e 5.3."],
+      "tf": { "s": "A POL.SI.02 referencia os controles A.5.1 e A.5.2.", "v": false },
+      "cloze": { "text": "A POL.SI.02 referencia os controles A.5.12, ___, A.8.10 e A.8.11.", "a": "A.5.34" }
+    },
+    {
+      "id": "POL.SI.02-008",
+      "section": "2. Documentos de Referência",
+      "page": 4,
+      "quote": "FOR.SI.03 – Inventário de Ativos (Inventário de Dados Pessoais)",
+      "q": "Qual formulário contém o Inventário de Dados Pessoais?",
+      "a": "FOR.SI.03 – Inventário de Ativos.",
+      "choices": ["FOR.SI.01 – Lista Mestra de Documentos.", "FOR.SI.05 – Checklist de início de projeto.", "FOR.SI.04 – SOA."],
+      "tf": { "s": "O Inventário de Dados Pessoais faz parte do FOR.SI.03 – Inventário de Ativos.", "v": true },
+      "cloze": { "text": "O Inventário de Dados Pessoais integra o ___ – Inventário de Ativos.", "a": "FOR.SI.03" }
+    },
+    {
+      "id": "POL.SI.02-009",
+      "section": "2. Documentos de Referência",
+      "page": 4,
+      "quote": "POL.SI.09 – Política de Descarte e Destruição",
+      "q": "Qual é o código da Política de Descarte e Destruição?",
+      "a": "POL.SI.09.",
+      "choices": ["POL.SI.04.", "POL.SI.07.", "POL.SI.06."],
+      "tf": { "s": "A POL.SI.04 é a Política de Desenvolvimento Seguro.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-010",
+      "section": "3. Terminologia",
+      "page": 5,
+      "quote": "Dado Pessoal Sensível | Dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural (Art. 5º, II, LGPD).",
+      "q": "Dado biométrico vinculado a uma pessoa natural é classificado como qual tipo de dado?",
+      "a": "Dado pessoal sensível.",
+      "choices": ["Dado anonimizado.", "Dado público.", "Dado pessoal comum."],
+      "tf": { "s": "Dado referente à saúde vinculado a uma pessoa natural é dado pessoal sensível.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-011",
+      "section": "3. Terminologia",
+      "page": 5,
+      "quote": "Titular | Pessoa natural a quem se referem os dados pessoais que são objeto de tratamento (Art. 5º, V, LGPD).",
+      "q": "Como se chama a pessoa natural a quem se referem os dados pessoais objeto de tratamento?",
+      "a": "Titular.",
+      "choices": ["Controlador.", "Operador.", "Encarregado."],
+      "tf": { "s": "Titular pode ser pessoa natural ou jurídica.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-012",
+      "section": "3. Terminologia",
+      "page": 5,
+      "quote": "Controlador | Pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais (Art. 5º, VI, LGPD).",
+      "q": "A quem competem as decisões referentes ao tratamento de dados pessoais?",
+      "a": "Ao Controlador.",
+      "choices": ["Ao Operador.", "Ao Titular.", "À ANPD."],
+      "tf": { "s": "O Operador é quem toma as decisões referentes ao tratamento de dados pessoais.", "v": false },
+      "cloze": { "text": "Ao ___ competem as decisões referentes ao tratamento de dados pessoais.", "a": "Controlador" }
+    },
+    {
+      "id": "POL.SI.02-013",
+      "section": "3. Terminologia",
+      "page": 5,
+      "quote": "Operador | Pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador (Art. 5º, VII, LGPD).",
+      "q": "Quem realiza o tratamento de dados pessoais em nome do controlador?",
+      "a": "O Operador.",
+      "choices": ["O Titular.", "O Encarregado (DPO).", "A ANPD."],
+      "tf": { "s": "O Operador realiza o tratamento de dados pessoais em nome do controlador.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-014",
+      "section": "3. Terminologia",
+      "page": 5,
+      "quote": "Encarregado (DPO) | Pessoa indicada pelo controlador e pelo operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Agência Nacional de Proteção de Dados – ANPD (Art. 5º, VIII, LGPD).",
+      "q": "Qual é o papel do Encarregado (DPO), segundo a terminologia da POL.SI.02?",
+      "a": "Atuar como canal de comunicação entre o controlador, os titulares e a ANPD.",
+      "choices": ["Decidir sobre o tratamento de dados pessoais.", "Fiscalizar o cumprimento da LGPD em nome do governo.", "Realizar o tratamento em nome do controlador."],
+      "tf": { "s": "O Encarregado (DPO) é indicado pelo controlador e pelo operador.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-015",
+      "section": "3. Terminologia",
+      "page": 5,
+      "quote": "Dado Anonimizado | Dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento (Art. 5º, III, LGPD).",
+      "q": "Como se chama o dado relativo a titular que não possa ser identificado, considerando meios técnicos razoáveis e disponíveis?",
+      "a": "Dado anonimizado.",
+      "choices": ["Dado mascarado.", "Dado sensível.", "Dado pseudonimizado."],
+      "tf": { "s": "Dado anonimizado é aquele cujo titular não possa ser identificado, considerando meios técnicos razoáveis e disponíveis.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-016",
+      "section": "3. Terminologia",
+      "page": 5,
+      "quote": "ANPD | Agência Nacional de Proteção de Dados – órgão da administração pública responsável por zelar pela proteção de dados pessoais e por fiscalizar o cumprimento da LGPD.",
+      "q": "Qual órgão é responsável por fiscalizar o cumprimento da LGPD?",
+      "a": "A ANPD – Agência Nacional de Proteção de Dados.",
+      "choices": ["O Encarregado (DPO).", "O Ministério Público.", "A Diretoria Executiva."],
+      "tf": { "s": "A ANPD é um órgão privado contratado pela AvantSoft.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-017",
+      "section": "3. Terminologia",
+      "page": 6,
+      "quote": "Mascaramento de Dados | Técnica de proteção que substitui dados pessoais reais por valores fictícios ou pseudonimizados, preservando o formato e a utilidade dos dados para fins de desenvolvimento, teste e homologação, sem expor informações reais dos titulares.",
+      "q": "Qual técnica substitui dados pessoais reais por valores fictícios ou pseudonimizados, preservando formato e utilidade?",
+      "a": "Mascaramento de dados.",
+      "choices": ["Criptografia.", "Backup.", "Classificação."],
+      "tf": { "s": "O mascaramento de dados preserva o formato e a utilidade dos dados para desenvolvimento, teste e homologação.", "v": true },
+      "cloze": { "text": "O ___ de dados substitui dados reais por valores fictícios ou pseudonimizados.", "a": "mascaramento" }
+    },
+    {
+      "id": "POL.SI.02-018",
+      "section": "4.1. AvantSoft como Controladora de Dados",
+      "page": 6,
+      "quote": "Nas atividades internas de gestão de pessoas, administração, finanças e relacionamento com fornecedores e prestadores de serviços, a AvantSoft atua como Controladora de Dados Pessoais",
+      "q": "Em quais atividades a AvantSoft atua como Controladora de Dados Pessoais?",
+      "a": "Atividades internas de gestão de pessoas, administração, finanças e relacionamento com fornecedores e prestadores de serviços.",
+      "choices": ["Desenvolvimento de software para clientes.", "Homologação de sistemas de clientes.", "Design de interfaces para clientes."],
+      "tf": { "s": "Na gestão de pessoas, a AvantSoft atua como Operadora de Dados Pessoais.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-019",
+      "section": "4.1. AvantSoft como Controladora de Dados",
+      "page": 6,
+      "quote": "a AvantSoft é responsável por assegurar que todo tratamento realizado está amparado por base legal válida, conforme previsto no Art. 7º da LGPD.",
+      "q": "Qual artigo da LGPD prevê que todo tratamento deve estar amparado por base legal válida?",
+      "a": "Art. 7º.",
+      "choices": ["Art. 18.", "Art. 41.", "Art. 48."],
+      "tf": { "s": "As bases legais para tratamento estão no Art. 7º da LGPD.", "v": true },
+      "cloze": { "text": "As bases legais estão previstas no Art. ___ da LGPD.", "a": "7º" }
+    },
+    {
+      "id": "POL.SI.02-020",
+      "section": "4.2. AvantSoft como Operadora de Dados",
+      "page": 6,
+      "quote": "Nessa condição, a AvantSoft realiza o tratamento de dados pessoais mediante instrução documentada dos Controladores (seus clientes), não definindo autonomamente finalidade, base legal ou critérios de retenção.",
+      "q": "Como Operadora, a AvantSoft trata dados pessoais com base em quê?",
+      "a": "Mediante instrução documentada dos Controladores (seus clientes).",
+      "choices": ["Por decisão autônoma do CTO.", "Conforme critérios de retenção próprios.", "Mediante consentimento verbal dos titulares."],
+      "tf": { "s": "Como Operadora, a AvantSoft define autonomamente a finalidade e a base legal do tratamento.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-021",
+      "section": "4.2. AvantSoft como Operadora de Dados",
+      "page": 6,
+      "quote": "Toda operação de tratamento deve estar prevista no contrato de prestação de serviços firmado com o cliente.",
+      "q": "Onde deve estar prevista toda operação de tratamento realizada pela AvantSoft como Operadora?",
+      "a": "No contrato de prestação de serviços firmado com o cliente.",
+      "choices": ["No Inventário de Ativos.", "Na Política de Senhas.", "No registro do GLPI."],
+      "tf": { "s": "Colaboradores com acesso a dados pessoais de clientes não podem utilizá-los para finalidades diversas das contratualmente estabelecidas.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-022",
+      "section": "4.3. Encarregado pelo Tratamento de Dados Pessoais (DPO)",
+      "page": 6,
+      "quote": "A AvantSoft mantém formalmente designado um Encarregado pelo Tratamento de Dados Pessoais (DPO), conforme exigido pelo Art. 41 da LGPD.",
+      "q": "Qual artigo da LGPD exige a designação do Encarregado (DPO)?",
+      "a": "Art. 41.",
+      "choices": ["Art. 7º.", "Art. 33.", "Art. 14."],
+      "tf": { "s": "A designação do DPO é exigida pelo Art. 18 da LGPD.", "v": false },
+      "cloze": { "text": "A designação do DPO é exigida pelo Art. ___ da LGPD.", "a": "41" }
+    },
+    {
+      "id": "POL.SI.02-023",
+      "section": "4.3. Encarregado pelo Tratamento de Dados Pessoais (DPO)",
+      "page": 6,
+      "quote": "O cargo é exercido pelo Diretor de Operações, [...] que acumula as funções de Gestor do SGSI e DPO.",
+      "q": "Qual cargo exerce a função de Encarregado (DPO) na AvantSoft?",
+      "a": "O Diretor de Operações, que acumula as funções de Gestor do SGSI e DPO.",
+      "choices": ["O CTO.", "O gestor de RH.", "Um consultor externo."],
+      "tf": { "s": "O Diretor de Operações acumula as funções de Gestor do SGSI e DPO.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-024",
+      "section": "4.3. Encarregado pelo Tratamento de Dados Pessoais (DPO)",
+      "page": 6,
+      "quote": "O contato do Encarregado é o e-mail seguranca@avantsoft.com.br.",
+      "q": "Qual é o e-mail de contato do Encarregado (DPO)?",
+      "a": "seguranca@avantsoft.com.br.",
+      "choices": ["dpo@avantsoft.com.br.", "privacidade@avantsoft.com.br.", "rh@avantsoft.com.br."],
+      "tf": { "s": "O contato do Encarregado é o e-mail dpo@avantsoft.com.br.", "v": false },
+      "cloze": { "text": "O contato do Encarregado é o e-mail ___@avantsoft.com.br.", "a": "seguranca" }
+    },
+    {
+      "id": "POL.SI.02-025",
+      "section": "4.3. Encarregado pelo Tratamento de Dados Pessoais (DPO)",
+      "page": 7,
+      "quote": "Participar da avaliação de contratos com fornecedores e clientes que envolvam tratamento de dados pessoais.",
+      "q": "Quem participa da avaliação de contratos com fornecedores e clientes que envolvam tratamento de dados pessoais?",
+      "a": "O Encarregado (DPO).",
+      "choices": ["O CTO.", "O time de UI/UX.", "Qualquer colaborador do projeto."],
+      "tf": { "s": "Compete ao Encarregado avaliar e reportar à Diretoria os incidentes de segurança que envolvam dados pessoais.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-026",
+      "section": "4.3. Encarregado pelo Tratamento de Dados Pessoais (DPO)",
+      "page": 7,
+      "quote": "Receber, avaliar e encaminhar solicitações e reclamações dos titulares referentes ao tratamento de seus dados pessoais.",
+      "q": "Quem recebe, avalia e encaminha solicitações e reclamações dos titulares?",
+      "a": "O Encarregado (DPO).",
+      "choices": ["O Diretor Comercial.", "O CTO.", "A Diretoria Executiva."],
+      "tf": { "s": "Conduzir e registrar ações de conscientização sobre privacidade compete ao CTO.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-027",
+      "section": "4.4. Responsabilidade Geral dos Colaboradores",
+      "page": 7,
+      "quote": "Comunicar imediatamente ao Encarregado (DPO), pelo e-mail seguranca@avantsoft.com.br, qualquer suspeita de incidente ou violação envolvendo dados pessoais.",
+      "q": "O que o colaborador deve fazer diante de qualquer suspeita de incidente envolvendo dados pessoais?",
+      "a": "Comunicar imediatamente ao Encarregado (DPO), pelo e-mail seguranca@avantsoft.com.br.",
+      "choices": ["Aguardar a confirmação antes de comunicar.", "Comunicar diretamente à ANPD.", "Comunicar ao cliente pelo Slack."],
+      "tf": { "s": "Suspeitas de incidente com dados pessoais devem ser comunicadas imediatamente ao DPO.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-028",
+      "section": "4.4. Responsabilidade Geral dos Colaboradores",
+      "page": 7,
+      "quote": "Não compartilhar dados pessoais com terceiros sem autorização prévia e documentada.",
+      "q": "O que é exigido para que um colaborador compartilhe dados pessoais com terceiros?",
+      "a": "Autorização prévia e documentada.",
+      "choices": ["Apenas autorização verbal do gestor.", "Nada, se for para um cliente.", "Apenas consentimento do colega."],
+      "tf": { "s": "Colaboradores podem compartilhar dados pessoais com terceiros mediante autorização verbal.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-029",
+      "section": "4.4. Responsabilidade Geral dos Colaboradores",
+      "page": 7,
+      "quote": "Aplicar o princípio da necessidade, coletando e tratando apenas os dados estritamente necessários para a finalidade pretendida.",
+      "q": "Qual princípio o colaborador aplica ao coletar e tratar apenas os dados estritamente necessários?",
+      "a": "Princípio da necessidade.",
+      "choices": ["Princípio da transparência.", "Princípio da adequação.", "Princípio do livre acesso."],
+      "tf": { "s": "Coletar apenas os dados estritamente necessários aplica o princípio da necessidade.", "v": true },
+      "cloze": { "text": "Coletar apenas os dados estritamente necessários aplica o princípio da ___.", "a": "necessidade" }
+    },
+    {
+      "id": "POL.SI.02-030",
+      "section": "5. Objetivos de Privacidade",
+      "page": 8,
+      "quote": "Minimizar a exposição de dados pessoais nos processos de desenvolvimento, teste e homologação de software, por meio do uso de dados fictícios, anonimizados ou mascarados.",
+      "q": "Como a AvantSoft busca minimizar a exposição de dados pessoais em desenvolvimento, teste e homologação?",
+      "a": "Por meio do uso de dados fictícios, anonimizados ou mascarados.",
+      "choices": ["Usando cópias integrais de produção.", "Restringindo testes apenas ao cliente.", "Eliminando todos os testes."],
+      "tf": { "s": "Assegurar o atendimento tempestivo às solicitações dos titulares é um dos objetivos de privacidade.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-031",
+      "section": "5. Objetivos de Privacidade",
+      "page": 8,
+      "quote": "O Encarregado (DPO) acompanha esses objetivos e reporta à Diretoria, na análise crítica do SGSI, os fatos relevantes de privacidade do período, quando houver.",
+      "q": "Quando o Encarregado (DPO) reporta à Diretoria os fatos relevantes de privacidade?",
+      "a": "Na análise crítica do SGSI.",
+      "choices": ["Mensalmente por e-mail.", "Apenas quando a ANPD solicitar.", "No onboarding de colaboradores."],
+      "tf": { "s": "O DPO reporta os fatos relevantes de privacidade diretamente à ANPD a cada análise crítica.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-032",
+      "section": "6.1. Princípios",
+      "page": 8,
+      "quote": "Todo tratamento de dados pessoais realizado pela AvantSoft deve observar os seguintes princípios, conforme Art. 6º da LGPD:",
+      "q": "Os princípios do tratamento de dados pessoais seguidos pela AvantSoft estão em qual artigo da LGPD?",
+      "a": "Art. 6º.",
+      "choices": ["Art. 7º.", "Art. 18.", "Art. 33."],
+      "tf": { "s": "Os princípios do tratamento estão no Art. 6º da LGPD.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-033",
+      "section": "6.1. Princípios",
+      "page": 8,
+      "quote": "Finalidade: realização do tratamento para propósitos legítimos, específicos, explícitos e informados ao titular, sem possibilidade de tratamento posterior de forma incompatível com essas finalidades.",
+      "q": "Qual princípio exige tratamento para propósitos legítimos, específicos, explícitos e informados ao titular?",
+      "a": "Finalidade.",
+      "choices": ["Adequação.", "Necessidade.", "Prevenção."],
+      "tf": { "s": "O princípio da adequação exige propósitos legítimos, específicos, explícitos e informados ao titular.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-034",
+      "section": "6.1. Princípios",
+      "page": 8,
+      "quote": "Adequação: compatibilidade do tratamento com as finalidades informadas ao titular, de acordo com o contexto do tratamento.",
+      "q": "Qual princípio trata da compatibilidade do tratamento com as finalidades informadas ao titular?",
+      "a": "Adequação.",
+      "choices": ["Finalidade.", "Transparência.", "Qualidade dos dados."],
+      "cloze": { "text": "___: compatibilidade do tratamento com as finalidades informadas ao titular.", "a": "Adequação" }
+    },
+    {
+      "id": "POL.SI.02-035",
+      "section": "6.1. Princípios",
+      "page": 8,
+      "quote": "Livre acesso: garantia, aos titulares, de consulta facilitada e gratuita sobre a forma e duração do tratamento, bem como sobre a integralidade de seus dados pessoais.",
+      "q": "Qual princípio garante aos titulares consulta facilitada e gratuita sobre a forma e duração do tratamento?",
+      "a": "Livre acesso.",
+      "choices": ["Transparência.", "Qualidade dos dados.", "Responsabilização e prestação de contas."],
+      "tf": { "s": "O princípio do livre acesso garante consulta facilitada e gratuita aos titulares.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-036",
+      "section": "6.1. Princípios",
+      "page": 8,
+      "quote": "Qualidade dos dados: garantia, aos titulares, de exatidão, clareza, relevância e atualização dos dados",
+      "q": "Qual princípio garante exatidão, clareza, relevância e atualização dos dados?",
+      "a": "Qualidade dos dados.",
+      "choices": ["Livre acesso.", "Segurança.", "Necessidade."],
+      "tf": { "s": "O princípio da transparência garante exatidão, clareza, relevância e atualização dos dados.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-037",
+      "section": "6.1. Princípios",
+      "page": 9,
+      "quote": "Não discriminação: impossibilidade de realização do tratamento para fins discriminatórios ilícitos ou abusivos.",
+      "q": "Qual princípio impede o tratamento para fins discriminatórios ilícitos ou abusivos?",
+      "a": "Não discriminação.",
+      "choices": ["Prevenção.", "Segurança.", "Adequação."],
+      "tf": { "s": "O princípio da prevenção trata da adoção de medidas para prevenir danos em virtude do tratamento de dados.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-038",
+      "section": "6.1. Princípios",
+      "page": 9,
+      "quote": "Responsabilização e prestação de contas: demonstração, pelo agente, da adoção de medidas eficazes e capazes de comprovar a observância e o cumprimento das normas de proteção de dados pessoais.",
+      "q": "Qual princípio exige que o agente demonstre a adoção de medidas eficazes de cumprimento das normas de proteção de dados?",
+      "a": "Responsabilização e prestação de contas.",
+      "choices": ["Livre acesso.", "Transparência.", "Finalidade."],
+      "tf": { "s": "O princípio da segurança trata da demonstração, pelo agente, de medidas eficazes de cumprimento das normas.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-039",
+      "section": "6.2. Bases Legais",
+      "page": 9,
+      "quote": "Consentimento do titular: para tratamentos que não se enquadrem em outra base legal, o titular deve manifestar consentimento livre, informado, inequívoco e para finalidade determinada.",
+      "q": "Como deve ser o consentimento do titular, quando usado como base legal?",
+      "a": "Livre, informado, inequívoco e para finalidade determinada.",
+      "choices": ["Tácito e por tempo indeterminado.", "Verbal e genérico.", "Presumido pelo contrato de trabalho."],
+      "tf": { "s": "O consentimento é usado para tratamentos que não se enquadrem em outra base legal.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-040",
+      "section": "6.2. Bases Legais",
+      "page": 9,
+      "quote": "Cumprimento de obrigação legal ou regulatória: para tratamentos necessários ao atendimento de exigências legais aplicáveis à AvantSoft, como obrigações trabalhistas, fiscais e previdenciárias.",
+      "q": "Qual base legal ampara tratamentos para atender obrigações trabalhistas, fiscais e previdenciárias?",
+      "a": "Cumprimento de obrigação legal ou regulatória.",
+      "choices": ["Legítimo interesse.", "Consentimento do titular.", "Execução de contrato."],
+      "tf": { "s": "Obrigações fiscais são amparadas pela base legal do legítimo interesse.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-041",
+      "section": "6.2. Bases Legais",
+      "page": 9,
+      "quote": "Legítimo interesse: para tratamentos necessários para atender aos interesses legítimos da AvantSoft ou de terceiros, desde que não prevaleçam sobre os direitos e liberdades fundamentais do titular.",
+      "q": "Qual é a condição para usar o legítimo interesse como base legal?",
+      "a": "Que os interesses não prevaleçam sobre os direitos e liberdades fundamentais do titular.",
+      "choices": ["Que o titular seja menor de idade.", "Que haja autorização da ANPD.", "Que o dado seja sensível."],
+      "tf": { "s": "O Encarregado (DPO) orienta as áreas na identificação da base legal adequada para cada tratamento.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-042",
+      "section": "7.1. Dados de Colaboradores e Prestadores de Serviços",
+      "page": 10,
+      "quote": "Os dados pessoais de colaboradores e prestadores de serviços são tratados com base nas bases legais de execução de contrato e cumprimento de obrigação legal, conforme aplicável a cada finalidade específica.",
+      "q": "Com base em quais bases legais são tratados os dados de colaboradores e prestadores de serviços?",
+      "a": "Execução de contrato e cumprimento de obrigação legal.",
+      "choices": ["Consentimento e legítimo interesse.", "Apenas consentimento.", "Apenas legítimo interesse."],
+      "tf": { "s": "Dados de colaboradores são tratados exclusivamente com base no consentimento.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-043",
+      "section": "7.2. Dados no Contexto de Prestação de Serviços a Clientes",
+      "page": 10,
+      "quote": "Qualquer compartilhamento de dados pessoais com suboperadores deve ser expressamente autorizado pelo cliente Controlador.",
+      "q": "Quem deve autorizar expressamente o compartilhamento de dados pessoais com suboperadores?",
+      "a": "O cliente Controlador.",
+      "choices": ["O CTO.", "O Encarregado (DPO).", "O titular dos dados."],
+      "tf": { "s": "O compartilhamento com suboperadores deve ser expressamente autorizado pelo cliente Controlador.", "v": true },
+      "cloze": { "text": "O compartilhamento com suboperadores deve ser expressamente autorizado pelo cliente ___.", "a": "Controlador" }
+    },
+    {
+      "id": "POL.SI.02-044",
+      "section": "7.2. Dados no Contexto de Prestação de Serviços a Clientes",
+      "page": 10,
+      "quote": "O uso de dados pessoais reais em ambientes de desenvolvimento e homologação deve ser evitado ao máximo, conforme as diretrizes desta Política e da POL.SI.04 – Política de Desenvolvimento Seguro.",
+      "q": "Como deve ser tratado o uso de dados pessoais reais em ambientes de desenvolvimento e homologação de clientes?",
+      "a": "Deve ser evitado ao máximo.",
+      "choices": ["É livre, se o projeto for urgente.", "É obrigatório para testes realistas.", "É permitido sem restrições em homologação."],
+      "tf": { "s": "Usar dados pessoais reais em homologação é recomendado para testes mais realistas.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-045",
+      "section": "7.3. Dados Pessoais Sensíveis",
+      "page": 10,
+      "quote": "A AvantSoft não trata dados pessoais sensíveis de forma sistemática no âmbito de suas operações internas.",
+      "q": "A AvantSoft trata dados pessoais sensíveis de forma sistemática em suas operações internas?",
+      "a": "Não.",
+      "choices": ["Sim, em todas as operações.", "Sim, apenas no RH.", "Sim, apenas no Comercial."],
+      "tf": { "s": "A AvantSoft trata sistematicamente dados pessoais sensíveis em suas operações internas.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-046",
+      "section": "7.3. Dados Pessoais Sensíveis",
+      "page": 10,
+      "quote": "Sujeito a controles de segurança reforçados, incluindo criptografia e controle de acesso com princípio do menor privilégio. Comunicado ao Encarregado (DPO) para registro e avaliação de risco.",
+      "q": "Quando necessário tratar dados sensíveis de clientes, a quem isso deve ser comunicado para registro e avaliação de risco?",
+      "a": "Ao Encarregado (DPO).",
+      "choices": ["Ao CTO.", "À ANPD.", "Ao RH."],
+      "tf": { "s": "O tratamento de dados sensíveis de clientes deve estar expressamente previsto e autorizado no contrato com o cliente Controlador.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-047",
+      "section": "7.4. Dados de Crianças e Adolescentes",
+      "page": 11,
+      "quote": "a equipe deve alertar o cliente Controlador sobre as exigências específicas do Art. 14 da LGPD, que requer consentimento específico e em destaque dado pelo responsável legal.",
+      "q": "Se um sistema de cliente tratar dados de crianças e adolescentes, sobre qual artigo da LGPD a equipe deve alertar o cliente?",
+      "a": "Art. 14.",
+      "choices": ["Art. 41.", "Art. 48.", "Art. 33."],
+      "tf": { "s": "O Art. 14 da LGPD requer consentimento específico e em destaque dado pelo responsável legal.", "v": true },
+      "cloze": { "text": "Dados de crianças e adolescentes exigem consentimento conforme o Art. ___ da LGPD.", "a": "14" }
+    },
+    {
+      "id": "POL.SI.02-048",
+      "section": "8.1. Privacy by Design e Privacy by Default",
+      "page": 11,
+      "quote": "Os requisitos de privacidade e proteção de dados pessoais devem ser identificados e incorporados desde a fase de concepção e planejamento do projeto, antes do início da codificação.",
+      "q": "Em que momento os requisitos de privacidade devem ser incorporados aos projetos?",
+      "a": "Desde a fase de concepção e planejamento, antes do início da codificação.",
+      "choices": ["Após o deploy em produção.", "Na fase de homologação.", "Somente se o cliente solicitar."],
+      "tf": { "s": "Os requisitos de privacidade podem ser incorporados após o início da codificação.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-049",
+      "section": "8.1. Privacy by Design e Privacy by Default",
+      "page": 11,
+      "quote": "As configurações padrão dos sistemas desenvolvidos devem oferecer o maior nível de privacidade possível, sem exigir ação do usuário para ativá-la.",
+      "q": "O que o princípio Privacy by Default exige das configurações padrão dos sistemas?",
+      "a": "Oferecer o maior nível de privacidade possível, sem exigir ação do usuário para ativá-la.",
+      "choices": ["Exigir que o usuário ative a privacidade manualmente.", "Coletar o máximo de dados por padrão.", "Desativar logs de auditoria."],
+      "tf": { "s": "Por padrão, os sistemas devem oferecer o maior nível de privacidade possível sem ação do usuário.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-050",
+      "section": "8.1. Privacy by Design e Privacy by Default",
+      "page": 11,
+      "quote": "O CTO é responsável por garantir que os requisitos de privacidade sejam incluídos no levantamento de requisitos e verificados no checklist de início de projeto (FOR.SI.05).",
+      "q": "Quem garante que os requisitos de privacidade sejam incluídos no levantamento de requisitos e verificados no checklist de início de projeto?",
+      "a": "O CTO.",
+      "choices": ["O Encarregado (DPO).", "O Diretor de Operações.", "O gestor Comercial."],
+      "tf": { "s": "O checklist de início de projeto é o FOR.SI.03.", "v": false },
+      "cloze": { "text": "Os requisitos de privacidade são verificados no checklist de início de projeto (___).", "a": "FOR.SI.05" }
+    },
+    {
+      "id": "POL.SI.02-051",
+      "section": "8.2. Uso de Dados em Ambientes de Desenvolvimento, Teste e Homologação",
+      "page": 11,
+      "quote": "O uso de dados pessoais reais em ambientes de desenvolvimento, teste e homologação é proibido como regra geral",
+      "q": "Qual é a regra geral para o uso de dados pessoais reais em ambientes de desenvolvimento, teste e homologação?",
+      "a": "É proibido como regra geral.",
+      "choices": ["É permitido livremente.", "É permitido com aprovação do colega de equipe.", "É obrigatório em homologação."],
+      "tf": { "s": "Dados de teste devem ser gerados artificialmente (dados fictícios ou sintéticos).", "v": true }
+    },
+    {
+      "id": "POL.SI.02-052",
+      "section": "8.2. Uso de Dados em Ambientes de Desenvolvimento, Teste e Homologação",
+      "page": 11,
+      "quote": "A utilização excepcional de dados reais em ambientes não produtivos deve ser formalmente autorizada pelo Diretor de Operações, com registro da justificativa, do prazo de utilização e das medidas de proteção aplicadas.",
+      "q": "Quem deve autorizar formalmente o uso excepcional de dados reais em ambientes não produtivos?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O líder do projeto.", "O cliente, verbalmente."],
+      "tf": { "s": "O uso excepcional de dados reais em ambientes não produtivos é autorizado pelo CTO.", "v": false },
+      "cloze": { "text": "O uso excepcional de dados reais em ambientes não produtivos deve ser autorizado pelo ___.", "a": "Diretor de Operações" }
+    },
+    {
+      "id": "POL.SI.02-053",
+      "section": "8.2. Uso de Dados em Ambientes de Desenvolvimento, Teste e Homologação",
+      "page": 12,
+      "quote": "Os dados reais utilizados excepcionalmente devem ser excluídos dos ambientes de teste imediatamente após a conclusão das atividades.",
+      "q": "Quando os dados reais usados excepcionalmente devem ser excluídos dos ambientes de teste?",
+      "a": "Imediatamente após a conclusão das atividades.",
+      "choices": ["Após 30 dias.", "Ao final do contrato com o cliente.", "Na revisão anual."],
+      "tf": { "s": "A cópia e o uso de dados pessoais em ambientes não produtivos devem ser registrados para rastreabilidade e auditoria.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-054",
+      "section": "8.3. Mascaramento de Dados",
+      "page": 12,
+      "quote": "O mascaramento de dados é o controle preferencial para situações em que há necessidade de utilizar informações com estrutura semelhante a dados reais nos processos de desenvolvimento e teste.",
+      "q": "Qual é o controle preferencial quando é necessário usar informações com estrutura semelhante a dados reais em desenvolvimento e teste?",
+      "a": "O mascaramento de dados.",
+      "choices": ["A cópia integral da produção.", "O uso de dados reais com senha.", "A exclusão dos testes."],
+      "tf": { "s": "As técnicas de mascaramento devem garantir que os dados mascarados não possam ser revertidos para identificar os titulares.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-055",
+      "section": "8.3. Mascaramento de Dados",
+      "page": 12,
+      "quote": "O CTO é responsável por orientar as equipes sobre as técnicas e ferramentas de mascaramento disponíveis e adequadas para cada contexto.",
+      "q": "Quem orienta as equipes sobre as técnicas e ferramentas de mascaramento?",
+      "a": "O CTO.",
+      "choices": ["O Encarregado (DPO).", "O RH.", "A Diretoria Executiva."],
+      "tf": { "s": "O Encarregado (DPO) orienta as equipes sobre ferramentas de mascaramento.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-056",
+      "section": "9. Direitos dos Titulares",
+      "page": 12,
+      "quote": "A AvantSoft assegura o exercício dos direitos dos titulares de dados pessoais previstos no Art. 18 da LGPD.",
+      "q": "Em qual artigo da LGPD estão os direitos dos titulares assegurados pela AvantSoft?",
+      "a": "Art. 18.",
+      "choices": ["Art. 6º.", "Art. 41.", "Art. 48."],
+      "tf": { "s": "Os direitos dos titulares estão previstos no Art. 18 da LGPD.", "v": true },
+      "cloze": { "text": "Os direitos dos titulares estão previstos no Art. ___ da LGPD.", "a": "18" }
+    },
+    {
+      "id": "POL.SI.02-057",
+      "section": "9. Direitos dos Titulares",
+      "page": 12,
+      "quote": "Portabilidade dos dados a outro fornecedor de serviço ou produto, mediante requisição expressa.",
+      "q": "Segundo a POL.SI.02, em que condição o titular tem direito à portabilidade dos dados?",
+      "a": "Mediante requisição expressa.",
+      "choices": ["Automaticamente, a cada ano.", "Somente com autorização da ANPD.", "Somente para dados sensíveis."],
+      "tf": { "s": "O titular tem direito à informação sobre as entidades públicas e privadas com as quais a AvantSoft compartilhou dados.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-058",
+      "section": "9. Direitos dos Titulares",
+      "page": 13,
+      "quote": "O prazo para resposta às solicitações dos titulares é de até 15 (quinze) dias corridos a partir do recebimento da solicitação, conforme parâmetro estabelecido pela ANPD.",
+      "q": "Qual é o prazo para resposta às solicitações dos titulares?",
+      "a": "Até 15 dias corridos a partir do recebimento.",
+      "choices": ["Até 3 dias úteis.", "Até 30 dias corridos.", "Até 24 horas."],
+      "tf": { "s": "O prazo para resposta às solicitações dos titulares é de até 15 dias úteis.", "v": false },
+      "cloze": { "text": "O prazo de resposta às solicitações dos titulares é de até ___ dias corridos.", "a": "15" }
+    },
+    {
+      "id": "POL.SI.02-059",
+      "section": "9. Direitos dos Titulares",
+      "page": 13,
+      "quote": "O Encarregado (DPO) é responsável por registrar, no sistema de chamados (GLPI), todas as solicitações recebidas e os encaminhamentos realizados.",
+      "q": "Onde o Encarregado (DPO) registra as solicitações dos titulares?",
+      "a": "No sistema de chamados (GLPI).",
+      "choices": ["No Slack.", "No Google Drive corporativo.", "No 1Password."],
+      "tf": { "s": "As solicitações dos titulares são registradas no sistema de chamados (GLPI).", "v": true }
+    },
+    {
+      "id": "POL.SI.02-060",
+      "section": "10.1. Compartilhamento com Terceiros",
+      "page": 13,
+      "quote": "Previamente avaliado pelo Encarregado (DPO) quanto à conformidade com a LGPD. Formalizado em contrato ou aditivo contratual que contenha cláusulas específicas sobre proteção de dados pessoais",
+      "q": "Quem deve avaliar previamente todo compartilhamento de dados pessoais com terceiros quanto à conformidade com a LGPD?",
+      "a": "O Encarregado (DPO).",
+      "choices": ["O Diretor Comercial.", "O CTO.", "O próprio terceiro."],
+      "tf": { "s": "Todo compartilhamento com terceiros deve ser formalizado em contrato ou aditivo com cláusulas de proteção de dados.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-061",
+      "section": "10.1. Compartilhamento com Terceiros",
+      "page": 13,
+      "quote": "Registrado pelo Diretor de Operações para fins de rastreabilidade.",
+      "q": "Quem registra os compartilhamentos de dados pessoais com terceiros para fins de rastreabilidade?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O colaborador que compartilhou.", "O terceiro recebedor."],
+      "tf": { "s": "O compartilhamento com terceiros é registrado pelo CTO.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-062",
+      "section": "10.2. Transferência Internacional de Dados",
+      "page": 13,
+      "quote": "O Encarregado (DPO) é responsável por avaliar, nos contratos com esses provedores, se há garantias adequadas de proteção de dados pessoais transferidos internacionalmente, conforme exigido pelo Art. 33 da LGPD.",
+      "q": "Qual artigo da LGPD trata da transferência internacional de dados, citado na POL.SI.02?",
+      "a": "Art. 33.",
+      "choices": ["Art. 14.", "Art. 41.", "Art. 7º."],
+      "tf": { "s": "O DPO avalia nos contratos com provedores internacionais se há garantias adequadas de proteção de dados.", "v": true },
+      "cloze": { "text": "A transferência internacional de dados segue o Art. ___ da LGPD.", "a": "33" }
+    },
+    {
+      "id": "POL.SI.02-063",
+      "section": "10.2. Transferência Internacional de Dados",
+      "page": 13,
+      "quote": "a AvantSoft assegura que os provedores selecionados adotam padrões de proteção de dados compatíveis com a LGPD, incluindo certificações reconhecidas internacionalmente (como ISO 27001).",
+      "q": "Qual certificação é citada como exemplo de padrão adotado pelos provedores de nuvem internacionais?",
+      "a": "ISO 27001.",
+      "choices": ["ISO 9001.", "PCI DSS.", "SOC 1."],
+      "tf": { "s": "A AvantSoft não utiliza provedores de nuvem com servidores fora do Brasil.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-064",
+      "section": "11. Gestão de Incidentes Envolvendo Dados Pessoais",
+      "page": 14,
+      "quote": "Incidentes de segurança que envolvam dados pessoais devem ser tratados com prioridade e seguir o PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança (item 4.5).",
+      "q": "Qual procedimento deve ser seguido em incidentes de segurança que envolvam dados pessoais?",
+      "a": "PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança (item 4.5).",
+      "choices": ["PRC.SI.01 – Procedimento de Documentação e Controle de Registros.", "PRC.RH.02 – Procedimento de Desligamento.", "DOC.SI.03 – Metodologia de Riscos."],
+      "tf": { "s": "Incidentes com dados pessoais seguem o PRC.SI.01.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-065",
+      "section": "11. Gestão de Incidentes Envolvendo Dados Pessoais",
+      "page": 14,
+      "quote": "Comunicar o fato ao Encarregado (DPO) em até 24 horas após a identificação.",
+      "q": "Em quanto tempo um incidente com dados pessoais deve ser comunicado ao Encarregado (DPO)?",
+      "a": "Em até 24 horas após a identificação.",
+      "choices": ["Em até 3 dias úteis.", "Em até 72 horas.", "Em até 15 dias corridos."],
+      "tf": { "s": "O incidente deve ser comunicado ao DPO em até 24 horas após a identificação.", "v": true },
+      "cloze": { "text": "O incidente deve ser comunicado ao DPO em até ___ horas após a identificação.", "a": "24" }
+    },
+    {
+      "id": "POL.SI.02-066",
+      "section": "11. Gestão de Incidentes Envolvendo Dados Pessoais",
+      "page": 14,
+      "quote": "Quando a AvantSoft atuar como Controladora, avaliar a necessidade de comunicar o incidente à ANPD e aos titulares afetados, conforme Art. 48 da LGPD, no prazo de até 3 (três) dias úteis após o conhecimento do incidente, conforme a Resolução CD/ANPD nº 15/2024.",
+      "q": "Como Controladora, em que prazo a AvantSoft deve comunicar o incidente à ANPD e aos titulares, quando necessário?",
+      "a": "Até 3 dias úteis após o conhecimento do incidente.",
+      "choices": ["Até 24 horas.", "Até 15 dias corridos.", "Até 30 dias."],
+      "tf": { "s": "A comunicação à ANPD deve ocorrer em até 3 dias corridos.", "v": false },
+      "cloze": { "text": "A comunicação à ANPD deve ocorrer em até ___ dias úteis após o conhecimento do incidente.", "a": "3" }
+    },
+    {
+      "id": "POL.SI.02-067",
+      "section": "11. Gestão de Incidentes Envolvendo Dados Pessoais",
+      "page": 14,
+      "quote": "Quando a AvantSoft atuar como Operadora, comunicar o incidente ao cliente Controlador no menor prazo possível, conforme contrato.",
+      "q": "Quando atua como Operadora, a quem a AvantSoft comunica o incidente e em que prazo?",
+      "a": "Ao cliente Controlador, no menor prazo possível, conforme contrato.",
+      "choices": ["À ANPD, em até 24 horas.", "Aos titulares, em até 15 dias.", "Ao DPO do cliente, em até 30 dias."],
+      "tf": { "s": "O incidente, as ações adotadas e as lições aprendidas devem ser documentados no registro de incidentes do SGSI.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-068",
+      "section": "11. Gestão de Incidentes Envolvendo Dados Pessoais",
+      "page": 14,
+      "quote": "conforme Art. 48 da LGPD",
+      "q": "Qual artigo da LGPD trata da comunicação de incidentes à ANPD e aos titulares, citado na POL.SI.02?",
+      "a": "Art. 48.",
+      "choices": ["Art. 18.", "Art. 33.", "Art. 41."],
+      "cloze": { "text": "A comunicação de incidentes à ANPD segue o Art. ___ da LGPD.", "a": "48" }
+    },
+    {
+      "id": "POL.SI.02-069",
+      "section": "12. Classificação dos Dados Pessoais",
+      "page": 14,
+      "quote": "todos os dados pessoais tratados pela AvantSoft são classificados, no mínimo, como Restrita, conforme a POL.SI.03 – Política de Classificação e Transferência de Informações.",
+      "q": "Qual é a classificação mínima de todo dado pessoal tratado pela AvantSoft?",
+      "a": "Restrita.",
+      "choices": ["Uso Interno.", "Pública.", "Confidencial."],
+      "tf": { "s": "Dados pessoais são classificados, no mínimo, como Uso Interno.", "v": false },
+      "cloze": { "text": "Todos os dados pessoais são classificados, no mínimo, como ___.", "a": "Restrita" }
+    },
+    {
+      "id": "POL.SI.02-070",
+      "section": "12. Classificação dos Dados Pessoais",
+      "page": 14,
+      "quote": "Dados pessoais em trânsito devem ser protegidos por criptografia.",
+      "q": "Como devem ser protegidos os dados pessoais em trânsito?",
+      "a": "Por criptografia.",
+      "choices": ["Por compressão de arquivos.", "Por senha no nome do arquivo.", "Não há exigência específica."],
+      "tf": { "s": "Dados pessoais em trânsito devem ser protegidos por criptografia.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-071",
+      "section": "12. Classificação dos Dados Pessoais",
+      "page": 14,
+      "quote": "Os prazos de retenção de cada categoria de dados pessoais estão definidos no Inventário de Dados Pessoais, que integra o FOR.SI.03 – Inventário de Ativos. Ao fim do prazo, os dados são eliminados conforme a POL.SI.09 – Política de Descarte e Destruição, com registro da eliminação.",
+      "q": "Conforme qual política os dados pessoais são eliminados ao fim do prazo de retenção?",
+      "a": "POL.SI.09 – Política de Descarte e Destruição.",
+      "choices": ["POL.SI.04 – Política de Desenvolvimento Seguro.", "POL.SI.07 – Política de BYOD.", "POL.SI.01 – Política de Segurança da Informação."],
+      "tf": { "s": "Os prazos de retenção de cada categoria de dados pessoais estão no Inventário de Dados Pessoais (FOR.SI.03).", "v": true }
+    },
+    {
+      "id": "POL.SI.02-072",
+      "section": "12. Classificação dos Dados Pessoais",
+      "page": 14,
+      "quote": "Para os dados tratados em nome de clientes, a retenção e a eliminação seguem as instruções do cliente Controlador.",
+      "q": "Quem define a retenção e eliminação dos dados tratados em nome de clientes?",
+      "a": "O cliente Controlador, por meio de suas instruções.",
+      "choices": ["O Encarregado (DPO) da AvantSoft.", "O CTO.", "A POL.SI.09, independentemente do cliente."],
+      "tf": { "s": "Para dados de clientes, a retenção segue sempre o Inventário de Dados Pessoais da AvantSoft.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-073",
+      "section": "13. Violações e Sanções",
+      "page": 15,
+      "quote": "Rescisão do contrato de trabalho por justa causa, nos casos de descumprimento grave ou reincidente.",
+      "q": "Segundo a POL.SI.02, em que casos cabe rescisão do contrato de trabalho por justa causa?",
+      "a": "Nos casos de descumprimento grave ou reincidente.",
+      "choices": ["Em qualquer primeira falha leve.", "Somente após condenação criminal.", "Nunca, apenas advertência."],
+      "tf": { "s": "A suspensão temporária de acesso a sistemas e dados é uma sanção prevista para colaboradores.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-074",
+      "section": "13. Violações e Sanções",
+      "page": 15,
+      "quote": "Rescisão imediata do contrato, sem ônus para a AvantSoft, em casos de violação grave.",
+      "q": "Qual sanção a POL.SI.02 prevê para fornecedores em casos de violação grave?",
+      "a": "Rescisão imediata do contrato, sem ônus para a AvantSoft.",
+      "choices": ["Apenas advertência verbal.", "Suspensão de pagamento por 30 dias.", "Transferência do contrato para outro fornecedor."],
+      "tf": { "s": "Fornecedores podem sofrer multas contratuais previstas no contrato de prestação de serviços.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-075",
+      "section": "14. Comunicação e Conscientização",
+      "page": 15,
+      "quote": "Esta Política deve ser comunicada a todos os colaboradores e prestadores de serviços da AvantSoft no momento do onboarding e sempre que houver atualização relevante.",
+      "q": "Quando a POL.SI.02 deve ser comunicada aos colaboradores e prestadores de serviços?",
+      "a": "No momento do onboarding e sempre que houver atualização relevante.",
+      "choices": ["Apenas no desligamento.", "Somente a cada dois anos.", "Somente quando houver incidente."],
+      "tf": { "s": "A POL.SI.02 é comunicada apenas no desligamento do colaborador.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-076",
+      "section": "14. Comunicação e Conscientização",
+      "page": 15,
+      "quote": "Esta Política é comunicada às partes externas (clientes e fornecedores) mediante disponibilização nos contratos firmados ou mediante solicitação formal.",
+      "q": "Como a POL.SI.02 é comunicada às partes externas (clientes e fornecedores)?",
+      "a": "Mediante disponibilização nos contratos firmados ou mediante solicitação formal.",
+      "choices": ["Publicação em repositório público.", "Envio automático por WhatsApp.", "Não é comunicada a partes externas."],
+      "tf": { "s": "O DPO deve incluir o tema de privacidade nos treinamentos de segurança da informação do SGSI.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-077",
+      "section": "15. Suporte para Implementação",
+      "page": 16,
+      "quote": "A Diretoria da AvantSoft reafirma seu comprometimento com a proteção de dados pessoais e com a implementação efetiva desta Política, assegurando os recursos humanos, técnicos e financeiros necessários para a sua execução.",
+      "q": "Quem assegura os recursos humanos, técnicos e financeiros para a execução da Política de Privacidade?",
+      "a": "A Diretoria da AvantSoft.",
+      "choices": ["O Encarregado (DPO).", "O CTO.", "Os clientes."],
+      "tf": { "s": "A Diretoria da AvantSoft assegura os recursos necessários à execução da Política de Privacidade.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-078",
+      "section": "16. Gestão de Registros",
+      "page": 16,
+      "quote": "Registro de solicitações de titulares | Sistema de chamados (GLPI) | Encarregado (DPO) | Acesso restrito; backup; controle de versão | 5 anos",
+      "q": "Qual é o tempo de retenção do registro de solicitações de titulares?",
+      "a": "5 anos.",
+      "choices": ["3 anos.", "10 anos.", "1 ano."],
+      "tf": { "s": "O registro de solicitações de titulares é retido por 3 anos.", "v": false },
+      "cloze": { "text": "O registro de solicitações de titulares é retido por ___.", "a": "5 anos" }
+    },
+    {
+      "id": "POL.SI.02-079",
+      "section": "16. Gestão de Registros",
+      "page": 16,
+      "quote": "Registro de incidentes envolvendo dados pessoais | Sistema de chamados (GLPI) | Encarregado (DPO) | Acesso restrito; backup; controle de versão | 5 anos",
+      "q": "Quem é o responsável pelo registro de incidentes envolvendo dados pessoais e onde ele é armazenado?",
+      "a": "Encarregado (DPO); sistema de chamados (GLPI).",
+      "choices": ["CTO; GitHub.", "Diretor de Operações; Google Drive.", "RH; 1Password."],
+      "tf": { "s": "O registro de incidentes envolvendo dados pessoais é retido por 5 anos.", "v": true }
+    },
+    {
+      "id": "POL.SI.02-080",
+      "section": "16. Gestão de Registros",
+      "page": 16,
+      "quote": "Autorizações para uso de dados reais em ambientes não produtivos | Sistema de chamados (GLPI) | Diretor de Operações | Acesso restrito; backup | 5 anos",
+      "q": "Quem é o responsável pelo registro de autorizações para uso de dados reais em ambientes não produtivos?",
+      "a": "Diretor de Operações.",
+      "choices": ["Encarregado (DPO).", "CTO.", "Gestor Comercial."],
+      "tf": { "s": "As autorizações para uso de dados reais em ambientes não produtivos são retidas por 10 anos.", "v": false }
+    },
+    {
+      "id": "POL.SI.02-081",
+      "section": "17. Validade e Gestão de Documentos",
+      "page": 16,
+      "quote": "O proprietário do documento é o Diretor de Operações (DPO), que deve verificar e, se necessário, atualizar este documento pelo menos uma vez a cada 12 (doze) meses",
+      "q": "Com que frequência mínima a POL.SI.02 deve ser verificada e, se necessário, atualizada?",
+      "a": "Pelo menos uma vez a cada 12 meses.",
+      "choices": ["A cada 6 meses.", "A cada 24 meses.", "A cada 36 meses."],
+      "tf": { "s": "O proprietário da POL.SI.02 é o Diretor de Operações (DPO).", "v": true },
+      "cloze": { "text": "A POL.SI.02 deve ser verificada pelo menos uma vez a cada ___ meses.", "a": "12" }
+    }
+  ]
+}

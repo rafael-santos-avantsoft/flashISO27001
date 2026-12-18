@@ -1,0 +1,472 @@
+{
+  "doc": "POL.SI.13",
+  "title": "Política de Gestão de Vulnerabilidades Técnicas",
+  "file": "POL.SI.13 - Política de Gestão de Vulnerabilidades Técnicas - v1.0 - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações (Gestor do SGSI)",
+  "cards": [
+    {
+      "id": "POL.SI.13-001",
+      "section": "1.1. Finalidade",
+      "page": 2,
+      "quote": "O objetivo desta Política é definir as diretrizes, responsabilidades e prazos para a identificação, avaliação, correção e prevenção de vulnerabilidades técnicas, bem como para a aplicação de atualizações de segurança, nos ativos tecnológicos sob gestão direta da AvantSoft",
+      "q": "A POL.SI.13 define diretrizes, responsabilidades e prazos para quais atividades relativas a vulnerabilidades técnicas?",
+      "a": "Identificação, avaliação, correção e prevenção (além da aplicação de atualizações de segurança).",
+      "choices": ["Apenas o desenvolvimento seguro de código.", "Somente o backup e a restauração de sistemas.", "Apenas a contratação de serviços SaaS."],
+      "tf": { "s": "A POL.SI.13 se aplica aos ativos tecnológicos sob gestão direta da AvantSoft.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-002",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Máquinas virtuais e demais recursos de Infraestrutura como Serviço (IaaS) contratados junto a provedores de nuvem para suporte aos processos de desenvolvimento, testes e operação;",
+      "q": "Quais categorias de ativos tecnológicos estão no escopo da POL.SI.13?",
+      "a": "Máquinas virtuais/recursos IaaS, plataformas e serviços self-hosted e estações de trabalho (corporativas ou BYOD).",
+      "choices": ["Plataformas SaaS e servidores físicos próprios.", "Somente código-fonte e bibliotecas das aplicações.", "Equipamentos de rede, storages e data centers próprios."],
+      "tf": { "s": "Máquinas virtuais IaaS contratadas junto a provedores de nuvem estão no escopo da POL.SI.13.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-003",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Plataformas e serviços self-hosted operados pela AvantSoft sobre essa infraestrutura, como ferramenta de rastreamento de erros, plataforma de hospedagem de serviços (PaaS), servidor de proxy reverso, ferramenta de automação de processos e sistemas internos;",
+      "q": "Cite exemplos de plataformas self-hosted no escopo da POL.SI.13.",
+      "a": "Ferramenta de rastreamento de erros, plataforma de hospedagem de serviços (PaaS), servidor de proxy reverso, ferramenta de automação de processos e sistemas internos.",
+      "choices": ["Google Workspace, Jira e Figma.", "Gmail, 1Password e ClickSign.", "Equipamentos de rede e storages físicos."],
+      "tf": { "s": "Servidor de proxy reverso operado pela AvantSoft é exemplo de plataforma self-hosted em escopo.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-004",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Estações de trabalho (notebooks e desktops) utilizadas pelos colaboradores para o exercício de suas atividades, sejam de propriedade da AvantSoft ou dispositivos pessoais no modelo BYOD (Bring Your Own Device).",
+      "q": "Estações de trabalho pessoais (BYOD) estão no escopo da POL.SI.13?",
+      "a": "Sim, notebooks e desktops corporativos ou pessoais (BYOD).",
+      "choices": ["Não, apenas as estações corporativas.", "Não, estações de trabalho estão fora do escopo.", "Apenas desktops, não notebooks."],
+      "tf": { "s": "Dispositivos pessoais no modelo BYOD ficam fora do escopo da POL.SI.13.", "v": false },
+      "cloze": { "text": "Estão no escopo as estações de trabalho de propriedade da AvantSoft ou dispositivos pessoais no modelo ___.", "a": "BYOD" }
+    },
+    {
+      "id": "POL.SI.13-005",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Vulnerabilidades de código-fonte, de dependências e bibliotecas de aplicações desenvolvidas pela AvantSoft, tratadas na POL.SI.04 – Política de Desenvolvimento Seguro, por meio de práticas de SAST e SCA integradas ao ciclo de desenvolvimento;",
+      "q": "Onde são tratadas as vulnerabilidades de código-fonte, dependências e bibliotecas das aplicações da AvantSoft?",
+      "a": "Na POL.SI.04 – Política de Desenvolvimento Seguro (via SAST e SCA).",
+      "choices": ["Na POL.SI.13, por scan trimestral.", "Na POL.SI.12 – Política de Segurança para Serviços em Nuvem.", "Na POL.SI.11 – Política de Segurança com Fornecedores."],
+      "tf": { "s": "Vulnerabilidades de código-fonte são tratadas na POL.SI.04 por meio de práticas de SAST e SCA.", "v": true },
+      "cloze": { "text": "Vulnerabilidades de código e dependências são tratadas na POL.SI.04 por meio de práticas de SAST e ___.", "a": "SCA" }
+    },
+    {
+      "id": "POL.SI.13-006",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Plataformas contratadas no modelo SaaS (Software as a Service), cuja responsabilidade pela identificação e correção de vulnerabilidades técnicas na infraestrutura subjacente é do próprio fornecedor, em razão do modelo de responsabilidade compartilhada da computação em nuvem.",
+      "q": "Por que as plataformas SaaS estão fora do escopo da POL.SI.13?",
+      "a": "Porque a identificação e correção de vulnerabilidades na infraestrutura subjacente é do próprio fornecedor (responsabilidade compartilhada).",
+      "choices": ["Porque são cobertas pelo scan trimestral da AvantSoft.", "Porque são tratadas pela POL.SI.04.", "Porque não armazenam dados da AvantSoft."],
+      "tf": { "s": "As plataformas SaaS estão no escopo da varredura de vulnerabilidades da AvantSoft.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-007",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "A operação dessa infraestrutura e a execução das atividades desta Política podem ser realizadas por fornecedor contratado, conforme a POL.SI.11 – Política de Segurança com Fornecedores, permanecendo a responsabilidade com a AvantSoft.",
+      "q": "Se as atividades da POL.SI.13 forem executadas por fornecedor contratado, com quem fica a responsabilidade?",
+      "a": "Com a AvantSoft.",
+      "choices": ["Com o fornecedor contratado.", "Com o provedor de nuvem.", "É dividida igualmente entre fornecedor e AvantSoft."],
+      "tf": { "s": "Quando um fornecedor executa as atividades da POL.SI.13, a responsabilidade passa a ser do fornecedor.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-008",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "A AvantSoft não mantém infraestrutura física própria de servidores, redes corporativas ou data centers, conforme descrito no DOC.SI.01 – Manual de Gestão do SGSI.",
+      "q": "Por que a POL.SI.13 não trata de equipamentos de rede, storages ou servidores físicos?",
+      "a": "Porque a AvantSoft não mantém infraestrutura física própria de servidores, redes corporativas ou data centers.",
+      "choices": ["Porque esses equipamentos são tratados na POL.SI.14.", "Porque são de responsabilidade da Responsável de RH.", "Porque são verificados apenas anualmente."],
+      "tf": { "s": "A AvantSoft mantém data center próprio, tratado em política específica.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-009",
+      "section": "1.3. Usuários",
+      "page": 2,
+      "quote": "Os usuários deste documento são o CTO (ou o Responsável de TI por ele designado), o Diretor de Operações (Gestor do SGSI), a Responsável de RH, os colaboradores da área de Tecnologia envolvidos na administração de infraestrutura e plataformas",
+      "q": "Quem são os usuários da POL.SI.13?",
+      "a": "CTO (ou Responsável de TI designado), Diretor de Operações (Gestor do SGSI), Responsável de RH, colaboradores de Tecnologia que administram infraestrutura e todos que usam estações de trabalho corporativas ou BYOD.",
+      "choices": ["Somente o CTO e a equipe de infraestrutura.", "Somente o Diretor de Operações.", "Apenas fornecedores de nuvem contratados."],
+      "tf": { "s": "A Responsável de RH está entre os usuários da POL.SI.13.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-010",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "Norma ISO/IEC 27001, cláusula A.8.8 (Gestão de Vulnerabilidades Técnicas)",
+      "q": "Qual cláusula da ISO/IEC 27001 trata da Gestão de Vulnerabilidades Técnicas, referenciada na POL.SI.13?",
+      "a": "A.8.8.",
+      "choices": ["A.8.13.", "A.5.23.", "A.8.1."],
+      "tf": { "s": "A cláusula A.8.1 (Dispositivos de Usuário Final) também é referenciada pela POL.SI.13.", "v": true },
+      "cloze": { "text": "A POL.SI.13 referencia a ISO/IEC 27001, cláusula ___ (Gestão de Vulnerabilidades Técnicas).", "a": "A.8.8" }
+    },
+    {
+      "id": "POL.SI.13-011",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Patch de segurança: atualização disponibilizada pelo fabricante ou mantenedor de um sistema, software ou plataforma com o objetivo de corrigir vulnerabilidades ou falhas de segurança identificadas.",
+      "q": "Como a POL.SI.13 define patch de segurança?",
+      "a": "Atualização disponibilizada pelo fabricante ou mantenedor para corrigir vulnerabilidades ou falhas de segurança identificadas.",
+      "choices": ["Processo automatizado de varredura de vulnerabilidades.", "Identificador público de uma vulnerabilidade conhecida.", "Solução de gerenciamento remoto de dispositivos."],
+      "tf": { "s": "Patch de segurança é uma atualização disponibilizada pelo fabricante ou mantenedor para corrigir vulnerabilidades.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-012",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Vulnerabilidade técnica: fraqueza ou falha em software, configuração ou processo que pode ser explorada para comprometer a confidencialidade, integridade ou disponibilidade da informação.",
+      "q": "Como a POL.SI.13 define vulnerabilidade técnica?",
+      "a": "Fraqueza ou falha em software, configuração ou processo que pode ser explorada para comprometer a confidencialidade, integridade ou disponibilidade da informação.",
+      "choices": ["Atualização para corrigir falhas de segurança.", "Incidente de segurança já confirmado.", "Identificador público padronizado de falhas."],
+      "tf": { "s": "Segundo a POL.SI.13, uma vulnerabilidade técnica só pode existir em software, nunca em configuração ou processo.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-013",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Scan de vulnerabilidades: processo automatizado de varredura realizado por ferramenta especializada para identificar vulnerabilidades conhecidas nos ativos tecnológicos em escopo.",
+      "q": "Como se chama o processo automatizado de varredura, feito por ferramenta especializada, para identificar vulnerabilidades conhecidas?",
+      "a": "Scan de vulnerabilidades.",
+      "choices": ["Patch de segurança.", "Teste de restauração.", "MDM."],
+      "cloze": { "text": "___ de vulnerabilidades é o processo automatizado de varredura para identificar vulnerabilidades conhecidas.", "a": "Scan" }
+    },
+    {
+      "id": "POL.SI.13-014",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "CVE (Common Vulnerabilities and Exposures): identificador público padronizado atribuído a uma vulnerabilidade de segurança conhecida, utilizado como referência por ferramentas de varredura e boletins de segurança.",
+      "q": "O que é CVE, segundo a POL.SI.13?",
+      "a": "Common Vulnerabilities and Exposures: identificador público padronizado atribuído a uma vulnerabilidade de segurança conhecida.",
+      "choices": ["Ferramenta de varredura de vulnerabilidades.", "Solução de gerenciamento de dispositivos móveis.", "Política interna de correção de falhas."],
+      "tf": { "s": "CVE é um identificador privado criado pela AvantSoft para suas vulnerabilidades internas.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-015",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "IaaS (Infrastructure as a Service): modelo de serviço em nuvem no qual o provedor disponibiliza a infraestrutura computacional (máquinas virtuais, armazenamento e rede), cabendo à AvantSoft a administração do sistema operacional, das plataformas e das aplicações instaladas.",
+      "q": "No modelo IaaS, o que cabe à AvantSoft administrar?",
+      "a": "O sistema operacional, as plataformas e as aplicações instaladas.",
+      "choices": ["Nada; tudo é gerido pelo provedor.", "Apenas as configurações da aplicação.", "O hardware físico dos servidores."],
+      "tf": { "s": "No SaaS, infraestrutura, plataforma e atualizações são geridas integralmente pelo próprio fornecedor.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-016",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "MDM (Mobile Device Management): solução de gerenciamento de dispositivos adotada pela AvantSoft para aplicação remota de políticas de segurança, monitoramento de conformidade e configuração de estações de trabalho.",
+      "q": "Qual solução a AvantSoft adota para aplicação remota de políticas de segurança e monitoramento de conformidade das estações de trabalho?",
+      "a": "MDM (Mobile Device Management).",
+      "choices": ["CVE.", "SAST.", "Scan de vulnerabilidades."],
+      "cloze": { "text": "O ___ (Mobile Device Management) é usado para aplicação remota de políticas de segurança nas estações de trabalho.", "a": "MDM" }
+    },
+    {
+      "id": "POL.SI.13-017",
+      "section": "4. Gestão de Atualização de Segurança",
+      "page": 4,
+      "quote": "A verificação, avaliação e aplicação de atualizações deve considerar boletins de segurança dos fabricantes, comunicados técnicos, alertas de vulnerabilidades e recomendações publicadas para os sistemas e plataformas utilizados no ambiente da AvantSoft.",
+      "q": "Que fontes devem ser consideradas na verificação, avaliação e aplicação de atualizações?",
+      "a": "Boletins de segurança dos fabricantes, comunicados técnicos, alertas de vulnerabilidades e recomendações publicadas.",
+      "choices": ["Apenas a opinião dos usuários.", "Somente o relatório anual de auditoria.", "Apenas fóruns não oficiais."],
+      "tf": { "s": "Boletins de segurança dos fabricantes devem ser considerados na aplicação de atualizações.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-018",
+      "section": "4. Gestão de Atualização de Segurança",
+      "page": 4,
+      "quote": "A avaliação de risco e a decisão sobre a aplicação, o adiamento ou a não aplicação de uma atualização específica devem ser realizadas pelo Diretor de Operações (Gestor do SGSI), com apoio técnico do CTO",
+      "q": "Quem decide sobre a aplicação, o adiamento ou a não aplicação de uma atualização específica?",
+      "a": "O Diretor de Operações (Gestor do SGSI), com apoio técnico do CTO.",
+      "choices": ["O CTO, sozinho.", "A Responsável de RH.", "O fornecedor contratado."],
+      "tf": { "s": "A decisão de adiar uma atualização cabe exclusivamente ao CTO.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-019",
+      "section": "4.1. Infraestrutura em Nuvem (IaaS) e Plataformas Self-Hosted",
+      "page": 4,
+      "quote": "Mensalmente, o CTO, o Responsável de TI por ele designado ou fornecedor contratado deve avaliar a disponibilidade de atualizações de segurança para os sistemas operacionais das máquinas virtuais e para as plataformas self-hosted em uso",
+      "q": "Com que frequência deve ser avaliada a disponibilidade de atualizações de segurança para as VMs e plataformas self-hosted?",
+      "a": "Mensalmente.",
+      "choices": ["Semanalmente.", "Trimestralmente.", "Semestralmente."],
+      "tf": { "s": "A verificação de atualizações das máquinas virtuais e plataformas self-hosted é trimestral.", "v": false },
+      "cloze": { "text": "___, o CTO, o Responsável de TI ou fornecedor contratado deve avaliar a disponibilidade de atualizações de segurança das VMs.", "a": "Mensalmente" }
+    },
+    {
+      "id": "POL.SI.13-020",
+      "section": "4.1. Infraestrutura em Nuvem (IaaS) e Plataformas Self-Hosted",
+      "page": 4,
+      "quote": "As atualizações consideradas críticas ou relevantes para a segurança devem ser planejadas e aplicadas em janelas de manutenção que minimizem o impacto sobre os ambientes de desenvolvimento e produção",
+      "q": "Como devem ser aplicadas as atualizações críticas ou relevantes para a segurança na infraestrutura em nuvem?",
+      "a": "Planejadas e aplicadas em janelas de manutenção que minimizem o impacto sobre desenvolvimento e produção.",
+      "choices": ["Imediatamente, sem planejamento.", "Somente no ciclo anual de manutenção.", "Apenas pelos próprios usuários finais."],
+      "tf": { "s": "Quando a atualização afeta sistemas que suportam o SDLC, segue-se o fluxo de aprovação de mudanças da POL.SI.04.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-021",
+      "section": "4.1. Infraestrutura em Nuvem (IaaS) e Plataformas Self-Hosted",
+      "page": 4,
+      "quote": "A verificação mensal e as atualizações aplicadas à infraestrutura em nuvem ou às plataformas self-hosted são registradas no sistema de chamados, com indicação dos ativos verificados, das atualizações aplicadas ou pendentes, da data e do responsável pela execução.",
+      "q": "Onde são registradas a verificação mensal e as atualizações aplicadas à infraestrutura em nuvem?",
+      "a": "No sistema de chamados.",
+      "choices": ["No FOR.SI.02.", "No console do antivírus corporativo.", "No Google Drive corporativo."],
+      "tf": { "s": "O registro da verificação mensal deve indicar ativos verificados, atualizações aplicadas ou pendentes, data e responsável.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-022",
+      "section": "4.2. Estações de Trabalho",
+      "page": 4,
+      "quote": "As estações de trabalho utilizadas pelos colaboradores — corporativas ou BYOD — devem permanecer atualizadas com as correções de segurança disponibilizadas pelos fabricantes dos sistemas operacionais e softwares utilizados, conforme já estabelecido na POL.SI.06 – Política de Dispositivo Móvel e Trabalho Remoto.",
+      "q": "Em qual política já está estabelecido que as estações de trabalho devem permanecer atualizadas?",
+      "a": "POL.SI.06 – Política de Dispositivo Móvel e Trabalho Remoto.",
+      "choices": ["POL.SI.04 – Política de Desenvolvimento Seguro.", "POL.SI.11 – Política de Segurança com Fornecedores.", "POL.SI.01 – Política de Segurança da Informação."],
+      "tf": { "s": "Apenas as estações corporativas precisam permanecer atualizadas; as BYOD não.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-023",
+      "section": "4.2. Estações de Trabalho",
+      "page": 5,
+      "quote": "Nos dispositivos corporativos, a gestão das atualizações é realizada por meio da solução de MDM adotada pela AvantSoft, garantindo que as atualizações de sistema operacional sejam verificadas e aplicadas com periodicidade mínima mensal.",
+      "q": "Nos dispositivos corporativos, como e com que periodicidade mínima as atualizações de sistema operacional são verificadas e aplicadas?",
+      "a": "Por meio do MDM, com periodicidade mínima mensal.",
+      "choices": ["Manualmente pelo colaborador, anualmente.", "Por scan de rede, trimestralmente.", "Pelo console do antivírus, semestralmente."],
+      "cloze": { "text": "Nos dispositivos corporativos, as atualizações de SO são verificadas e aplicadas via MDM com periodicidade mínima ___.", "a": "mensal" }
+    },
+    {
+      "id": "POL.SI.13-024",
+      "section": "4.2. Estações de Trabalho",
+      "page": 5,
+      "quote": "Nos dispositivos pessoais (BYOD), a atualização do sistema operacional é responsabilidade do colaborador, conforme a POL.SI.07 – Política de BYOD; a versão do sistema operacional e o status do antivírus são conferidos no acompanhamento mensal, pelo console do antivírus corporativo.",
+      "q": "Nos dispositivos BYOD, de quem é a responsabilidade pela atualização do sistema operacional?",
+      "a": "Do colaborador (conforme a POL.SI.07).",
+      "choices": ["Do CTO.", "Da Responsável de RH.", "Do fornecedor contratado."],
+      "tf": { "s": "Nos dispositivos BYOD, a versão do SO e o status do antivírus são conferidos mensalmente pelo console do antivírus corporativo.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-025",
+      "section": "4.2. Estações de Trabalho",
+      "page": 5,
+      "quote": "A Responsável de RH, por delegação do CTO e conforme a POL.SI.06 – Política de Dispositivo Móvel e Trabalho Remoto, deve monitorar mensalmente o estado de atualização e o status do antivírus das estações de trabalho",
+      "q": "Quem monitora mensalmente o estado de atualização e o status do antivírus das estações de trabalho?",
+      "a": "A Responsável de RH, por delegação do CTO.",
+      "choices": ["O Diretor de Operações.", "O próprio colaborador.", "O fornecedor de nuvem."],
+      "tf": { "s": "O monitoramento mensal das estações de trabalho é feito pelo Diretor de Operações.", "v": false },
+      "cloze": { "text": "A ___, por delegação do CTO, monitora mensalmente o estado de atualização e o antivírus das estações.", "a": "Responsável de RH" }
+    },
+    {
+      "id": "POL.SI.13-026",
+      "section": "4.2. Estações de Trabalho",
+      "page": 5,
+      "quote": "Dispositivos identificados em não conformidade devem ser regularizados no prazo de até 30 (trinta) dias corridos, ou submetidos à avaliação de risco pelo Diretor de Operações quando a regularização não for tecnicamente viável no prazo.",
+      "q": "Qual é o prazo para regularizar estações de trabalho identificadas em não conformidade?",
+      "a": "Até 30 dias corridos.",
+      "choices": ["Até 15 dias corridos.", "Até 7 dias corridos.", "Até 90 dias corridos."],
+      "tf": { "s": "Se a regularização não for viável no prazo, o dispositivo é submetido à avaliação de risco pelo Diretor de Operações.", "v": true },
+      "cloze": { "text": "Dispositivos em não conformidade devem ser regularizados em até ___ dias corridos.", "a": "30" }
+    },
+    {
+      "id": "POL.SI.13-027",
+      "section": "4.2. Estações de Trabalho",
+      "page": 5,
+      "quote": "na correção de dispositivos que apresentem falhas, atraso na aplicação de atualizações, sistema operacional sem suporte do fabricante ou ausência de MDM ou de antivírus ativo.",
+      "q": "Quais situações caracterizam estações de trabalho a serem corrigidas no acompanhamento mensal?",
+      "a": "Falhas, atraso na aplicação de atualizações, sistema operacional sem suporte do fabricante ou ausência de MDM ou de antivírus ativo.",
+      "choices": ["Apenas dispositivos com mais de 5 anos de uso.", "Somente dispositivos sem senha de BIOS.", "Apenas dispositivos sem backup local."],
+      "tf": { "s": "Sistema operacional sem suporte do fabricante é uma das situações que exigem correção do dispositivo.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-028",
+      "section": "5. Gestão de Vulnerabilidades Técnicas",
+      "page": 5,
+      "quote": "A gestão de vulnerabilidades técnicas deve considerar vulnerabilidades identificadas por meio de ferramentas de varredura, boletins de segurança dos fabricantes, alertas de segurança e demais fontes confiáveis de informação sobre vulnerabilidades conhecidas (CVEs).",
+      "q": "Que fontes de vulnerabilidades a gestão de vulnerabilidades técnicas deve considerar?",
+      "a": "Ferramentas de varredura, boletins de segurança dos fabricantes, alertas de segurança e demais fontes confiáveis sobre vulnerabilidades conhecidas (CVEs).",
+      "choices": ["Apenas relatos de usuários.", "Somente auditorias externas anuais.", "Apenas notícias de redes sociais."],
+      "tf": { "s": "A gestão de vulnerabilidades considera apenas os resultados das ferramentas de varredura.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-029",
+      "section": "5.1. Identificação de Vulnerabilidades Técnicas",
+      "page": 5,
+      "quote": "A identificação de vulnerabilidades técnicas nas máquinas virtuais e plataformas self-hosted deve ser realizada por meio de varredura automatizada (scan de vulnerabilidades), com o uso da ferramenta específica, executada com periodicidade mínima trimestral pelo CTO ou por prestador de serviço especializado por ele designado.",
+      "q": "Qual é a periodicidade mínima do scan de vulnerabilidades nas máquinas virtuais e plataformas self-hosted?",
+      "a": "Trimestral.",
+      "choices": ["Mensal.", "Semestral.", "Anual."],
+      "tf": { "s": "O scan de vulnerabilidades das VMs e plataformas self-hosted deve ser no mínimo semestral.", "v": false },
+      "cloze": { "text": "O scan de vulnerabilidades nas VMs e plataformas self-hosted tem periodicidade mínima ___.", "a": "trimestral" }
+    },
+    {
+      "id": "POL.SI.13-030",
+      "section": "5.1. Identificação de Vulnerabilidades Técnicas",
+      "page": 5,
+      "quote": "executada com periodicidade mínima trimestral pelo CTO ou por prestador de serviço especializado por ele designado. O relatório de cada varredura é anexado ao registro da atividade no sistema de chamados.",
+      "q": "Quem executa o scan de vulnerabilidades e onde fica o relatório de cada varredura?",
+      "a": "O CTO ou prestador especializado por ele designado; o relatório é anexado ao registro no sistema de chamados.",
+      "choices": ["A Responsável de RH; no Google Drive.", "O Diretor de Operações; no FOR.SI.03.", "Cada colaborador; no próprio notebook."],
+      "tf": { "s": "O relatório de cada varredura é anexado ao registro da atividade no sistema de chamados.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-031",
+      "section": "5.1. Identificação de Vulnerabilidades Técnicas",
+      "page": 5,
+      "quote": "Em razão de as estações de trabalho operarem majoritariamente em redes domésticas dos colaboradores, sem endereçamento fixo alcançável pela ferramenta de varredura, sua cobertura nesta Política ocorre por meio do monitoramento de conformidade via MDM",
+      "q": "Por que as estações de trabalho não são cobertas por varredura de rede?",
+      "a": "Porque operam majoritariamente em redes domésticas, sem endereçamento fixo alcançável pela ferramenta; são cobertas via MDM (corporativos) e console do antivírus (pessoais).",
+      "choices": ["Porque estão fora do escopo da POL.SI.13.", "Porque são varridas pelo fornecedor de nuvem.", "Porque o scan é feito anualmente pela auditoria."],
+      "tf": { "s": "As estações de trabalho são cobertas pelo scan trimestral de rede.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-032",
+      "section": "5.2. Avaliação de Vulnerabilidades Técnicas",
+      "page": 5,
+      "quote": "As vulnerabilidades identificadas devem ser analisadas pelo CTO, com o apoio do fornecedor que executou a varredura, quando houver, considerando fatores como a criticidade da vulnerabilidade, o impacto potencial no ambiente, a exposição do ativo afetado e a existência de correções disponibilizadas pelo fabricante ou mantenedor.",
+      "q": "Quem analisa as vulnerabilidades identificadas?",
+      "a": "O CTO (com apoio do fornecedor que executou a varredura, quando houver).",
+      "choices": ["O Diretor de Operações.", "A Responsável de RH.", "O CEO."],
+      "tf": { "s": "A exposição do ativo afetado é um dos fatores considerados na análise das vulnerabilidades.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-033",
+      "section": "5.2. Avaliação de Vulnerabilidades Técnicas",
+      "page": 6,
+      "quote": "O Diretor de Operações (Gestor do SGSI) deve ser informado pelo CTO sobre os resultados relevantes das avaliações de vulnerabilidades, cabendo a ele a decisão final sobre as ações necessárias para mitigação, correção, adiamento ou aceitação formal do risco, com registro no sistema de chamados.",
+      "q": "Quem tem a decisão final sobre mitigação, correção, adiamento ou aceitação formal do risco de vulnerabilidades?",
+      "a": "O Diretor de Operações (Gestor do SGSI).",
+      "choices": ["O CTO.", "O fornecedor que executou a varredura.", "A Diretoria Executiva."],
+      "tf": { "s": "A decisão final sobre aceitação formal do risco de uma vulnerabilidade cabe ao CTO.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-034",
+      "section": "5.3. Correção de Vulnerabilidades Técnicas",
+      "page": 6,
+      "quote": "Crítica | Até 15 dias corridos",
+      "q": "Qual é o prazo máximo para correção de uma vulnerabilidade de criticidade Crítica?",
+      "a": "Até 15 dias corridos.",
+      "choices": ["Até 30 dias corridos.", "Até 7 dias corridos.", "Até 48 horas."],
+      "tf": { "s": "Vulnerabilidades críticas devem ser corrigidas em até 15 dias corridos.", "v": true },
+      "cloze": { "text": "Vulnerabilidade de criticidade Crítica: prazo máximo de até ___ dias corridos.", "a": "15" }
+    },
+    {
+      "id": "POL.SI.13-035",
+      "section": "5.3. Correção de Vulnerabilidades Técnicas",
+      "page": 6,
+      "quote": "Alta | Até 30 dias corridos",
+      "q": "Qual é o prazo máximo para correção de uma vulnerabilidade de criticidade Alta?",
+      "a": "Até 30 dias corridos.",
+      "choices": ["Até 15 dias corridos.", "Até 90 dias corridos.", "Até 60 dias corridos."],
+      "tf": { "s": "Vulnerabilidades de criticidade Alta devem ser corrigidas em até 90 dias corridos.", "v": false },
+      "cloze": { "text": "Vulnerabilidade de criticidade Alta: prazo máximo de até ___ dias corridos.", "a": "30" }
+    },
+    {
+      "id": "POL.SI.13-036",
+      "section": "5.3. Correção de Vulnerabilidades Técnicas",
+      "page": 6,
+      "quote": "Média | Até 90 dias corridos",
+      "q": "Qual é o prazo máximo para correção de uma vulnerabilidade de criticidade Média?",
+      "a": "Até 90 dias corridos.",
+      "choices": ["Até 30 dias corridos.", "Até 180 dias corridos.", "Até 60 dias corridos."],
+      "tf": { "s": "Vulnerabilidades de criticidade Média devem ser corrigidas em até 90 dias corridos.", "v": true },
+      "cloze": { "text": "Vulnerabilidade de criticidade Média: prazo máximo de até ___ dias corridos.", "a": "90" }
+    },
+    {
+      "id": "POL.SI.13-037",
+      "section": "5.3. Correção de Vulnerabilidades Técnicas",
+      "page": 6,
+      "quote": "Baixa | Até 180 dias corridos ou próximo ciclo de manutenção",
+      "q": "Qual é o prazo máximo para correção de uma vulnerabilidade de criticidade Baixa?",
+      "a": "Até 180 dias corridos ou próximo ciclo de manutenção.",
+      "choices": ["Até 90 dias corridos.", "Até 365 dias corridos.", "Não há prazo para criticidade Baixa."],
+      "tf": { "s": "Vulnerabilidades de criticidade Baixa não têm prazo máximo de correção.", "v": false },
+      "cloze": { "text": "Vulnerabilidade de criticidade Baixa: até ___ dias corridos ou próximo ciclo de manutenção.", "a": "180" }
+    },
+    {
+      "id": "POL.SI.13-038",
+      "section": "5.3. Correção de Vulnerabilidades Técnicas",
+      "page": 6,
+      "quote": "A correção de vulnerabilidades que impliquem alteração em ambiente de produção deve seguir o mesmo fluxo de aprovação e registro de mudanças aplicável às plataformas afetadas, incluindo a aprovação do CTO",
+      "q": "A correção de vulnerabilidades que altera o ambiente de produção exige a aprovação de quem?",
+      "a": "Do CTO (seguindo o fluxo de aprovação e registro de mudanças).",
+      "choices": ["Da Responsável de RH.", "Do fornecedor de nuvem.", "De nenhum aprovador; é aplicada diretamente."],
+      "tf": { "s": "Correções que alteram produção devem seguir o fluxo de aprovação e registro de mudanças das plataformas afetadas.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-039",
+      "section": "5.3. Correção de Vulnerabilidades Técnicas",
+      "page": 6,
+      "quote": "Caso uma vulnerabilidade não possa ser corrigida dentro do prazo estabelecido, o risco deve ser formalmente avaliado e aprovado pelo Diretor de Operações (Gestor do SGSI), podendo ser aplicados controles compensatórios para mitigação do risco, com registro da justificativa e do novo prazo estimado no sistema de chamados.",
+      "q": "O que acontece quando uma vulnerabilidade não pode ser corrigida no prazo estabelecido?",
+      "a": "O risco é formalmente avaliado e aprovado pelo Diretor de Operações, podendo haver controles compensatórios, com registro da justificativa e do novo prazo no sistema de chamados.",
+      "choices": ["O prazo é automaticamente dobrado, sem registro.", "O ativo é desligado imediatamente.", "O CTO aceita o risco verbalmente."],
+      "tf": { "s": "Quando o prazo não é cumprido, devem ser registrados a justificativa e o novo prazo estimado no sistema de chamados.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-040",
+      "section": "6. Gestão de Registros",
+      "page": 6,
+      "quote": "Registro de scans de vulnerabilidade (relatórios das varreduras) | CTO | Sistema de chamados | Controle de acessos através de usuário e senha e backup. | 3 anos",
+      "q": "Qual é o tempo de retenção dos registros de scans de vulnerabilidade e quem é o responsável?",
+      "a": "3 anos; CTO.",
+      "choices": ["1 ano; CTO.", "5 anos; Diretor de Operações.", "90 dias; Responsável de RH."],
+      "tf": { "s": "Os registros de scans de vulnerabilidade são mantidos por 3 anos no sistema de chamados.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-041",
+      "section": "6. Gestão de Registros",
+      "page": 6,
+      "quote": "Registro de aceitação de risco por prazo de correção não cumprido | Diretor de Operações (Gestor do SGSI) | Sistema de chamados | Controle de acessos através de usuário e senha e backup. | 3 anos",
+      "q": "Quem é o responsável pelo registro de aceitação de risco por prazo de correção não cumprido?",
+      "a": "O Diretor de Operações (Gestor do SGSI).",
+      "choices": ["O CTO.", "A Responsável de RH.", "O fornecedor contratado."],
+      "tf": { "s": "O registro de atualizações e patches aplicados é de responsabilidade do Diretor de Operações.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-042",
+      "section": "6. Gestão de Registros",
+      "page": 6,
+      "quote": "Controle de acessos através de usuário e senha e backup.",
+      "q": "Quais controles de segurança protegem os registros gerados pela POL.SI.13?",
+      "a": "Controle de acessos através de usuário e senha e backup.",
+      "choices": ["Criptografia de ponta a ponta e cofre físico.", "Apenas backup.", "Assinatura eletrônica e carimbo de tempo."],
+      "tf": { "s": "Todos os registros da POL.SI.13 são armazenados no sistema de chamados.", "v": true }
+    },
+    {
+      "id": "POL.SI.13-043",
+      "section": "7. Validade e Gestão de Documentos",
+      "page": 7,
+      "quote": "O proprietário do documento é o Diretor de Operações (Gestor do SGSI), que deve verificar e, se necessário, atualizar o documento pelo menos uma vez a cada 12 (doze) meses, ou sempre que houver mudanças significativas na infraestrutura tecnológica ou no contexto de riscos da AvantSoft.",
+      "q": "Quem é o proprietário da POL.SI.13 e com que frequência mínima deve verificá-la?",
+      "a": "Diretor de Operações (Gestor do SGSI); pelo menos uma vez a cada 12 meses.",
+      "choices": ["CTO; a cada 6 meses.", "Diretor de Operações; a cada 24 meses.", "Responsável de RH; a cada 12 meses."],
+      "tf": { "s": "A POL.SI.13 também deve ser revisada sempre que houver mudanças significativas na infraestrutura tecnológica ou no contexto de riscos.", "v": true },
+      "cloze": { "text": "A POL.SI.13 deve ser verificada pelo menos uma vez a cada ___ meses.", "a": "12" }
+    },
+    {
+      "id": "POL.SI.13-044",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "Código: POL.SI.13 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é a classificação da POL.SI.13?",
+      "a": "Interno.",
+      "choices": ["Público.", "Confidencial.", "Restrito."],
+      "tf": { "s": "A POL.SI.13 é classificada como Confidencial.", "v": false }
+    },
+    {
+      "id": "POL.SI.13-045",
+      "section": "Histórico de Alterações",
+      "page": 7,
+      "quote": "19/08/2026 | 0.1 | Versão inicial, aprovada em 02/09/2026.",
+      "q": "Quando foi aprovada a versão inicial (0.1) da POL.SI.13?",
+      "a": "Em 02/09/2026.",
+      "choices": ["Em 19/08/2026.", "Em 16/12/2026.", "Em 10/09/2026."],
+      "tf": { "s": "A versão 0.1 da POL.SI.13 é datada de 19/08/2026.", "v": true }
+    }
+  ]
+}

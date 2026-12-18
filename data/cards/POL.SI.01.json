@@ -1,0 +1,1348 @@
+{
+  "doc": "POL.SI.01",
+  "title": "Política de Segurança da Informação",
+  "file": "POL.SI.01 - Política de Segurança da Informação.docx - Clicksign.pdf",
+  "version": "2.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações",
+  "cards": [
+    {
+      "id": "POL.SI.01-001",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "Código: POL.SI.01 | Versão: 2.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é o nível de classificação da POL.SI.01 – Política de Segurança da Informação?",
+      "a": "Interno.",
+      "choices": [
+        "Pública.",
+        "Restrita.",
+        "Confidencial."
+      ],
+      "tf": {
+        "s": "A POL.SI.01 está na versão 2.0, de 16/12/2026.",
+        "v": true
+      },
+      "cloze": {
+        "text": "A POL.SI.01 é classificada como ___.",
+        "a": "Interno"
+      }
+    },
+    {
+      "id": "POL.SI.01-002",
+      "section": "1.1. Finalidade",
+      "page": 2,
+      "quote": "visando proteger a confidencialidade, integridade, disponibilidade e privacidade das informações sob sua guarda.",
+      "q": "Quais propriedades das informações a Política de Segurança da Informação visa proteger?",
+      "a": "Confidencialidade, integridade, disponibilidade e privacidade.",
+      "choices": [
+        "Confidencialidade, autenticidade, rastreabilidade e privacidade.",
+        "Integridade, disponibilidade, legalidade e auditabilidade.",
+        "Confidencialidade, integridade, irretratabilidade e anonimato."
+      ],
+      "tf": {
+        "s": "A Política visa proteger a confidencialidade, integridade, disponibilidade e autenticidade das informações.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-003",
+      "section": "1.1. Finalidade",
+      "page": 2,
+      "quote": "Orientar decisões e controles do SGSI; Demonstrar o compromisso da Alta Direção com a segurança; Promover conformidade com requisitos legais, regulatórios e contratuais aplicáveis; Reduzir riscos por meio de práticas padronizadas e melhoria contínua.",
+      "q": "Cite um dos objetivos principais da POL.SI.01 relacionado à liderança.",
+      "a": "Demonstrar o compromisso da Alta Direção com a segurança.",
+      "choices": [
+        "Delegar a segurança exclusivamente à área de TI.",
+        "Substituir os contratos com fornecedores.",
+        "Eliminar a necessidade de auditorias."
+      ],
+      "tf": {
+        "s": "Um dos objetivos da Política é reduzir riscos por meio de práticas padronizadas e melhoria contínua.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Um dos objetivos é demonstrar o compromisso da ___ com a segurança.",
+        "a": "Alta Direção"
+      }
+    },
+    {
+      "id": "POL.SI.01-004",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Esta Política aplica-se ao SGSI da AvantSoft no escopo definido no DOC.SI.01 – Manual de Gestão do SGSI",
+      "q": "Em qual documento está definido o escopo do SGSI ao qual a POL.SI.01 se aplica?",
+      "a": "DOC.SI.01 – Manual de Gestão do SGSI.",
+      "choices": [
+        "DOC.SI.05 – Lista de Requisitos Legais, Regulatórios e Contratuais.",
+        "FOR.SI.01 – Lista Mestra de Documentos do SGSI.",
+        "DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos."
+      ],
+      "tf": {
+        "s": "O escopo do SGSI está definido no FOR.SI.04 – Tabela de Controles (SOA).",
+        "v": false
+      },
+      "cloze": {
+        "text": "O escopo do SGSI é definido no ___ – Manual de Gestão do SGSI.",
+        "a": "DOC.SI.01"
+      }
+    },
+    {
+      "id": "POL.SI.01-005",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Os sistemas, aplicações, serviços e plataformas tecnológicas sob gestão da AvantSoft, incluindo ambientes em nuvem, locais e híbridos;",
+      "q": "Quais tipos de ambiente tecnológico sob gestão da AvantSoft estão no escopo da POL.SI.01?",
+      "a": "Ambientes em nuvem, locais e híbridos.",
+      "choices": [
+        "Apenas ambientes em nuvem.",
+        "Apenas ambientes locais.",
+        "Apenas ambientes gerenciados pelos clientes."
+      ],
+      "tf": {
+        "s": "O escopo da POL.SI.01 abrange apenas ambientes em nuvem.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-006",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Os ativos de informação (dados, documentos, registros, mídias) em qualquer forma, física ou digital;",
+      "q": "O escopo da POL.SI.01 abrange ativos de informação em qual forma?",
+      "a": "Em qualquer forma, física ou digital.",
+      "choices": [
+        "Somente em forma digital.",
+        "Somente em forma física.",
+        "Somente os armazenados em nuvem."
+      ],
+      "tf": {
+        "s": "Ativos de informação em forma física estão fora do escopo da POL.SI.01.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-007",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "As informações pessoais tratadas no contexto do SGSI, conforme controles e obrigações definidos em documentos complementares, em especial a Política de Privacidade.",
+      "q": "Os controles e obrigações sobre informações pessoais no escopo do SGSI são definidos, em especial, em qual documento complementar?",
+      "a": "Na Política de Privacidade.",
+      "choices": [
+        "Na Política de Senhas.",
+        "No Manual de Gestão do SGSI.",
+        "Na Lista Mestra de Documentos do SGSI."
+      ],
+      "tf": {
+        "s": "Serviços de terceiros que tratem informações sob responsabilidade da AvantSoft estão no escopo da POL.SI.01.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-008",
+      "section": "1.3. Usuários",
+      "page": 3,
+      "quote": "Colaboradores internos (CLT, estagiários, aprendizes e temporários);",
+      "q": "Quais colaboradores internos são obrigados a cumprir a POL.SI.01?",
+      "a": "CLT, estagiários, aprendizes e temporários.",
+      "choices": [
+        "Somente colaboradores CLT.",
+        "Somente gestores e líderes.",
+        "Somente colaboradores da área de TI."
+      ],
+      "tf": {
+        "s": "Estagiários e aprendizes estão dispensados da POL.SI.01.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-009",
+      "section": "1.3. Usuários",
+      "page": 3,
+      "quote": "Terceiros contratados que tratem informações em nome da AvantSoft (incluindo operadores de dados);",
+      "q": "Terceiros contratados que tratam informações em nome da AvantSoft, incluindo operadores de dados, devem cumprir a POL.SI.01?",
+      "a": "Sim, a Política é obrigatória para eles.",
+      "choices": [
+        "Não, apenas colaboradores internos.",
+        "Somente se forem operadores no Brasil.",
+        "Somente após autorização da Diretoria."
+      ],
+      "tf": {
+        "s": "A POL.SI.01 é obrigatória para terceiros contratados que tratem informações em nome da AvantSoft, incluindo operadores de dados.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-010",
+      "section": "1.3. Usuários",
+      "page": 3,
+      "quote": "Gestores e líderes de processos, responsáveis por comunicar, implementar e zelar pelo cumprimento desta Política em suas áreas.",
+      "q": "Quem é responsável por comunicar, implementar e zelar pelo cumprimento da POL.SI.01 em suas áreas?",
+      "a": "Gestores e líderes de processos.",
+      "choices": [
+        "Fornecedores.",
+        "Auditores externos.",
+        "Estagiários."
+      ],
+      "tf": {
+        "s": "Fornecedores são os responsáveis por comunicar, implementar e zelar pelo cumprimento da Política nas áreas da AvantSoft.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-011",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "ISO/IEC 27001 – Cláusulas 5.1, 5.2 e 5.3",
+      "q": "Quais cláusulas da ISO/IEC 27001 são referenciadas pela POL.SI.01?",
+      "a": "Cláusulas 5.1, 5.2 e 5.3.",
+      "choices": [
+        "Cláusulas 6.1, 6.2 e 6.3.",
+        "Cláusulas 9.1, 9.2 e 9.3.",
+        "Cláusulas 4.1, 4.2 e 4.3."
+      ],
+      "tf": {
+        "s": "A POL.SI.01 referencia as cláusulas 9.1, 9.2 e 9.3 da ISO/IEC 27001.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-012",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "ISO/IEC 27001 – Controle A.5.1 e A.5.2",
+      "q": "Quais controles do Anexo A da ISO/IEC 27001 são referenciados pela POL.SI.01?",
+      "a": "A.5.1 e A.5.2.",
+      "choices": [
+        "A.5.12 e A.5.13.",
+        "A.8.10 e A.8.11.",
+        "A.5.34 e A.5.14."
+      ],
+      "tf": {
+        "s": "A POL.SI.01 referencia os controles A.5.1 e A.5.2 da ISO/IEC 27001.",
+        "v": true
+      },
+      "cloze": {
+        "text": "A POL.SI.01 referencia os controles A.5.1 e ___ da ISO/IEC 27001.",
+        "a": "A.5.2"
+      }
+    },
+    {
+      "id": "POL.SI.01-013",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "PRC.SI.01 – Procedimento de Documentação e Controle de Registros",
+      "q": "Qual procedimento referenciado pela POL.SI.01 trata de documentação e controle de registros?",
+      "a": "PRC.SI.01.",
+      "choices": [
+        "PRC.SI.03.",
+        "PRC.RH.02.",
+        "FOR.SI.09."
+      ],
+      "tf": {
+        "s": "O PRC.SI.01 é o Procedimento de Gestão de Incidentes de Segurança.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-014",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Confidencialidade – Implica em impedir o acesso não autorizado, acidental ou intencional, garantindo que apenas pessoas, sistemas, órgãos ou entidades devidamente autorizados tenham acesso à informação.",
+      "q": "Qual propriedade implica impedir o acesso não autorizado, acidental ou intencional, à informação?",
+      "a": "Confidencialidade.",
+      "choices": [
+        "Integridade.",
+        "Disponibilidade.",
+        "Privacidade."
+      ],
+      "tf": {
+        "s": "Confidencialidade garante que apenas pessoas, sistemas, órgãos ou entidades devidamente autorizados tenham acesso à informação.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-015",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Integridade – Refere-se à fidedignidade da informação. Assegurar a integridade significa garantir que a informação não foi modificada, corrompida ou destruída de forma não autorizada, acidental ou intencional.",
+      "q": "Qual propriedade se refere à fidedignidade da informação?",
+      "a": "Integridade.",
+      "choices": [
+        "Confidencialidade.",
+        "Disponibilidade.",
+        "Privacidade."
+      ],
+      "tf": {
+        "s": "Integridade é a garantia de que a informação estará acessível sempre que necessário.",
+        "v": false
+      },
+      "cloze": {
+        "text": "Integridade refere-se à ___ da informação.",
+        "a": "fidedignidade"
+      }
+    },
+    {
+      "id": "POL.SI.01-016",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Disponibilidade – É a garantia de que a informação e os sistemas estarão acessíveis e utilizáveis por pessoas, processos ou sistemas autorizados sempre que necessário, assegurando a continuidade dos serviços da AvantSoft.",
+      "q": "Qual propriedade garante que a informação e os sistemas estarão acessíveis e utilizáveis por autorizados sempre que necessário?",
+      "a": "Disponibilidade.",
+      "choices": [
+        "Integridade.",
+        "Confidencialidade.",
+        "Privacidade."
+      ],
+      "tf": {
+        "s": "A disponibilidade se refere à fidedignidade da informação.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-017",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Privacidade – Refere-se ao direito dos titulares de dados pessoais de terem suas informações protegidas contra acesso, uso ou divulgação não autorizados.",
+      "q": "Segundo a POL.SI.01, a que se refere a Privacidade?",
+      "a": "Ao direito dos titulares de dados pessoais de terem suas informações protegidas contra acesso, uso ou divulgação não autorizados.",
+      "choices": [
+        "À garantia de que os sistemas estarão acessíveis sempre que necessário.",
+        "À fidedignidade da informação.",
+        "Ao direito da empresa de monitorar seus colaboradores."
+      ],
+      "tf": {
+        "s": "Privacidade refere-se à fidedignidade da informação.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-018",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "Dado Pessoal – Informação relacionada a pessoa natural identificada ou identificável, conforme definido pela legislação vigente (Lei nº 13.709/2018 – LGPD).",
+      "q": "Qual lei define Dado Pessoal, segundo a POL.SI.01?",
+      "a": "Lei nº 13.709/2018 – LGPD.",
+      "choices": [
+        "Lei nº 14.063/2020.",
+        "Lei nº 15.352/2026.",
+        "Lei nº 12.965/2014."
+      ],
+      "tf": {
+        "s": "Dado pessoal é informação relacionada a pessoa natural identificada ou identificável.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Dado Pessoal é definido pela Lei nº ___ – LGPD.",
+        "a": "13.709/2018"
+      }
+    },
+    {
+      "id": "POL.SI.01-019",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "Ativo de Informação – Qualquer dado, sistema, infraestrutura, processo, pessoa ou recurso que possua valor para a AvantSoft e que seja essencial à operação e aos objetivos do SGSI.",
+      "q": "Segundo a POL.SI.01, uma pessoa pode ser considerada um Ativo de Informação?",
+      "a": "Sim, se possuir valor para a AvantSoft e for essencial à operação e aos objetivos do SGSI.",
+      "choices": [
+        "Não, apenas dados e sistemas são ativos.",
+        "Não, apenas infraestrutura física é ativo.",
+        "Somente se for um fornecedor."
+      ],
+      "tf": {
+        "s": "Ativo de Informação inclui apenas dados e sistemas, não pessoas ou processos.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-020",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "Incidente de Segurança da Informação – Evento indesejado, confirmado ou sob suspeita, que possa comprometer a confidencialidade, integridade, disponibilidade ou privacidade das informações, ou que represente violação de políticas e procedimentos internos.",
+      "q": "Um evento ainda sob suspeita pode ser considerado Incidente de Segurança da Informação?",
+      "a": "Sim, o incidente pode ser confirmado ou sob suspeita.",
+      "choices": [
+        "Não, apenas eventos confirmados.",
+        "Somente se houver perda financeira.",
+        "Somente se envolver dados pessoais."
+      ],
+      "tf": {
+        "s": "A violação de políticas e procedimentos internos também caracteriza Incidente de Segurança da Informação.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-021",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "Sistema de Gestão da Segurança da Informação (SGSI) – Parte do sistema de gestão corporativo da AvantSoft responsável pelo planejamento, implementação, monitoramento, manutenção e melhoria contínua da segurança da informação.",
+      "q": "O que significa a sigla SGSI?",
+      "a": "Sistema de Gestão da Segurança da Informação.",
+      "choices": [
+        "Sistema Geral de Suporte à Informação.",
+        "Serviço de Governança de Sistemas Internos.",
+        "Sistema de Garantia da Segurança Interna."
+      ],
+      "cloze": {
+        "text": "SGSI significa Sistema de ___ da Segurança da Informação.",
+        "a": "Gestão"
+      }
+    },
+    {
+      "id": "POL.SI.01-022",
+      "section": "4. Diretrizes de Gestão de Segurança da Informação",
+      "page": 4,
+      "quote": "os critérios de medição de desempenho, conforme os princípios de melhoria contínua estabelecidos pela ISO/IEC 27001:2022.",
+      "q": "Qual versão da norma ISO/IEC 27001 estabelece os princípios de melhoria contínua citados na POL.SI.01?",
+      "a": "ISO/IEC 27001:2022.",
+      "choices": [
+        "ISO/IEC 27001:2013.",
+        "ISO/IEC 27001:2005.",
+        "ISO/IEC 27701:2019."
+      ],
+      "tf": {
+        "s": "A POL.SI.01 segue os princípios de melhoria contínua da ISO/IEC 27001:2013.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-023",
+      "section": "4.1. Objetivos e Medição",
+      "page": 5,
+      "quote": "Garantir a segurança e confiabilidade no ciclo de desenvolvimento de software (SDLC): assegurando que as aplicações e sistemas desenvolvidos sigam práticas de codificação segura, testes de segurança e gestão adequada de vulnerabilidades.",
+      "q": "O que significa SDLC, citado nos objetivos estratégicos do SGSI?",
+      "a": "Ciclo de desenvolvimento de software.",
+      "choices": [
+        "Sistema de Detecção e Lógica de Controles.",
+        "Lista de Controles de Segurança.",
+        "Ciclo de vida de dados pessoais."
+      ],
+      "tf": {
+        "s": "Um objetivo estratégico do SGSI é garantir a segurança e confiabilidade no ciclo de desenvolvimento de software (SDLC).",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-024",
+      "section": "4.1. Objetivos e Medição",
+      "page": 5,
+      "quote": "Assegurar a integridade e disponibilidade dos ambientes de desenvolvimento e produção: garantindo que os repositórios de código, servidores, bancos de dados e pipelines de entrega contínua permaneçam íntegros e disponíveis dentro dos níveis de serviço definidos.",
+      "q": "Qual objetivo estratégico do SGSI envolve repositórios de código, servidores, bancos de dados e pipelines de entrega contínua?",
+      "a": "Assegurar a integridade e disponibilidade dos ambientes de desenvolvimento e produção.",
+      "choices": [
+        "Promover a conscientização e a cultura de segurança.",
+        "Proteger a privacidade dos usuários finais.",
+        "Reduzir os impactos de falhas operacionais."
+      ],
+      "tf": {
+        "s": "Promover a conscientização e a cultura de segurança entre colaboradores e parceiros é um objetivo estratégico do SGSI.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-025",
+      "section": "4.1. Objetivos e Medição",
+      "page": 5,
+      "quote": "A responsabilidade pela definição, acompanhamento e revisão dos objetivos e indicadores cabe ao Diretor de Operações, em conjunto com a Diretoria Executiva.",
+      "q": "A quem cabe a definição, acompanhamento e revisão dos objetivos e indicadores de segurança?",
+      "a": "Ao Diretor de Operações, em conjunto com a Diretoria Executiva.",
+      "choices": [
+        "Ao CTO, em conjunto com o RH.",
+        "Ao Encarregado (DPO), isoladamente.",
+        "Aos gestores de cada área, isoladamente."
+      ],
+      "tf": {
+        "s": "A definição e revisão dos objetivos e indicadores cabe ao CTO.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-026",
+      "section": "4.1. Objetivos e Medição",
+      "page": 5,
+      "quote": "Os objetivos específicos de segurança e seus indicadores mensuráveis são definidos no item 9.1 do “DOC.SI.01 – Manual de Gestão do SGSI” e acompanhados no “FOR.SI.09 – Controle de Indicadores e Cronograma de Atividades do SGSI”.",
+      "q": "Em qual formulário são acompanhados os indicadores de segurança do SGSI?",
+      "a": "FOR.SI.09 – Controle de Indicadores e Cronograma de Atividades do SGSI.",
+      "choices": [
+        "FOR.SI.01 – Lista Mestra de Documentos do SGSI.",
+        "FOR.SI.04 – Tabela de Controles (SOA).",
+        "FOR.SI.02 – Tabela de Avaliação e Tratamento de Riscos."
+      ],
+      "tf": {
+        "s": "Os objetivos específicos e indicadores são definidos no item 9.1 do DOC.SI.01.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Os indicadores são acompanhados no ___ – Controle de Indicadores e Cronograma de Atividades do SGSI.",
+        "a": "FOR.SI.09"
+      }
+    },
+    {
+      "id": "POL.SI.01-027",
+      "section": "4.1. Objetivos e Medição",
+      "page": 5,
+      "quote": "A mensuração dos objetivos será realizada pelo menos a cada seis meses, com base em métricas como número de incidentes, tempo médio de disponibilidade, tempo de resposta a eventos e conformidade com controles críticos.",
+      "q": "Com que frequência mínima os objetivos de segurança devem ser mensurados?",
+      "a": "Pelo menos a cada seis meses.",
+      "choices": [
+        "Pelo menos uma vez por ano.",
+        "Pelo menos a cada três meses.",
+        "Mensalmente."
+      ],
+      "tf": {
+        "s": "A mensuração dos objetivos é feita pelo menos uma vez por ano.",
+        "v": false
+      },
+      "cloze": {
+        "text": "A mensuração dos objetivos será realizada pelo menos a cada ___ meses.",
+        "a": "seis"
+      }
+    },
+    {
+      "id": "POL.SI.01-028",
+      "section": "4.1. Objetivos e Medição",
+      "page": 5,
+      "quote": "com base em métricas como número de incidentes, tempo médio de disponibilidade, tempo de resposta a eventos e conformidade com controles críticos.",
+      "q": "Cite métricas usadas para mensurar os objetivos de segurança.",
+      "a": "Número de incidentes, tempo médio de disponibilidade, tempo de resposta a eventos e conformidade com controles críticos.",
+      "choices": [
+        "Número de colaboradores, faturamento e satisfação dos clientes.",
+        "Quantidade de e-mails enviados e horas trabalhadas.",
+        "Número de commits, linhas de código e deploys."
+      ],
+      "tf": {
+        "s": "O tempo de resposta a eventos é uma das métricas de mensuração dos objetivos.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-029",
+      "section": "4.1. Objetivos e Medição",
+      "page": 6,
+      "quote": "O Diretor de Operações deverá analisar os resultados obtidos, avaliar tendências e reportar à Diretoria durante as Reuniões de Análise Crítica do SGSI",
+      "q": "Em qual ocasião o Diretor de Operações reporta à Diretoria os resultados da mensuração dos objetivos?",
+      "a": "Durante as Reuniões de Análise Crítica do SGSI.",
+      "choices": [
+        "Nas auditorias externas de certificação.",
+        "No onboarding de novos colaboradores.",
+        "Em reuniões semanais de projeto."
+      ],
+      "tf": {
+        "s": "Os resultados da mensuração dos objetivos são reportados à Diretoria apenas nas auditorias externas.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-030",
+      "section": "4.2. Responsabilidades",
+      "page": 6,
+      "quote": "Prover os recursos humanos, tecnológicos e financeiros necessários para o planejamento, implementação e manutenção do SGSI;",
+      "q": "Quem deve prover os recursos humanos, tecnológicos e financeiros necessários ao SGSI?",
+      "a": "A Diretoria Executiva.",
+      "choices": [
+        "O Diretor de Operações.",
+        "Os colaboradores.",
+        "Os fornecedores."
+      ],
+      "tf": {
+        "s": "Prover recursos humanos, tecnológicos e financeiros para o SGSI é responsabilidade dos fornecedores.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-031",
+      "section": "4.2. Responsabilidades",
+      "page": 6,
+      "quote": "Aprovar políticas, planos e revisões relacionados à segurança da informação;",
+      "q": "Quem aprova políticas, planos e revisões relacionados à segurança da informação?",
+      "a": "A Diretoria Executiva.",
+      "choices": [
+        "Os gestores de cada área.",
+        "O Encarregado (DPO).",
+        "O CTO."
+      ],
+      "tf": {
+        "s": "A Diretoria Executiva aprova políticas, planos e revisões relacionados à segurança da informação.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-032",
+      "section": "4.2. Responsabilidades",
+      "page": 6,
+      "quote": "É o responsável direto pela implementação, operação, manutenção e melhoria contínua do SGSI;",
+      "q": "Quem é o responsável direto pela implementação, operação, manutenção e melhoria contínua do SGSI?",
+      "a": "O Diretor de Operações.",
+      "choices": [
+        "A Diretoria Executiva.",
+        "O CTO.",
+        "O RH."
+      ],
+      "tf": {
+        "s": "O CTO é o responsável direto pela implementação e operação do SGSI.",
+        "v": false
+      },
+      "cloze": {
+        "text": "O ___ é o responsável direto pela implementação, operação, manutenção e melhoria contínua do SGSI.",
+        "a": "Diretor de Operações"
+      }
+    },
+    {
+      "id": "POL.SI.01-033",
+      "section": "4.2. Responsabilidades",
+      "page": 6,
+      "quote": "Monitorar o desempenho do SGSI, consolidar indicadores e reportar resultados à Diretoria Executiva;",
+      "q": "A quem o Diretor de Operações reporta os resultados e indicadores do SGSI?",
+      "a": "À Diretoria Executiva.",
+      "choices": [
+        "À ANPD.",
+        "Aos clientes.",
+        "Ao RH."
+      ],
+      "tf": {
+        "s": "O Diretor de Operações monitora o desempenho do SGSI e reporta resultados à Diretoria Executiva.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-034",
+      "section": "4.2. Responsabilidades",
+      "page": 6,
+      "quote": "Definir e executar programas de conscientização e treinamento em segurança da informação, garantindo que todos os colaboradores compreendam suas responsabilidades, incluindo temas relacionados ao desenvolvimento seguro de software e proteção de dados;",
+      "q": "Quem define e executa os programas de conscientização e treinamento em segurança da informação?",
+      "a": "O Diretor de Operações.",
+      "choices": [
+        "A Diretoria Executiva.",
+        "Os fornecedores.",
+        "O Jurídico."
+      ],
+      "tf": {
+        "s": "Os programas de conscientização e treinamento são definidos pelo RH.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-035",
+      "section": "4.2. Responsabilidades",
+      "page": 7,
+      "quote": "Autorizar, quando aplicável, a comunicação externa de informações relacionadas ao SGSI e aprovar a divulgação de políticas para partes interessadas externas.",
+      "q": "Quem autoriza a comunicação externa de informações relacionadas ao SGSI e aprova a divulgação de políticas para partes externas?",
+      "a": "O Diretor de Operações.",
+      "choices": [
+        "Qualquer colaborador.",
+        "O gestor comercial.",
+        "O fornecedor envolvido."
+      ],
+      "tf": {
+        "s": "O Diretor de Operações aprova a divulgação de políticas para partes interessadas externas.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Cabe ao ___ autorizar a comunicação externa de informações relacionadas ao SGSI.",
+        "a": "Diretor de Operações"
+      }
+    },
+    {
+      "id": "POL.SI.01-036",
+      "section": "4.2. Responsabilidades",
+      "page": 7,
+      "quote": "Proteger os ativos de informação sob sua guarda, garantindo sua confidencialidade, integridade e disponibilidade, incluindo códigos fontes, credenciais, documentos e registros sob sua guarda;",
+      "q": "Quais exemplos de ativos sob sua guarda os colaboradores devem proteger, segundo a POL.SI.01?",
+      "a": "Códigos fontes, credenciais, documentos e registros.",
+      "choices": [
+        "Apenas equipamentos físicos.",
+        "Apenas e-mails pessoais.",
+        "Apenas contratos assinados."
+      ],
+      "tf": {
+        "s": "Os colaboradores devem proteger códigos fontes e credenciais sob sua guarda.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-037",
+      "section": "4.2. Responsabilidades",
+      "page": 7,
+      "quote": "Reportar imediatamente incidentes, fragilidades ou suspeitas de violação de segurança da informação, conforme os procedimentos estabelecidos;",
+      "q": "Quando os colaboradores devem reportar incidentes, fragilidades ou suspeitas de violação de segurança?",
+      "a": "Imediatamente.",
+      "choices": [
+        "Em até 7 dias.",
+        "Na próxima Reunião de Análise Crítica.",
+        "Somente se o incidente for confirmado."
+      ],
+      "tf": {
+        "s": "Colaboradores devem reportar suspeitas de violação somente após confirmá-las.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-038",
+      "section": "4.2. Responsabilidades",
+      "page": 7,
+      "quote": "Cooperar com auditorias, revisões e avaliações relacionadas ao SGSI.",
+      "q": "Cooperar com auditorias, revisões e avaliações do SGSI é responsabilidade de quem, segundo o item 4.2 c)?",
+      "a": "Dos colaboradores da AvantSoft.",
+      "choices": [
+        "Somente da Diretoria Executiva.",
+        "Somente dos auditores.",
+        "Somente dos fornecedores."
+      ],
+      "tf": {
+        "s": "Participar de treinamentos e campanhas de conscientização é responsabilidade dos colaboradores.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-039",
+      "section": "4.2. Responsabilidades",
+      "page": 7,
+      "quote": "Reportar imediatamente quaisquer incidentes de segurança que possam afetar as operações, dados ou sistemas da AvantSoft.",
+      "q": "O que fornecedores, parceiros e prestadores de serviços devem fazer diante de incidentes que possam afetar a AvantSoft?",
+      "a": "Reportar imediatamente.",
+      "choices": [
+        "Resolver sozinhos e informar no fim do contrato.",
+        "Reportar apenas à ANPD.",
+        "Reportar apenas se houver dano financeiro."
+      ],
+      "tf": {
+        "s": "Fornecedores devem cumprir os requisitos de segurança da informação definidos pela AvantSoft.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-040",
+      "section": "4.3. Requisitos de Segurança da Informação",
+      "page": 8,
+      "quote": "Os requisitos são identificados e mantidos atualizados através do documento “DOC.SI.05 - Lista de Requisitos Legais, Regulatórios e Contratuais”",
+      "q": "Em qual documento os requisitos legais, regulatórios e contratuais são identificados e mantidos?",
+      "a": "DOC.SI.05 – Lista de Requisitos Legais, Regulatórios e Contratuais.",
+      "choices": [
+        "DOC.SI.01 – Manual de Gestão do SGSI.",
+        "DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos.",
+        "FOR.SI.01 – Lista Mestra de Documentos do SGSI."
+      ],
+      "tf": {
+        "s": "Os requisitos legais, regulatórios e contratuais são mantidos no DOC.SI.03.",
+        "v": false
+      },
+      "cloze": {
+        "text": "Os requisitos legais são mantidos no ___ – Lista de Requisitos Legais, Regulatórios e Contratuais.",
+        "a": "DOC.SI.05"
+      }
+    },
+    {
+      "id": "POL.SI.01-041",
+      "section": "4.3. Requisitos de Segurança da Informação",
+      "page": 8,
+      "quote": "devem cumprir integralmente os requisitos legais, regulatórios, normativos e contratuais aplicáveis à segurança da informação, à privacidade de dados e a propriedade intelectual.",
+      "q": "Além da segurança da informação e da privacidade de dados, a que outro tema se aplicam os requisitos que devem ser cumpridos integralmente?",
+      "a": "À propriedade intelectual.",
+      "choices": [
+        "À política salarial.",
+        "Ao marketing.",
+        "À gestão de férias."
+      ],
+      "tf": {
+        "s": "O descumprimento de requisitos pode resultar em ações corretivas, sanções administrativas e medidas legais ou disciplinares.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-042",
+      "section": "4.4. Controles de Segurança e Tratamento de Riscos",
+      "page": 8,
+      "quote": "A AvantSoft adota uma abordagem baseada em riscos para identificar, avaliar e tratar ameaças",
+      "q": "Que tipo de abordagem a AvantSoft adota para identificar, avaliar e tratar ameaças?",
+      "a": "Uma abordagem baseada em riscos.",
+      "choices": [
+        "Uma abordagem baseada em custos.",
+        "Uma abordagem reativa, apenas após incidentes.",
+        "Uma abordagem baseada apenas em auditorias externas."
+      ],
+      "tf": {
+        "s": "A AvantSoft adota uma abordagem baseada em custos para identificar, avaliar e tratar ameaças.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-043",
+      "section": "4.4. Controles de Segurança e Tratamento de Riscos",
+      "page": 8,
+      "quote": "O processo de avaliação e tratamento de riscos está descrito nos documentos “DOC.SI.01 – Manual de Gestão do SGSI” e no “DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos”.",
+      "q": "Qual documento descreve a Metodologia de Avaliação e Tratamento de Riscos?",
+      "a": "DOC.SI.03.",
+      "choices": [
+        "DOC.SI.05.",
+        "FOR.SI.09.",
+        "PRC.SI.01."
+      ],
+      "tf": {
+        "s": "A Metodologia de Avaliação e Tratamento de Riscos é o DOC.SI.05.",
+        "v": false
+      },
+      "cloze": {
+        "text": "O ___ – Metodologia de Avaliação e Tratamento de Riscos descreve o processo de riscos.",
+        "a": "DOC.SI.03"
+      }
+    },
+    {
+      "id": "POL.SI.01-044",
+      "section": "4.4. Controles de Segurança e Tratamento de Riscos",
+      "page": 8,
+      "quote": "Os controles de segurança aplicáveis, justificativas de aplicabilidade e seus status de implementação estão documentados no “FOR.SI.04 – Tabela de Controles de Segurança da Informação e Privacidade (SOA)”",
+      "q": "Qual formulário corresponde à SOA (Tabela de Controles de Segurança da Informação e Privacidade)?",
+      "a": "FOR.SI.04.",
+      "choices": [
+        "FOR.SI.02.",
+        "FOR.SI.01.",
+        "FOR.SI.09."
+      ],
+      "tf": {
+        "s": "O FOR.SI.04 documenta os controles aplicáveis, justificativas de aplicabilidade e status de implementação.",
+        "v": true
+      },
+      "cloze": {
+        "text": "A SOA é o ___ – Tabela de Controles de Segurança da Informação e Privacidade.",
+        "a": "FOR.SI.04"
+      }
+    },
+    {
+      "id": "POL.SI.01-045",
+      "section": "4.4. Controles de Segurança e Tratamento de Riscos",
+      "page": 8,
+      "quote": "“FOR.SI.02 - Tabela de Avaliação e Tratamento de Riscos”",
+      "q": "Qual é o código da Tabela de Avaliação e Tratamento de Riscos?",
+      "a": "FOR.SI.02.",
+      "choices": [
+        "FOR.SI.04.",
+        "FOR.SI.03.",
+        "DOC.SI.03."
+      ],
+      "tf": {
+        "s": "A Tabela de Avaliação e Tratamento de Riscos é o FOR.SI.09.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-046",
+      "section": "4.4. Controles de Segurança e Tratamento de Riscos",
+      "page": 8,
+      "quote": "Ambientes de desenvolvimento, homologação e produção, com segregação e controles de acesso adequados;",
+      "q": "Como o tratamento de riscos deve considerar os ambientes de desenvolvimento, homologação e produção?",
+      "a": "Com segregação e controles de acesso adequados.",
+      "choices": [
+        "Unificando os ambientes em um só.",
+        "Liberando acesso irrestrito à equipe técnica.",
+        "Apenas com backups semanais."
+      ],
+      "tf": {
+        "s": "Os ambientes de desenvolvimento, homologação e produção devem ter segregação e controles de acesso adequados.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-047",
+      "section": "4.4. Controles de Segurança e Tratamento de Riscos",
+      "page": 8,
+      "quote": "Ciclo de vida de desenvolvimento seguro (SDLC), com aplicação de práticas DevSecOps, revisão de código, gestão de vulnerabilidades e testes de segurança;",
+      "q": "Quais práticas o tratamento de riscos deve aplicar ao ciclo de vida de desenvolvimento seguro (SDLC)?",
+      "a": "DevSecOps, revisão de código, gestão de vulnerabilidades e testes de segurança.",
+      "choices": [
+        "Apenas testes manuais de interface.",
+        "Apenas revisão anual de contratos.",
+        "Apenas backup de repositórios."
+      ],
+      "tf": {
+        "s": "O tratamento de riscos considera a aplicação de práticas DevSecOps no SDLC.",
+        "v": true
+      },
+      "cloze": {
+        "text": "O SDLC deve aplicar práticas ___, revisão de código, gestão de vulnerabilidades e testes de segurança.",
+        "a": "DevSecOps"
+      }
+    },
+    {
+      "id": "POL.SI.01-048",
+      "section": "4.4. Controles de Segurança e Tratamento de Riscos",
+      "page": 9,
+      "quote": "Uso de ferramentas, bibliotecas e componentes externos, assegurando conformidade com licenças e padrões de segurança; Processos automatizados, garantindo que scripts e pipelines CI/CD sigam práticas seguras.",
+      "q": "No uso de ferramentas, bibliotecas e componentes externos, o que o tratamento de riscos deve assegurar?",
+      "a": "Conformidade com licenças e padrões de segurança.",
+      "choices": [
+        "Que sejam sempre gratuitos.",
+        "Que sejam desenvolvidos internamente.",
+        "Que sejam aprovados pelos clientes."
+      ],
+      "tf": {
+        "s": "Scripts e pipelines CI/CD estão fora do tratamento de riscos.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-049",
+      "section": "4.4. Controles de Segurança e Tratamento de Riscos",
+      "page": 9,
+      "quote": "A revisão dos riscos e dos controles deve ocorrer ao menos uma vez por ano ou sempre que houver alteração significativa no ambiente, nos processos ou nas ameaças que possam impactar a segurança das informações.",
+      "q": "Com que frequência mínima deve ocorrer a revisão dos riscos e dos controles?",
+      "a": "Ao menos uma vez por ano, ou sempre que houver alteração significativa.",
+      "choices": [
+        "A cada seis meses, apenas.",
+        "A cada dois anos.",
+        "Somente após um incidente."
+      ],
+      "tf": {
+        "s": "A revisão dos riscos e controles deve ocorrer a cada dois anos.",
+        "v": false
+      },
+      "cloze": {
+        "text": "A revisão dos riscos e dos controles deve ocorrer ao menos uma vez por ___.",
+        "a": "ano"
+      }
+    },
+    {
+      "id": "POL.SI.01-050",
+      "section": "4.4. Controles de Segurança e Tratamento de Riscos",
+      "page": 9,
+      "quote": "Os resultados das revisões e atualizações devem ser reportados pelo Diretor de Operações à Diretoria Executiva durante as Reuniões de Análise Crítica do SGSI",
+      "q": "Quem reporta os resultados das revisões de riscos e controles à Diretoria Executiva?",
+      "a": "O Diretor de Operações.",
+      "choices": [
+        "O CTO.",
+        "O Jurídico.",
+        "O auditor externo."
+      ],
+      "tf": {
+        "s": "Os resultados das revisões de riscos e controles são reportados pelo CTO à Diretoria Executiva.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-051",
+      "section": "4.5. Privacidade e Proteção de Dados Pessoais",
+      "page": 9,
+      "quote": "No exercício de suas atividades, a AvantSoft poderá atuar tanto como controladora quanto como operadora de dados pessoais, conforme os serviços prestados e os contratos firmados com seus clientes.",
+      "q": "Em quais papéis a AvantSoft pode atuar no tratamento de dados pessoais?",
+      "a": "Tanto como controladora quanto como operadora.",
+      "choices": [
+        "Somente como controladora.",
+        "Somente como operadora.",
+        "Somente como encarregada (DPO)."
+      ],
+      "tf": {
+        "s": "A AvantSoft atua exclusivamente como operadora de dados pessoais.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-052",
+      "section": "4.5. Privacidade e Proteção de Dados Pessoais",
+      "page": 9,
+      "quote": "considerem os requisitos de privacidade desde a concepção (privacy by design) e por padrão (privacy by default)",
+      "q": "Como se chamam os princípios de considerar a privacidade desde a concepção e por padrão?",
+      "a": "Privacy by design e privacy by default.",
+      "choices": [
+        "Security by obscurity e least privilege.",
+        "Zero trust e defense in depth.",
+        "Need to know e segregation of duties."
+      ],
+      "tf": {
+        "s": "A AvantSoft considera requisitos de privacidade desde a concepção (privacy by design) e por padrão (privacy by default).",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-053",
+      "section": "4.5. Privacidade e Proteção de Dados Pessoais",
+      "page": 9,
+      "quote": "garantindo a finalidade, necessidade, transparência, segurança e responsabilização.",
+      "q": "Quais princípios da LGPD a POL.SI.01 cita que devem ser garantidos no tratamento de dados pessoais?",
+      "a": "Finalidade, necessidade, transparência, segurança e responsabilização.",
+      "choices": [
+        "Lucratividade, agilidade e escalabilidade.",
+        "Anonimato, gratuidade e publicidade.",
+        "Disponibilidade, redundância e performance."
+      ],
+      "tf": {
+        "s": "Os dados pessoais devem ser tratados de acordo com os princípios da Lei nº 13.709/2018 – LGPD.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-054",
+      "section": "4.5. Privacidade e Proteção de Dados Pessoais",
+      "page": 10,
+      "quote": "estão detalhadas no documento “POL.SI.02 – Política de Privacidade”, documento complementar a esta Política de Segurança da Informação.",
+      "q": "Em qual documento estão detalhadas as diretrizes de coleta, armazenamento, compartilhamento e descarte de dados pessoais?",
+      "a": "POL.SI.02 – Política de Privacidade.",
+      "choices": [
+        "POL.SI.03 – Política de Classificação e Transferência de Informações.",
+        "DOC.SI.05 – Lista de Requisitos Legais.",
+        "POL.SI.09 – Política de Descarte e Destruição."
+      ],
+      "tf": {
+        "s": "As diretrizes de tratamento de dados pessoais estão detalhadas na POL.SI.03.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-055",
+      "section": "4.5. Privacidade e Proteção de Dados Pessoais",
+      "page": 10,
+      "quote": "que exista coordenação com o Encarregado de Proteção de Dados (DPO) para acompanhamento de incidentes, requisições de titulares e comunicações com a Agência Nacional de Proteção de Dados (ANPD).",
+      "q": "Com quem o Diretor de Operações deve coordenar o acompanhamento de incidentes, requisições de titulares e comunicações com a ANPD?",
+      "a": "Com o Encarregado de Proteção de Dados (DPO).",
+      "choices": [
+        "Com o CTO.",
+        "Com o RH.",
+        "Com os fornecedores."
+      ],
+      "tf": {
+        "s": "ANPD significa Agência Nacional de Proteção de Dados.",
+        "v": true
+      },
+      "cloze": {
+        "text": "A coordenação para comunicações com a ANPD é feita com o Encarregado de Proteção de Dados (___).",
+        "a": "DPO"
+      }
+    },
+    {
+      "id": "POL.SI.01-056",
+      "section": "4.6. Políticas e Procedimentos Complementares",
+      "page": 10,
+      "quote": "A relação completa dos documentos complementares é mantida pelo Diretor de Operações através do formulário “FOR.SI.01 - Lista Mestra de Documentos do SGSI”",
+      "q": "Em qual formulário é mantida a relação completa dos documentos complementares do SGSI?",
+      "a": "FOR.SI.01 – Lista Mestra de Documentos do SGSI.",
+      "choices": [
+        "FOR.SI.09 – Controle de Indicadores.",
+        "FOR.SI.04 – SOA.",
+        "DOC.SI.05 – Lista de Requisitos."
+      ],
+      "tf": {
+        "s": "A Lista Mestra de Documentos do SGSI é mantida pelo Diretor de Operações.",
+        "v": true
+      },
+      "cloze": {
+        "text": "A Lista Mestra de Documentos do SGSI é o formulário ___.",
+        "a": "FOR.SI.01"
+      }
+    },
+    {
+      "id": "POL.SI.01-057",
+      "section": "4.6. Políticas e Procedimentos Complementares",
+      "page": 10,
+      "quote": "Esses documentos integram o Sistema de Gestão de Segurança da Informação (SGSI) e são de cumprimento obrigatório por todos os colaboradores, fornecedores e parceiros que tratem ou acessem informações sob responsabilidade da AvantSoft.",
+      "q": "Os documentos complementares do SGSI são de cumprimento obrigatório para quem?",
+      "a": "Todos os colaboradores, fornecedores e parceiros que tratem ou acessem informações sob responsabilidade da AvantSoft.",
+      "choices": [
+        "Apenas para a Diretoria Executiva.",
+        "Apenas para colaboradores CLT.",
+        "São apenas recomendações, sem obrigatoriedade."
+      ],
+      "tf": {
+        "s": "Os documentos complementares do SGSI são opcionais para fornecedores.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-058",
+      "section": "4.7. Sanções",
+      "page": 10,
+      "quote": "O descumprimento desta Política ou de qualquer norma, procedimento ou instrução relacionada ao SGSI da AvantSoft será tratado como violação de segurança da informação",
+      "q": "Como é tratado o descumprimento da POL.SI.01 ou de qualquer norma do SGSI?",
+      "a": "Como violação de segurança da informação.",
+      "choices": [
+        "Como simples recomendação de melhoria.",
+        "Como não conformidade sem consequências.",
+        "Apenas como falha de comunicação."
+      ],
+      "tf": {
+        "s": "O descumprimento da Política é tratado como violação de segurança da informação.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-059",
+      "section": "4.7. Sanções",
+      "page": 10,
+      "quote": "Advertência verbal ou escrita; Suspensão temporária das atividades;",
+      "q": "Cite duas sanções aplicáveis a colaboradores da AvantSoft previstas na POL.SI.01.",
+      "a": "Advertência verbal ou escrita e suspensão temporária das atividades.",
+      "choices": [
+        "Multa contratual e advertência formal.",
+        "Comunicação às autoridades e penalidades contratuais.",
+        "Redução salarial e transferência de área."
+      ],
+      "tf": {
+        "s": "Para colaboradores, uma das sanções é a suspensão temporária das atividades.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-060",
+      "section": "4.7. Sanções",
+      "page": 11,
+      "quote": "Rescisão contratual, com ou sem justa causa, conforme a gravidade da infração;",
+      "q": "Segundo a POL.SI.01, a rescisão contratual de um colaborador por violação pode ocorrer de que forma?",
+      "a": "Com ou sem justa causa, conforme a gravidade da infração.",
+      "choices": [
+        "Somente sem justa causa.",
+        "Somente com justa causa.",
+        "Somente após processo judicial."
+      ],
+      "tf": {
+        "s": "O bloqueio de acessos a sistemas e ambientes pode ser aplicado quando necessário para proteção imediata.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-061",
+      "section": "4.7. Sanções",
+      "page": 11,
+      "quote": "Comunicação às autoridades competentes, quando houver violação legal, regulatória ou de privacidade de dados.",
+      "q": "Quando a comunicação às autoridades competentes é prevista como sanção para fornecedores, parceiros e prestadores?",
+      "a": "Quando houver violação legal, regulatória ou de privacidade de dados.",
+      "choices": [
+        "Em qualquer atraso de entrega.",
+        "Somente quando houver perda financeira acima de um valor fixo.",
+        "Nunca, apenas multa contratual."
+      ],
+      "tf": {
+        "s": "Para fornecedores, a advertência formal vem acompanhada de registro da não conformidade.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-062",
+      "section": "4.7. Sanções",
+      "page": 11,
+      "quote": "a AvantSoft poderá adotar medidas judiciais nas esferas cível, trabalhista ou criminal contra pessoas físicas ou jurídicas",
+      "q": "Em quais esferas a AvantSoft poderá adotar medidas judiciais contra quem cause danos à segurança da informação?",
+      "a": "Cível, trabalhista ou criminal.",
+      "choices": [
+        "Apenas cível.",
+        "Apenas trabalhista.",
+        "Apenas administrativa."
+      ],
+      "tf": {
+        "s": "A AvantSoft só pode adotar medidas judiciais na esfera trabalhista.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-063",
+      "section": "4.7. Sanções",
+      "page": 11,
+      "quote": "A aplicação das sanções observará os princípios de proporcionalidade, legalidade e devido processo, assegurando a análise individual de cada caso e a participação das áreas responsáveis (Recursos Humanos, Jurídico e Diretor de Operações).",
+      "q": "Quais áreas participam da aplicação das sanções?",
+      "a": "Recursos Humanos, Jurídico e Diretor de Operações.",
+      "choices": [
+        "CTO, Comercial e UI/UX.",
+        "Diretoria Executiva, Financeiro e Marketing.",
+        "Encarregado (DPO), CTO e Fornecedores."
+      ],
+      "tf": {
+        "s": "A aplicação das sanções observa os princípios de proporcionalidade, legalidade e devido processo.",
+        "v": true
+      },
+      "cloze": {
+        "text": "A aplicação das sanções observará os princípios de proporcionalidade, legalidade e ___.",
+        "a": "devido processo"
+      }
+    },
+    {
+      "id": "POL.SI.01-064",
+      "section": "4.8. Comunicação",
+      "page": 11,
+      "quote": "O Diretor de Operações é responsável por assegurar que esta Política seja divulgada, compreendida e aplicada por todos os públicos relevantes, internos e externos à AvantSoft.",
+      "q": "Quem é responsável por assegurar que a POL.SI.01 seja divulgada, compreendida e aplicada?",
+      "a": "O Diretor de Operações.",
+      "choices": [
+        "O RH.",
+        "A Diretoria Executiva.",
+        "Cada colaborador individualmente."
+      ],
+      "tf": {
+        "s": "O RH é responsável pela divulgação da Política de Segurança da Informação.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-065",
+      "section": "4.8. Comunicação",
+      "page": 12,
+      "quote": "Colaboradores: disponibilização da Política na plataforma de conscientização e treinamento da AvantSoft, com registro de leitura, em sua versão mais atual;",
+      "q": "Como a POL.SI.01 é disponibilizada aos colaboradores?",
+      "a": "Na plataforma de conscientização e treinamento da AvantSoft, com registro de leitura, em sua versão mais atual.",
+      "choices": [
+        "Por e-mail pessoal, sem registro.",
+        "Apenas impressa no escritório.",
+        "Mediante cláusulas contratuais e anexos técnicos."
+      ],
+      "tf": {
+        "s": "A Política é disponibilizada aos colaboradores com registro de leitura.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-066",
+      "section": "4.8. Comunicação",
+      "page": 12,
+      "quote": "Fornecedores e parceiros: disponibilização mediante cláusulas contratuais, anexos técnicos ou comunicações formais, quando aplicável;",
+      "q": "Como a POL.SI.01 é disponibilizada a fornecedores e parceiros?",
+      "a": "Mediante cláusulas contratuais, anexos técnicos ou comunicações formais, quando aplicável.",
+      "choices": [
+        "Na plataforma de treinamento com registro de leitura.",
+        "Em repositório público.",
+        "Somente mediante ordem judicial."
+      ],
+      "tf": {
+        "s": "Para fornecedores e parceiros, a Política é disponibilizada na plataforma de treinamento interno.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-067",
+      "section": "4.8. Comunicação",
+      "page": 12,
+      "quote": "Partes externas interessadas: divulgação parcial ou integral mediante solicitação formal e autorização do Diretor de Operações.",
+      "q": "O que é necessário para divulgar a POL.SI.01 a partes externas interessadas?",
+      "a": "Solicitação formal e autorização do Diretor de Operações.",
+      "choices": [
+        "Apenas um pedido verbal.",
+        "Aprovação do cliente.",
+        "Nada, a divulgação é livre."
+      ],
+      "tf": {
+        "s": "Partes externas interessadas podem receber a Política, parcial ou integralmente, mediante solicitação formal e autorização do Diretor de Operações.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-068",
+      "section": "4.8. Comunicação",
+      "page": 12,
+      "quote": "Conforme apropriado e definido pelo Diretor de Operações, esta Política poderá estar disponível no site institucional da AvantSoft, garantindo transparência e acesso às partes interessadas.",
+      "q": "A POL.SI.01 pode ser publicada no site institucional da AvantSoft?",
+      "a": "Sim, conforme apropriado e definido pelo Diretor de Operações.",
+      "choices": [
+        "Não, nunca.",
+        "Sim, por decisão de qualquer colaborador.",
+        "Sim, apenas por decisão do cliente."
+      ],
+      "tf": {
+        "s": "Qualquer colaborador pode publicar a Política no site institucional sem autorização.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-069",
+      "section": "5. Suporte à Implementação e Melhoria Contínua",
+      "page": 12,
+      "quote": "A Diretoria Executiva da AvantSoft declara seu compromisso em prover apoio e recursos adequados para a implementação, operação, monitoramento e melhoria contínua do SGSI",
+      "q": "Quem declara o compromisso de prover apoio e recursos para a implementação e melhoria contínua do SGSI?",
+      "a": "A Diretoria Executiva.",
+      "choices": [
+        "O Encarregado (DPO).",
+        "Os fornecedores.",
+        "O CTO."
+      ],
+      "tf": {
+        "s": "O compromisso de prover apoio e recursos para o SGSI (item 5) é declarado pelo Encarregado (DPO).",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-070",
+      "section": "6. Controle de Registros",
+      "page": 12,
+      "quote": "DOC.SI.05 - Lista de Requisitos Legais, Regulatórios e Contratuais | Diretor de Operações | Google Drive corporativo (pasta do SGSI) | Controle de acessos através de usuário e senha e backup. | 3 anos",
+      "q": "Qual é o tempo de retenção do registro DOC.SI.05 – Lista de Requisitos Legais, Regulatórios e Contratuais?",
+      "a": "3 anos.",
+      "choices": [
+        "5 anos.",
+        "10 anos.",
+        "1 ano."
+      ],
+      "tf": {
+        "s": "O DOC.SI.05 é armazenado no Google Drive corporativo (pasta do SGSI).",
+        "v": true
+      },
+      "cloze": {
+        "text": "O DOC.SI.05 tem tempo de retenção de ___.",
+        "a": "3 anos"
+      }
+    },
+    {
+      "id": "POL.SI.01-071",
+      "section": "6. Controle de Registros",
+      "page": 13,
+      "quote": "POL.SI.02 – Política de Privacidade | Diretor de Operações | Google Drive corporativo (pasta do SGSI) | Controle de acessos através de usuário e senha e backup. | 3 anos",
+      "q": "Quais controles de segurança protegem os registros listados no Controle de Registros da POL.SI.01?",
+      "a": "Controle de acessos através de usuário e senha e backup.",
+      "choices": [
+        "Apenas criptografia ponta a ponta.",
+        "Cofre físico e chave.",
+        "Nenhum controle específico."
+      ],
+      "tf": {
+        "s": "O registro da POL.SI.02 – Política de Privacidade tem retenção de 5 anos segundo a POL.SI.01.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.01-072",
+      "section": "7. Validade e Gestão",
+      "page": 13,
+      "quote": "Este documento entra em vigor na data de sua aprovação e deve ser revisado anualmente. O responsável pela sua gestão e atualização é o Diretor de Operações da AvantSoft.",
+      "q": "Com que frequência a POL.SI.01 deve ser revisada e quem é o responsável por ela?",
+      "a": "Anualmente; Diretor de Operações.",
+      "choices": [
+        "A cada seis meses; Diretoria Executiva.",
+        "A cada dois anos; CTO.",
+        "Anualmente; Encarregado (DPO)."
+      ],
+      "tf": {
+        "s": "A POL.SI.01 entra em vigor na data de sua aprovação e deve ser revisada anualmente.",
+        "v": true
+      },
+      "cloze": {
+        "text": "A POL.SI.01 deve ser revisada ___.",
+        "a": "anualmente"
+      }
+    },
+    {
+      "id": "POL.SI.01-073",
+      "section": "8. Histórico de Alterações",
+      "page": 13,
+      "quote": "11/11/2025 | 0.1 | Versão inicial, aprovada em 12/08/2026",
+      "q": "Quando foi aprovada a versão inicial (0.1) da POL.SI.01?",
+      "a": "Em 12/08/2026.",
+      "choices": [
+        "Em 11/11/2025.",
+        "Em 16/12/2026.",
+        "Em 04/09/2026."
+      ],
+      "tf": {
+        "s": "A versão 2.0 da POL.SI.01 foi aprovada como revisão anual.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.01-074",
+      "section": "8. Histórico de Alterações",
+      "page": 13,
+      "quote": "Nome da ANPD atualizado conforme a Lei nº 15.352/2026.",
+      "q": "Conforme qual lei o nome da ANPD foi atualizado na versão 2.0 da POL.SI.01?",
+      "a": "Lei nº 15.352/2026.",
+      "choices": [
+        "Lei nº 13.709/2018.",
+        "Lei nº 14.063/2020.",
+        "Resolução CD/ANPD nº 15/2024."
+      ],
+      "tf": {
+        "s": "A versão 2.0 alterou a forma de divulgação da Política aos colaboradores (item 4.8).",
+        "v": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "doc": "POL.SI.12",
+  "title": "Política de Segurança para Serviços em Nuvem",
+  "file": "POL.SI.12 - Política de Segurança para Serviços em Nuvem - v1.0 - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações",
+  "cards": [
+    {
+      "id": "POL.SI.12-001",
+      "section": "1.1. Finalidade",
+      "page": 2,
+      "quote": "O objetivo desta Política é estabelecer as diretrizes e os requisitos de segurança da informação para a contratação, utilização, monitoramento e encerramento de serviços em nuvem pela AvantSoft",
+      "q": "Quais etapas do ciclo de vida dos serviços em nuvem são cobertas pelas diretrizes da POL.SI.12?",
+      "a": "Contratação, utilização, monitoramento e encerramento.",
+      "choices": [
+        "Apenas contratação e encerramento.",
+        "Desenvolvimento, testes e implantação.",
+        "Contratação, backup e restauração."
+      ],
+      "tf": {
+        "s": "A POL.SI.12 estabelece diretrizes para a contratação, utilização, monitoramento e encerramento de serviços em nuvem.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-002",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Esta Política aplica-se aos serviços em nuvem contratados pela AvantSoft junto a provedores terceiros, nos modelos SaaS (Software as a Service) e PaaS (Platform as a Service)",
+      "q": "Quais modelos de serviço em nuvem estão no escopo da POL.SI.12?",
+      "a": "SaaS e PaaS.",
+      "choices": [
+        "IaaS e PaaS.",
+        "Somente IaaS.",
+        "SaaS, PaaS e IaaS."
+      ],
+      "tf": {
+        "s": "A POL.SI.12 aplica-se aos serviços em nuvem nos modelos SaaS, PaaS e IaaS.",
+        "v": false
+      },
+      "cloze": {
+        "text": "A POL.SI.12 aplica-se aos serviços em nuvem nos modelos SaaS e ___.",
+        "a": "PaaS"
+      }
+    },
+    {
+      "id": "POL.SI.12-003",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Esta Política não abrange, nesta versão, a infraestrutura virtualizada (modelo IaaS) sob gestão direta da equipe técnica da AvantSoft, ainda que hospedada em servidores de terceiros",
+      "q": "Qual modelo de serviço em nuvem NÃO é abrangido pela POL.SI.12 nesta versão?",
+      "a": "IaaS (infraestrutura virtualizada sob gestão direta da equipe técnica).",
+      "choices": [
+        "SaaS (plataformas de produtividade e comunicação).",
+        "PaaS (ambientes de desenvolvimento).",
+        "Assinatura eletrônica de documentos."
+      ],
+      "tf": {
+        "s": "A infraestrutura IaaS sob gestão direta da equipe técnica da AvantSoft fica fora do escopo da POL.SI.12, mesmo hospedada em servidores de terceiros.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-004",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "O fornecedor que hospeda essa infraestrutura é tratado conforme a POL.SI.11 – Política de Segurança com Fornecedores.",
+      "q": "Conforme qual documento é tratado o fornecedor que hospeda a infraestrutura IaaS da AvantSoft?",
+      "a": "POL.SI.11 – Política de Segurança com Fornecedores.",
+      "choices": [
+        "POL.SI.10 – Política de Controle de Acesso.",
+        "POL.SI.14 – Política de Backup.",
+        "POL.SI.13 – Política de Gestão de Vulnerabilidades Técnicas."
+      ],
+      "cloze": {
+        "text": "O fornecedor que hospeda a infraestrutura IaaS é tratado conforme a ___ – Política de Segurança com Fornecedores.",
+        "a": "POL.SI.11"
+      }
+    },
+    {
+      "id": "POL.SI.12-005",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Considerando que a AvantSoft opera em regime 100% remoto, com toda a sua operação sustentada em serviços de nuvem, esta Política abrange, exemplificativamente, plataformas de produtividade e comunicação, controle de versão e integração contínua, gestão de projetos, design, gestão comercial e financeira, e assinatura eletrônica de documentos, conforme relacionados no FOR.SI.03 – Inventário de Ativos.",
+      "q": "Em qual documento estão relacionados os serviços em nuvem abrangidos pela POL.SI.12?",
+      "a": "FOR.SI.03 – Inventário de Ativos.",
+      "choices": [
+        "FOR.SI.02 – Tabela de Avaliação e Tratamento de Riscos.",
+        "DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos.",
+        "PRC.SI.01 – Procedimento de Documentação e Controle de Registros."
+      ],
+      "tf": {
+        "s": "A AvantSoft opera em regime híbrido, com parte da operação em infraestrutura própria.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-006",
+      "section": "1.2. Escopo",
+      "page": 3,
+      "quote": "Esta Política abrange também os serviços em nuvem que envolvam o tratamento de dados pessoais de titulares clientes, colaboradores ou terceiros, sob responsabilidade da AvantSoft na condição de controladora ou operadora, conforme aplicável a cada relação.",
+      "q": "Em quais condições a AvantSoft pode ser responsável pelo tratamento de dados pessoais em serviços em nuvem abrangidos pela POL.SI.12?",
+      "a": "Na condição de controladora ou operadora.",
+      "choices": [
+        "Somente como controladora.",
+        "Somente como operadora.",
+        "Como suboperadora do provedor."
+      ],
+      "tf": {
+        "s": "A POL.SI.12 abrange serviços em nuvem que tratem dados pessoais de clientes, colaboradores ou terceiros.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-007",
+      "section": "1.3. Usuários",
+      "page": 3,
+      "quote": "Esta Política é obrigatória para o Diretor de Operações, para os colaboradores responsáveis pela contratação, configuração ou administração de serviços em nuvem, e para todos os colaboradores, prestadores de serviço e parceiros que utilizem esses serviços em nome da AvantSoft.",
+      "q": "A POL.SI.12 é obrigatória para quem?",
+      "a": "Diretor de Operações, responsáveis pela contratação/configuração/administração de serviços em nuvem e todos os colaboradores, prestadores e parceiros que os utilizem em nome da AvantSoft.",
+      "choices": [
+        "Somente para o Diretor de Operações.",
+        "Somente para a equipe de Tecnologia.",
+        "Somente para os provedores de serviços em nuvem."
+      ],
+      "tf": {
+        "s": "A POL.SI.12 é obrigatória apenas para os colaboradores que administram serviços em nuvem.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-008",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "ISO/IEC 27001, cláusulas A.5.19, A.5.20, A.5.21, A.5.22 e A.5.23",
+      "q": "Quais cláusulas da ISO/IEC 27001 são referenciadas pela POL.SI.12?",
+      "a": "A.5.19, A.5.20, A.5.21, A.5.22 e A.5.23.",
+      "choices": [
+        "A.8.8 e A.8.1.",
+        "A.8.13.",
+        "A.5.15, A.5.16 e A.5.18."
+      ],
+      "tf": {
+        "s": "A cláusula A.5.23 da ISO/IEC 27001 está entre as referências da POL.SI.12.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-009",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "ISO/IEC 27701, cláusulas 6.12.1.1, 6.12.1.3, 6.12.2.1 e 6.12.2.2",
+      "q": "Além da ISO/IEC 27001, qual outra norma ISO é referenciada pela POL.SI.12?",
+      "a": "ISO/IEC 27701.",
+      "choices": [
+        "ISO/IEC 27017.",
+        "ISO 22301.",
+        "ISO/IEC 20000."
+      ],
+      "cloze": {
+        "text": "A POL.SI.12 referencia a ISO/IEC ___, cláusulas 6.12.1.1, 6.12.1.3, 6.12.2.1 e 6.12.2.2.",
+        "a": "27701"
+      }
+    },
+    {
+      "id": "POL.SI.12-010",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "SaaS (Software as a Service) – Modelo de serviço em nuvem no qual aplicações são disponibilizadas pelo provedor e acessadas via navegador ou interface web, sem necessidade de instalação local pela AvantSoft.",
+      "q": "Qual modelo de serviço em nuvem disponibiliza aplicações acessadas via navegador ou interface web, sem instalação local?",
+      "a": "SaaS (Software as a Service).",
+      "choices": [
+        "PaaS (Platform as a Service).",
+        "IaaS (Infrastructure as a Service).",
+        "Responsabilidade Compartilhada."
+      ],
+      "tf": {
+        "s": "No modelo SaaS, as aplicações exigem instalação local pela AvantSoft.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-011",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "PaaS (Platform as a Service) – Modelo de serviço em nuvem que fornece ambiente para desenvolvimento, testes e implantação de aplicações, sendo o provedor responsável pela infraestrutura subjacente.",
+      "q": "No modelo PaaS, quem é responsável pela infraestrutura subjacente?",
+      "a": "O provedor.",
+      "choices": [
+        "A AvantSoft (contratante).",
+        "O cliente final.",
+        "O Diretor de Operações."
+      ],
+      "tf": {
+        "s": "O PaaS fornece ambiente para desenvolvimento, testes e implantação de aplicações.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-012",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "IaaS (Infrastructure as a Service) – Modelo de serviço em nuvem que disponibiliza recursos de infraestrutura virtualizados, como servidores, redes e armazenamento, sendo o contratante responsável pela configuração e proteção dos sistemas operacionais e aplicações.",
+      "q": "No modelo IaaS, quem é responsável pela configuração e proteção dos sistemas operacionais e aplicações?",
+      "a": "O contratante.",
+      "choices": [
+        "O provedor.",
+        "O fabricante do sistema operacional.",
+        "O auditor externo."
+      ],
+      "tf": {
+        "s": "No IaaS, o provedor é responsável pela configuração e proteção dos sistemas operacionais.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-013",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "Responsabilidade Compartilhada – Modelo em que a segurança do ambiente de nuvem é dividida entre o provedor (segurança “da” nuvem) e o contratante (segurança “na” nuvem)",
+      "q": "No modelo de Responsabilidade Compartilhada, o contratante responde pela segurança \"da\" nuvem ou \"na\" nuvem?",
+      "a": "Segurança \"na\" nuvem (o provedor responde pela segurança \"da\" nuvem).",
+      "choices": [
+        "Segurança \"da\" nuvem.",
+        "Pela segurança da nuvem e na nuvem integralmente.",
+        "Por nenhuma delas; tudo cabe ao provedor."
+      ],
+      "tf": {
+        "s": "No modelo de Responsabilidade Compartilhada, o provedor responde pela segurança \"da\" nuvem e o contratante pela segurança \"na\" nuvem.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Responsabilidade Compartilhada: o provedor cuida da segurança “da” nuvem e o ___ da segurança “na” nuvem.",
+        "a": "contratante"
+      }
+    },
+    {
+      "id": "POL.SI.12-014",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 4,
+      "quote": "Dados em Repouso – Informações armazenadas em meios físicos ou virtuais, incluindo bancos de dados, discos, backups ou armazenamento em nuvem.",
+      "q": "Como a POL.SI.12 chama as informações armazenadas em bancos de dados, discos, backups ou armazenamento em nuvem?",
+      "a": "Dados em Repouso.",
+      "choices": [
+        "Dados em Trânsito.",
+        "Dados em Uso.",
+        "Dados Pessoais."
+      ],
+      "tf": {
+        "s": "Dados em Trânsito são informações transmitidas por redes internas ou externas, incluindo internet e conexões privadas.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-015",
+      "section": "4.1. Responsabilidades",
+      "page": 4,
+      "quote": "O Diretor de Operações é o responsável por assegurar que os serviços em nuvem contratados pela AvantSoft estejam em conformidade com os requisitos desta Política",
+      "q": "Quem é o responsável por assegurar que os serviços em nuvem contratados estejam em conformidade com a POL.SI.12?",
+      "a": "O Diretor de Operações.",
+      "choices": [
+        "O CTO.",
+        "O CEO.",
+        "A Responsável de RH."
+      ],
+      "cloze": {
+        "text": "O ___ é o responsável por assegurar que os serviços em nuvem contratados estejam em conformidade com a POL.SI.12.",
+        "a": "Diretor de Operações"
+      }
+    },
+    {
+      "id": "POL.SI.12-016",
+      "section": "4.1. Responsabilidades",
+      "page": 5,
+      "quote": "aprovar previamente a contratação de novos serviços em nuvem;",
+      "q": "Quem deve aprovar previamente a contratação de novos serviços em nuvem?",
+      "a": "O Diretor de Operações.",
+      "choices": [
+        "O CTO.",
+        "Qualquer gestor de área.",
+        "A Diretoria Executiva."
+      ],
+      "tf": {
+        "s": "Cabe ao CTO aprovar previamente a contratação de novos serviços em nuvem.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-017",
+      "section": "4.1. Responsabilidades",
+      "page": 5,
+      "quote": "reportar à Diretoria Executiva riscos relevantes ou não conformidades identificadas.",
+      "q": "A quem o Diretor de Operações deve reportar riscos relevantes ou não conformidades identificadas em serviços em nuvem?",
+      "a": "À Diretoria Executiva.",
+      "choices": [
+        "À ANPD.",
+        "Ao provedor de serviços em nuvem.",
+        "Ao CTO."
+      ],
+      "cloze": {
+        "text": "O Diretor de Operações deve reportar à ___ riscos relevantes ou não conformidades identificadas.",
+        "a": "Diretoria Executiva"
+      }
+    },
+    {
+      "id": "POL.SI.12-018",
+      "section": "4.1. Responsabilidades",
+      "page": 5,
+      "quote": "Considerando que o Diretor de Operações acumula a função de Encarregado de Proteção de Dados (DPO) da AvantSoft",
+      "q": "Qual função o Diretor de Operações acumula na AvantSoft, segundo a POL.SI.12?",
+      "a": "Encarregado de Proteção de Dados (DPO).",
+      "choices": [
+        "CTO.",
+        "Responsável de RH.",
+        "CEO."
+      ],
+      "tf": {
+        "s": "O Diretor de Operações acumula a função de Encarregado de Proteção de Dados (DPO) da AvantSoft.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-019",
+      "section": "4.1. Responsabilidades",
+      "page": 5,
+      "quote": "Os colaboradores responsáveis pela contratação, configuração ou administração de serviços em nuvem devem apoiar a coleta de evidências para auditorias e revisões periódicas, e implementar os controles técnicos aplicáveis, incluindo gestão de acessos, configuração segura e resposta a incidentes.",
+      "q": "Além de implementar controles técnicos, o que os colaboradores que administram serviços em nuvem devem apoiar?",
+      "a": "A coleta de evidências para auditorias e revisões periódicas.",
+      "choices": [
+        "A negociação comercial dos contratos.",
+        "A notificação à ANPD.",
+        "A aprovação de novos serviços."
+      ],
+      "tf": {
+        "s": "Os colaboradores que administram serviços em nuvem devem implementar controles como gestão de acessos, configuração segura e resposta a incidentes.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-020",
+      "section": "4.1. Responsabilidades",
+      "page": 5,
+      "quote": "devem utilizá-los exclusivamente para fins corporativos autorizados, respeitando as demais políticas do SGSI, e comunicar imediatamente pelo e-mail seguranca@avantsoft.com.br qualquer incidente ou comportamento suspeito identificado.",
+      "q": "Por qual canal os usuários de serviços em nuvem devem comunicar incidentes ou comportamentos suspeitos?",
+      "a": "Pelo e-mail seguranca@avantsoft.com.br, imediatamente.",
+      "choices": [
+        "Pelo chat da equipe, no fim do dia.",
+        "Diretamente ao provedor de nuvem.",
+        "Pelo e-mail rh@avantsoft.com.br."
+      ],
+      "tf": {
+        "s": "Os serviços em nuvem usados em nome da AvantSoft podem ser utilizados para fins pessoais, desde que sem custo.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-021",
+      "section": "4.2. Avaliação de Riscos para Contratação de Serviços em Nuvem",
+      "page": 5,
+      "quote": "Antes da contratação de um novo serviço em nuvem, deve ser realizada avaliação de riscos conforme a DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos",
+      "q": "Segundo qual documento deve ser feita a avaliação de riscos antes de contratar um novo serviço em nuvem?",
+      "a": "DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos.",
+      "choices": [
+        "DOC.SI.01 – Manual de Gestão do SGSI.",
+        "FOR.SI.03 – Inventário de Ativos.",
+        "PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança."
+      ],
+      "tf": {
+        "s": "A avaliação de riscos de um novo serviço em nuvem pode ser feita após a contratação.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-022",
+      "section": "4.2. Avaliação de Riscos para Contratação de Serviços em Nuvem",
+      "page": 5,
+      "quote": "a localização geográfica de armazenamento dos dados, quando informada pelo provedor;",
+      "q": "Cite fatores mínimos considerados na avaliação de riscos para contratação de serviços em nuvem.",
+      "a": "Classificação da informação, criticidade do serviço, impactos à CID, requisitos legais/regulatórios/contratuais (LGPD), localização geográfica dos dados e modelo de responsabilidade compartilhada.",
+      "choices": [
+        "Apenas o preço e o SLA do provedor.",
+        "Somente a quantidade de usuários e licenças.",
+        "Apenas a marca e a reputação comercial do provedor."
+      ],
+      "tf": {
+        "s": "A localização geográfica de armazenamento dos dados, quando informada pelo provedor, deve ser considerada na avaliação de riscos.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-023",
+      "section": "4.2. Avaliação de Riscos para Contratação de Serviços em Nuvem",
+      "page": 5,
+      "quote": "A contratação somente poderá ocorrer após a análise e aprovação do risco pelo Diretor de Operações, com registro da decisão no sistema de chamados, no registro do fornecedor.",
+      "q": "Onde é registrada a decisão de aprovação do risco para contratação de um serviço em nuvem?",
+      "a": "No sistema de chamados, no registro do fornecedor.",
+      "choices": [
+        "No Google Drive corporativo.",
+        "Na plataforma de assinatura eletrônica.",
+        "No FOR.SI.03 – Inventário de Ativos."
+      ],
+      "cloze": {
+        "text": "A contratação somente poderá ocorrer após a análise e aprovação do risco pelo ___.",
+        "a": "Diretor de Operações"
+      }
+    },
+    {
+      "id": "POL.SI.12-024",
+      "section": "4.2. Avaliação de Riscos para Contratação de Serviços em Nuvem",
+      "page": 5,
+      "quote": "Quando a avaliação identificar risco a tratar, ele é incluído no FOR.SI.02 – Tabela de Avaliação e Tratamento de Riscos.",
+      "q": "Quando a avaliação de um serviço em nuvem identifica risco a tratar, em qual documento ele é incluído?",
+      "a": "FOR.SI.02 – Tabela de Avaliação e Tratamento de Riscos.",
+      "choices": [
+        "FOR.SI.03 – Inventário de Ativos.",
+        "DOC.SI.01 – Manual de Gestão do SGSI.",
+        "FOR.SI.09 – Controle de Indicadores e Cronograma de Atividades do SGSI."
+      ],
+      "tf": {
+        "s": "Riscos a tratar identificados na avaliação de serviços em nuvem são incluídos no FOR.SI.02.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-025",
+      "section": "4.2. Avaliação de Riscos para Contratação de Serviços em Nuvem",
+      "page": 6,
+      "quote": "os serviços já contratados, a avaliação é revista no monitoramento de fornecedores definido na POL.SI.11 – Política de Segurança com Fornecedores.",
+      "q": "Para os serviços em nuvem já contratados, onde a avaliação de riscos é revista?",
+      "a": "No monitoramento de fornecedores definido na POL.SI.11.",
+      "choices": [
+        "Na auditoria interna anual do SGSI.",
+        "Na revisão de acessos semestral da POL.SI.10.",
+        "Somente na renovação do contrato."
+      ],
+      "tf": {
+        "s": "Serviços em nuvem já contratados têm a avaliação revista no monitoramento de fornecedores da POL.SI.11.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-026",
+      "section": "4.3. Avaliação e Seleção de Provedores de Serviços em Nuvem",
+      "page": 6,
+      "quote": "a existência de certificações de segurança relevantes (ex.: ISO/IEC 27001, SOC 2), quando aplicável ao porte e à criticidade do serviço;",
+      "q": "Quais exemplos de certificações de segurança relevantes a POL.SI.12 cita para a seleção de provedores?",
+      "a": "ISO/IEC 27001 e SOC 2.",
+      "choices": [
+        "PCI DSS e HIPAA.",
+        "ISO 9001 e ISO 14001.",
+        "ISO 22301 e CSA STAR."
+      ],
+      "tf": {
+        "s": "A POL.SI.12 cita ISO/IEC 27001 e SOC 2 como exemplos de certificações de segurança relevantes.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-027",
+      "section": "4.3. Avaliação e Seleção de Provedores de Serviços em Nuvem",
+      "page": 6,
+      "quote": "O resultado da avaliação deve ser registrado no sistema de chamados, no registro do fornecedor.",
+      "q": "Onde deve ser registrado o resultado da avaliação e seleção de provedores de serviços em nuvem?",
+      "a": "No sistema de chamados, no registro do fornecedor.",
+      "choices": [
+        "No FOR.SI.02.",
+        "Em planilha local do Diretor de Operações.",
+        "No próprio portal do provedor."
+      ],
+      "tf": {
+        "s": "O resultado da avaliação de provedores de nuvem deve ser registrado no Google Drive corporativo.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-028",
+      "section": "4.4. Requisitos Contratuais",
+      "page": 6,
+      "quote": "acordo de nível de serviço (SLA) relacionado à disponibilidade e ao suporte;",
+      "q": "Qual cláusula contratual com provedores de nuvem trata da disponibilidade e do suporte?",
+      "a": "Acordo de nível de serviço (SLA).",
+      "choices": [
+        "Cláusula de confidencialidade.",
+        "Regras de subcontratação.",
+        "Cláusula de término contratual."
+      ],
+      "cloze": {
+        "text": "Os contratos com provedores de nuvem devem conter ___ relacionado à disponibilidade e ao suporte.",
+        "a": "acordo de nível de serviço (SLA)"
+      }
+    },
+    {
+      "id": "POL.SI.12-029",
+      "section": "4.4. Requisitos Contratuais",
+      "page": 6,
+      "quote": "condições para término contratual, incluindo exportação e eliminação segura dos dados.",
+      "q": "Cite cláusulas que os contratos com provedores de nuvem devem conter, sempre que viável.",
+      "a": "Confidencialidade e proteção de dados; modelo de responsabilidade compartilhada; SLA; notificação de incidentes; regras de subcontratação; condições de término com exportação e eliminação segura dos dados.",
+      "choices": [
+        "Apenas preço, multa e prazo de vigência.",
+        "Somente SLA e reajuste anual.",
+        "Apenas exclusividade e não concorrência."
+      ],
+      "tf": {
+        "s": "Os contratos com provedores de nuvem devem prever regras para eventual subcontratação pelo provedor.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-030",
+      "section": "4.4. Requisitos Contratuais",
+      "page": 6,
+      "quote": "Nesses casos, o Diretor de Operações deve avaliar os termos de uso e a política de privacidade públicos do provedor como parte da avaliação de riscos prevista no item 4.2, registrando formalmente a decisão de aceitação do risco residual, quando aplicável.",
+      "q": "Em serviços SaaS de autoatendimento sem negociação de contrato, o que o Diretor de Operações deve avaliar?",
+      "a": "Os termos de uso e a política de privacidade públicos do provedor, registrando a aceitação do risco residual quando aplicável.",
+      "choices": [
+        "Nada; esses serviços estão dispensados de avaliação.",
+        "Apenas o preço do plano contratado.",
+        "Somente o relatório SOC 2 do provedor."
+      ],
+      "tf": {
+        "s": "Serviços SaaS contratados sob condições padronizadas estão dispensados de avaliação de riscos.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-031",
+      "section": "4.5. Gerenciamento de Acesso",
+      "page": 7,
+      "quote": "O acesso aos serviços em nuvem deve ser controlado com base no princípio do menor privilégio e na necessidade de uso relacionada às atividades do colaborador, conforme a POL.SI.10 – Política de Controle de Acesso.",
+      "q": "Com base em qual princípio deve ser controlado o acesso aos serviços em nuvem?",
+      "a": "Princípio do menor privilégio (e necessidade de uso).",
+      "choices": [
+        "Princípio da segregação total.",
+        "Acesso irrestrito para todos os colaboradores.",
+        "Princípio do privilégio máximo para administradores."
+      ],
+      "cloze": {
+        "text": "O acesso aos serviços em nuvem deve ser controlado com base no princípio do ___.",
+        "a": "menor privilégio"
+      }
+    },
+    {
+      "id": "POL.SI.12-032",
+      "section": "4.5. Gerenciamento de Acesso",
+      "page": 7,
+      "quote": "A autenticação segue a POL.SI.08 – Política de Senhas: autenticação multifator (MFA) ou login pela conta Google corporativa, com prioridade para as contas administrativas e privilegiadas.",
+      "q": "Qual autenticação deve ser usada nos serviços em nuvem, conforme a POL.SI.08?",
+      "a": "Autenticação multifator (MFA) ou login pela conta Google corporativa.",
+      "choices": [
+        "Apenas usuário e senha.",
+        "Certificado digital ICP-Brasil.",
+        "Senha compartilhada da equipe."
+      ],
+      "tf": {
+        "s": "A prioridade para MFA ou login pela conta Google corporativa é das contas administrativas e privilegiadas.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-033",
+      "section": "4.5. Gerenciamento de Acesso",
+      "page": 7,
+      "quote": "Devem ser realizadas revisões periódicas dos acessos concedidos, com frequência mínima semestral para os serviços considerados críticos, sob responsabilidade do Diretor de Operações",
+      "q": "Qual é a frequência mínima de revisão de acessos para os serviços em nuvem críticos?",
+      "a": "Semestral.",
+      "choices": [
+        "Mensal.",
+        "Trimestral.",
+        "Anual."
+      ],
+      "tf": {
+        "s": "A revisão de acessos dos serviços em nuvem críticos deve ser, no mínimo, anual.",
+        "v": false
+      },
+      "cloze": {
+        "text": "As revisões de acessos dos serviços em nuvem críticos têm frequência mínima ___.",
+        "a": "semestral"
+      }
+    },
+    {
+      "id": "POL.SI.12-034",
+      "section": "4.5. Gerenciamento de Acesso",
+      "page": 7,
+      "quote": "A revogação de acessos em caso de desligamento, mudança de função ou encerramento de contrato de prestação de serviço deve seguir o disposto na PRC.RH.02 – Procedimento de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos.",
+      "q": "Qual procedimento rege a revogação de acessos a serviços em nuvem em caso de desligamento ou mudança de função?",
+      "a": "PRC.RH.02 – Procedimento de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos.",
+      "choices": [
+        "PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança.",
+        "PRC.SI.01 – Procedimento de Documentação e Controle de Registros.",
+        "POL.SI.08 – Política de Senhas."
+      ],
+      "tf": {
+        "s": "A revogação de acessos por desligamento segue a PRC.RH.02.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-035",
+      "section": "4.6. Criptografia",
+      "page": 7,
+      "quote": "Informações classificadas como confidenciais ou que contenham dados pessoais, quando armazenadas ou transmitidas por meio de serviços em nuvem, devem estar protegidas por mecanismos de criptografia reconhecidos pelo mercado, tanto em repouso quanto em trânsito, sempre que o serviço contratado oferecer esse recurso.",
+      "q": "Informações confidenciais ou com dados pessoais em serviços em nuvem devem ser criptografadas em quais estados?",
+      "a": "Em repouso e em trânsito (sempre que o serviço oferecer o recurso).",
+      "choices": [
+        "Somente em trânsito.",
+        "Somente em repouso.",
+        "Apenas quando enviadas por e-mail."
+      ],
+      "tf": {
+        "s": "Informações confidenciais em nuvem precisam de criptografia apenas em trânsito.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-036",
+      "section": "4.6. Criptografia",
+      "page": 7,
+      "quote": "O Diretor de Operações deve priorizar, na seleção de provedores, serviços que ofereçam criptografia de dados por padrão (ex.: TLS em trânsito, criptografia de disco em repouso)",
+      "q": "Qual exemplo de criptografia em trânsito a POL.SI.12 cita ao priorizar provedores com criptografia por padrão?",
+      "a": "TLS.",
+      "choices": [
+        "VPN corporativa.",
+        "PGP.",
+        "SSH."
+      ],
+      "cloze": {
+        "text": "Devem ser priorizados serviços com criptografia por padrão, ex.: ___ em trânsito e criptografia de disco em repouso.",
+        "a": "TLS"
+      }
+    },
+    {
+      "id": "POL.SI.12-037",
+      "section": "4.7. Monitoramento e Registro de Eventos",
+      "page": 7,
+      "quote": "Os serviços em nuvem considerados críticos para a operação da AvantSoft devem ter, sempre que disponível, os mecanismos de registro de eventos (logs) do provedor habilitados, de forma a permitir a identificação de acessos, alterações administrativas e eventos relevantes de segurança.",
+      "q": "Quais serviços em nuvem devem ter os logs do provedor habilitados, sempre que disponível?",
+      "a": "Os serviços considerados críticos para a operação da AvantSoft.",
+      "choices": [
+        "Somente os serviços IaaS.",
+        "Apenas os serviços gratuitos.",
+        "Nenhum; logs são opcionais."
+      ],
+      "tf": {
+        "s": "Os logs habilitados devem permitir identificar acessos, alterações administrativas e eventos relevantes de segurança.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-038",
+      "section": "4.7. Monitoramento e Registro de Eventos",
+      "page": 7,
+      "quote": "Os registros de eventos devem ser preservados pelo período mínimo definido pelo provedor ou, quando configurável, conforme os critérios de retenção do SGSI, assegurando disponibilidade para eventuais investigações.",
+      "q": "Por quanto tempo os registros de eventos (logs) dos serviços em nuvem devem ser preservados?",
+      "a": "Pelo período mínimo definido pelo provedor ou, quando configurável, conforme os critérios de retenção do SGSI.",
+      "choices": [
+        "Exatamente 90 dias.",
+        "3 anos em todos os casos.",
+        "Até o encerramento do contrato."
+      ],
+      "tf": {
+        "s": "A POL.SI.12 fixa em 5 anos a retenção dos logs de todos os serviços em nuvem.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-039",
+      "section": "4.8. Backup e Retenção de Dados",
+      "page": 8,
+      "quote": "A responsabilidade pela realização de backups em serviços em nuvem contratados no modelo SaaS é, em regra, do provedor do serviço, conforme estabelecido em seus Acordos de Nível de Serviço (SLA) ou termos de uso.",
+      "q": "Em regra, de quem é a responsabilidade pelos backups em serviços em nuvem no modelo SaaS?",
+      "a": "Do provedor do serviço (conforme SLA ou termos de uso).",
+      "choices": [
+        "Do CTO.",
+        "Do colaborador usuário do serviço.",
+        "Do Diretor de Operações."
+      ],
+      "tf": {
+        "s": "Em regra, o backup de serviços SaaS é responsabilidade do provedor.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-040",
+      "section": "4.8. Backup e Retenção de Dados",
+      "page": 8,
+      "quote": "Os serviços cujo backup é executado pela AvantSoft ou por fornecedor contratado, com a respectiva periodicidade e os testes de restauração, são definidos na POL.SI.14 – Política de Backup.",
+      "q": "Em qual política são definidos os serviços cujo backup é executado pela AvantSoft ou por fornecedor contratado?",
+      "a": "POL.SI.14 – Política de Backup.",
+      "choices": [
+        "POL.SI.11 – Política de Segurança com Fornecedores.",
+        "POL.SI.13 – Política de Gestão de Vulnerabilidades Técnicas.",
+        "POL.SI.03 – Política de Classificação e Transferência de Informações."
+      ],
+      "tf": {
+        "s": "Os serviços cujo backup é executado pela AvantSoft ou por fornecedor contratado são definidos na POL.SI.11.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-041",
+      "section": "4.9. Continuidade de Negócios e Recuperação de Desastres",
+      "page": 8,
+      "quote": "reduzindo a dependência operacional excessiva de um único provedor sempre que viável para o porte da organização.",
+      "q": "Para serviços em nuvem que suportam processos críticos, que dependência a POL.SI.12 busca reduzir?",
+      "a": "A dependência operacional excessiva de um único provedor.",
+      "choices": [
+        "A dependência de colaboradores remotos.",
+        "A dependência de criptografia.",
+        "A dependência do sistema de chamados."
+      ],
+      "tf": {
+        "s": "Serviços em nuvem que suportam processos críticos devem ser considerados no planejamento de continuidade de negócios.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-042",
+      "section": "4.10. Proteção de Dados Pessoais em Serviços em Nuvem",
+      "page": 8,
+      "quote": "a existência de transferência internacional de dados, e sua conformidade com a legislação aplicável;",
+      "q": "Quais aspectos devem ser avaliados, no mínimo, quando um serviço em nuvem trata dados pessoais?",
+      "a": "Papel da AvantSoft (controladora ou operadora), medidas de segurança do provedor, transferência internacional de dados e mecanismos para atender direitos dos titulares.",
+      "choices": [
+        "Apenas o preço e a moeda de cobrança.",
+        "Somente o número de usuários com acesso.",
+        "Apenas o idioma da interface do serviço."
+      ],
+      "tf": {
+        "s": "A existência de transferência internacional de dados deve ser avaliada em serviços em nuvem que tratem dados pessoais.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-043",
+      "section": "4.10. Proteção de Dados Pessoais em Serviços em Nuvem",
+      "page": 8,
+      "quote": "O Diretor de Operações, na qualidade de Encarregado de Proteção de Dados (DPO), deve ser consultado previamente à contratação de qualquer serviço em nuvem que envolva tratamento de dados pessoais em volume ou sensibilidade relevantes para a operação.",
+      "q": "Quando o DPO deve ser consultado previamente à contratação de um serviço em nuvem?",
+      "a": "Quando o serviço envolver tratamento de dados pessoais em volume ou sensibilidade relevantes para a operação.",
+      "choices": [
+        "Somente após a assinatura do contrato.",
+        "Apenas para serviços IaaS.",
+        "Somente quando o custo ultrapassar o orçamento."
+      ],
+      "tf": {
+        "s": "O DPO deve ser consultado apenas depois da contratação de serviços que tratem dados pessoais.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-044",
+      "section": "4.11. Gestão de Incidentes de Segurança Envolvendo Provedores de Nuvem",
+      "page": 9,
+      "quote": "Incidentes de segurança da informação relacionados a serviços em nuvem devem ser comunicados imediatamente pelo e-mail seguranca@avantsoft.com.br e tratados conforme o PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança.",
+      "q": "Conforme qual procedimento são tratados os incidentes de segurança relacionados a serviços em nuvem?",
+      "a": "PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança.",
+      "choices": [
+        "PRC.RH.02 – Procedimento de Desligamento.",
+        "PRC.SI.01 – Procedimento de Documentação e Controle de Registros.",
+        "DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos."
+      ],
+      "cloze": {
+        "text": "Incidentes relacionados a serviços em nuvem devem ser comunicados imediatamente pelo e-mail ___.",
+        "a": "seguranca@avantsoft.com.br"
+      }
+    },
+    {
+      "id": "POL.SI.12-045",
+      "section": "4.11. Gestão de Incidentes de Segurança Envolvendo Provedores de Nuvem",
+      "page": 9,
+      "quote": "deliberar sobre comunicações internas ou externas, incluindo eventual notificação à Agência Nacional de Proteção de Dados (ANPD) e aos titulares afetados, em caso de incidente envolvendo dados pessoais.",
+      "q": "Em incidente com dados pessoais envolvendo provedor de nuvem, quem pode precisar ser notificado?",
+      "a": "A Agência Nacional de Proteção de Dados (ANPD) e os titulares afetados.",
+      "choices": [
+        "Apenas o provedor de nuvem.",
+        "Somente a Diretoria Executiva.",
+        "A Polícia Federal e o Procon."
+      ],
+      "tf": {
+        "s": "Quem delibera sobre notificar a ANPD em incidentes envolvendo provedores de nuvem é o CTO.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-046",
+      "section": "4.12. Mudanças, Revisão e Término de Contratos de Nuvem",
+      "page": 9,
+      "quote": "Alterações relevantes nos serviços em nuvem contratados — como mudança de plano, de funcionalidades críticas, de localização de armazenamento de dados ou de termos contratuais — devem ser avaliadas quanto aos impactos à segurança da informação pelo Diretor de Operações, com registro no sistema de chamados.",
+      "q": "Quem avalia os impactos à segurança de alterações relevantes nos serviços em nuvem contratados?",
+      "a": "O Diretor de Operações (com registro no sistema de chamados).",
+      "choices": [
+        "O provedor do serviço.",
+        "O CTO, sem registro.",
+        "A Responsável de RH."
+      ],
+      "tf": {
+        "s": "Mudança de localização de armazenamento de dados é exemplo de alteração relevante que deve ser avaliada.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-047",
+      "section": "4.12. Mudanças, Revisão e Término de Contratos de Nuvem",
+      "page": 9,
+      "quote": "a confirmação, quando disponibilizada pelo provedor, da exclusão dos dados após o período de retenção aplicável.",
+      "q": "O que deve ser assegurado no encerramento de um contrato ou cancelamento de serviço em nuvem?",
+      "a": "Exportação íntegra dos dados, revogação dos acessos, atualização do FOR.SI.03 e confirmação da exclusão dos dados (quando disponibilizada).",
+      "choices": [
+        "Apenas o pagamento da última fatura.",
+        "Somente a revogação dos acessos.",
+        "Apenas a comunicação à ANPD."
+      ],
+      "tf": {
+        "s": "O encerramento de um serviço em nuvem é registrado no sistema de chamados.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-048",
+      "section": "4.13. Contratos Vigentes Anteriores a Esta Política",
+      "page": 9,
+      "quote": "no monitoramento de fornecedores definido na POL.SI.11 – Política de Segurança com Fornecedores: no mínimo semestral para os fornecedores críticos e anual para os demais.",
+      "q": "Com que frequência mínima os serviços em nuvem contratados antes da POL.SI.12 são avaliados quanto à aderência, para fornecedores críticos?",
+      "a": "Semestral (anual para os demais).",
+      "choices": [
+        "Mensal.",
+        "Trimestral.",
+        "Bienal."
+      ],
+      "tf": {
+        "s": "Fornecedores não críticos são avaliados, no mínimo, anualmente no monitoramento de fornecedores.",
+        "v": true
+      },
+      "cloze": {
+        "text": "O monitoramento de fornecedores é no mínimo ___ para os fornecedores críticos e anual para os demais.",
+        "a": "semestral"
+      }
+    },
+    {
+      "id": "POL.SI.12-049",
+      "section": "4.13. Contratos Vigentes Anteriores a Esta Política",
+      "page": 9,
+      "quote": "Eventuais lacunas identificadas devem gerar plano de adequação, registrado no sistema de chamados e acompanhado pelo Diretor de Operações.",
+      "q": "O que devem gerar as lacunas identificadas em serviços em nuvem contratados antes da POL.SI.12?",
+      "a": "Um plano de adequação, registrado no sistema de chamados e acompanhado pelo Diretor de Operações.",
+      "choices": [
+        "O cancelamento imediato do contrato.",
+        "Uma notificação à ANPD.",
+        "Uma aceitação automática do risco."
+      ],
+      "tf": {
+        "s": "Lacunas em contratos anteriores à política exigem cancelamento imediato do serviço.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-050",
+      "section": "5. Controle de Registros",
+      "page": 10,
+      "quote": "Avaliação de riscos de serviços em nuvem | Diretor de Operações | Sistema de chamados (registro do fornecedor) e FOR.SI.02, quando houver risco a tratar | Controle de acesso e backup | 3 anos",
+      "q": "Qual é o tempo de retenção do registro de avaliação de riscos de serviços em nuvem?",
+      "a": "3 anos.",
+      "choices": [
+        "1 ano.",
+        "5 anos.",
+        "90 dias."
+      ],
+      "tf": {
+        "s": "O registro de avaliação de riscos de serviços em nuvem é retido por 5 anos.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-051",
+      "section": "5. Controle de Registros",
+      "page": 10,
+      "quote": "Contratos e termos de serviço dos provedores de serviços em nuvem | Diretor de Operações | Google Drive corporativo (contratos e termos de serviço) / plataforma de assinatura eletrônica | Controle de acesso e backup | 3 anos após o encerramento do contrato",
+      "q": "Por quanto tempo são retidos os contratos e termos de serviço dos provedores de serviços em nuvem?",
+      "a": "3 anos após o encerramento do contrato.",
+      "choices": [
+        "3 anos a partir da assinatura.",
+        "5 anos após o encerramento do contrato.",
+        "Enquanto o contrato estiver vigente."
+      ],
+      "tf": {
+        "s": "Os contratos com provedores de nuvem ficam no Google Drive corporativo / plataforma de assinatura eletrônica.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-052",
+      "section": "6. Validade e Gestão",
+      "page": 10,
+      "quote": "Este documento entra em vigor na data de sua aprovação e deve ser revisado anualmente. O responsável pela sua gestão e atualização é o Diretor de Operações da AvantSoft.",
+      "q": "Com que frequência a POL.SI.12 deve ser revisada e quem é o responsável pela sua gestão?",
+      "a": "Anualmente; Diretor de Operações.",
+      "choices": [
+        "Semestralmente; CTO.",
+        "A cada 2 anos; Diretor de Operações.",
+        "Anualmente; CEO."
+      ],
+      "tf": {
+        "s": "A POL.SI.12 deve ser revisada semestralmente.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.12-053",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "Código: POL.SI.12 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é a classificação da POL.SI.12?",
+      "a": "Interno.",
+      "choices": [
+        "Público.",
+        "Confidencial.",
+        "Restrito."
+      ],
+      "tf": {
+        "s": "A versão 1.0 da POL.SI.12 é datada de 16/12/2026.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.12-054",
+      "section": "Histórico de Alterações",
+      "page": 11,
+      "quote": "Nome da ANPD atualizado conforme a Lei nº 15.352/2026.",
+      "q": "Conforme qual lei o nome da ANPD foi atualizado na versão 1.0 da POL.SI.12?",
+      "a": "Lei nº 15.352/2026.",
+      "choices": [
+        "Lei nº 13.709/2018.",
+        "Lei nº 14.063/2020.",
+        "Lei nº 12.965/2014."
+      ],
+      "tf": {
+        "s": "O nome da ANPD foi atualizado na versão 1.0 conforme a Lei nº 13.709/2018.",
+        "v": false
+      }
+    }
+  ]
+}

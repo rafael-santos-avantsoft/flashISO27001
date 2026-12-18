@@ -1,0 +1,804 @@
+{
+  "doc": "POL.SI.03",
+  "title": "Política de Classificação e Transferência de Informações",
+  "file": "POL.SI.03 - Politica de Classificação e Transferencia de Informaçõess - AvantSoft.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Gestor do SGSI",
+  "cards": [
+    {
+      "id": "POL.SI.03-001",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "Código: POL.SI.03 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é a classificação da própria POL.SI.03 – Política de Classificação e Transferência de Informações?",
+      "a": "Interno.",
+      "choices": ["Pública.", "Restrita.", "Confidencial."],
+      "tf": { "s": "A POL.SI.03 é classificada como Pública.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-002",
+      "section": "1.1. Finalidade",
+      "page": 2,
+      "quote": "assegurando que sejam protegidas de forma proporcional ao seu nível de sensibilidade, ao seu valor para o negócio e aos requisitos legais, regulatórios e contratuais aplicáveis, reduzindo os riscos de acesso não autorizado, vazamento, perda ou uso indevido.",
+      "q": "Segundo a finalidade da POL.SI.03, a proteção das informações deve ser proporcional a quê?",
+      "a": "Ao seu nível de sensibilidade, ao seu valor para o negócio e aos requisitos legais, regulatórios e contratuais aplicáveis.",
+      "choices": ["Ao cargo de quem criou a informação.", "Ao tamanho do arquivo.", "Ao número de pessoas que a acessam."],
+      "tf": { "s": "A POL.SI.03 estabelece diretrizes para classificação, tratamento, rotulagem, armazenamento e transferência das informações.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-003",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "independentemente do formato (eletrônico, físico ou verbal), incluindo os sistemas, serviços e ambientes de nuvem utilizados para o seu tratamento.",
+      "q": "Em quais formatos as informações estão no escopo da POL.SI.03?",
+      "a": "Eletrônico, físico ou verbal.",
+      "choices": ["Somente eletrônico.", "Somente físico.", "Somente eletrônico e físico."],
+      "tf": { "s": "Informações em formato verbal estão fora do escopo da POL.SI.03.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-004",
+      "section": "1.3. Usuários",
+      "page": 2,
+      "quote": "Esta Política é obrigatória para todos os colaboradores da AvantSoft (CLT, estagiários e temporários), bem como para prestadores de serviço, consultores, parceiros e fornecedores que acessem, tratem ou transfiram informações em nome da AvantSoft.",
+      "q": "Para quem a POL.SI.03 é obrigatória?",
+      "a": "Todos os colaboradores (CLT, estagiários e temporários) e prestadores, consultores, parceiros e fornecedores que acessem, tratem ou transfiram informações em nome da AvantSoft.",
+      "choices": ["Somente para a área de TI.", "Somente para colaboradores CLT.", "Somente para gestores de área."],
+      "tf": { "s": "A POL.SI.03 é obrigatória para fornecedores que transfiram informações em nome da AvantSoft.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-005",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "Norma ISO/IEC 27001, cláusulas A.5.12, A.5.13 e A.5.14",
+      "q": "Quais controles da ISO/IEC 27001 são referenciados pela POL.SI.03?",
+      "a": "A.5.12, A.5.13 e A.5.14.",
+      "choices": ["A.5.1 e A.5.2.", "A.5.34, A.8.10 e A.8.11.", "5.1, 5.2 e 5.3."],
+      "tf": { "s": "A POL.SI.03 referencia os controles A.5.12, A.5.13 e A.5.14 da ISO/IEC 27001.", "v": true },
+      "cloze": { "text": "A POL.SI.03 referencia os controles A.5.12, A.5.13 e ___ da ISO/IEC 27001.", "a": "A.5.14" }
+    },
+    {
+      "id": "POL.SI.03-006",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "Norma ISO/IEC 27701, cláusulas 6.5.2.1, 6.5.2.2, 6.5.2.3, 6.10.2.1 e 6.10.2.2",
+      "q": "Além da ISO/IEC 27001, qual outra norma ISO é referenciada pela POL.SI.03?",
+      "a": "ISO/IEC 27701.",
+      "choices": ["ISO 9001.", "ISO/IEC 20000.", "ISO 22301."],
+      "tf": { "s": "A POL.SI.03 referencia a ISO 9001.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-007",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "PRC.RH.02 – Procedimento de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos",
+      "q": "Qual procedimento trata de desligamento, remoção de acessos, devolução e descarte de equipamentos?",
+      "a": "PRC.RH.02.",
+      "choices": ["PRC.SI.01.", "PRC.SI.03.", "POL.SI.07."],
+      "tf": { "s": "O PRC.RH.02 é o Procedimento de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-008",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "POL.SI.06 – Política de Dispositivo Móvel e Trabalho Remoto; POL.SI.07 – Política de BYOD",
+      "q": "Qual é o código da Política de BYOD?",
+      "a": "POL.SI.07.",
+      "choices": ["POL.SI.06.", "POL.SI.09.", "POL.SI.04."],
+      "tf": { "s": "A POL.SI.06 é a Política de BYOD.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-009",
+      "section": "3. Terminologia Básica",
+      "page": 3,
+      "quote": "Proprietário da Informação – Gestor de área responsável pela informação, incluindo sua correta classificação, revisão periódica e definição do tratamento adequado ao longo de seu ciclo de vida.",
+      "q": "Quem é o Proprietário da Informação, segundo a POL.SI.03?",
+      "a": "O gestor de área responsável pela informação.",
+      "choices": ["Qualquer colaborador que criou o arquivo.", "O cliente que contratou o serviço.", "O fornecedor da ferramenta onde a informação está."],
+      "tf": { "s": "O Proprietário da Informação é responsável pela correta classificação e revisão periódica da informação.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-010",
+      "section": "3. Terminologia Básica",
+      "page": 3,
+      "quote": "Rotulagem da Informação – Identificação explícita do nível de classificação da informação, por meio de marcas visuais, metadados ou outros mecanismos, quando tecnicamente viável.",
+      "q": "O que é Rotulagem da Informação?",
+      "a": "Identificação explícita do nível de classificação da informação, por meio de marcas visuais, metadados ou outros mecanismos, quando tecnicamente viável.",
+      "choices": ["Processo de categorizar informações por sensibilidade.", "Envio de informação entre pessoas e sistemas.", "Medida alternativa quando um controle não pode ser implementado."],
+      "cloze": { "text": "Rotulagem é a identificação explícita do nível de ___ da informação.", "a": "classificação" }
+    },
+    {
+      "id": "POL.SI.03-011",
+      "section": "3. Terminologia Básica",
+      "page": 3,
+      "quote": "Controle Compensatório – Medida alternativa adotada quando um controle específico não pode ser implementado por limitação técnica, operacional ou contratual, com o objetivo de reduzir o risco a um nível aceitável.",
+      "q": "Como se chama a medida alternativa adotada quando um controle específico não pode ser implementado por limitação técnica, operacional ou contratual?",
+      "a": "Controle compensatório.",
+      "choices": ["Controle preventivo.", "Reclassificação.", "Rotulagem."],
+      "tf": { "s": "O controle compensatório visa reduzir o risco a um nível aceitável.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-012",
+      "section": "3. Terminologia Básica",
+      "page": 3,
+      "quote": "Transferência de Informação – Qualquer forma de envio, compartilhamento ou disponibilização da informação entre pessoas, sistemas ou organizações, incluindo meios eletrônicos, físicos ou verbais.",
+      "q": "Uma conversa verbal pode ser considerada Transferência de Informação?",
+      "a": "Sim, a transferência inclui meios eletrônicos, físicos ou verbais.",
+      "choices": ["Não, apenas meios eletrônicos.", "Não, apenas envio de arquivos.", "Somente se for gravada."],
+      "tf": { "s": "Transferência de Informação inclui apenas meios eletrônicos.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-013",
+      "section": "4.1. Princípios Gerais",
+      "page": 4,
+      "quote": "Menor Nível Possível: deve-se adotar o menor nível de classificação que ainda garanta um nível adequado de proteção, evitando custos e restrições desnecessárias.",
+      "q": "Qual princípio de classificação determina adotar o menor nível que ainda garanta proteção adequada?",
+      "a": "Menor Nível Possível.",
+      "choices": ["Classificação Dinâmica.", "Proporcionalidade ao Risco.", "Simplicidade e Clareza."],
+      "tf": { "s": "Na dúvida, deve-se sempre adotar o maior nível de classificação possível.", "v": false },
+      "cloze": { "text": "Deve-se adotar o ___ nível de classificação que ainda garanta um nível adequado de proteção.", "a": "menor" }
+    },
+    {
+      "id": "POL.SI.03-014",
+      "section": "4.1. Princípios Gerais",
+      "page": 4,
+      "quote": "Proporcionalidade ao Risco: os controles aplicados devem ser proporcionais ao nível de classificação e aos riscos associados, evitando tanto a proteção insuficiente quanto controles excessivos que inviabilizem a operação de uma empresa 100% remota.",
+      "q": "Qual princípio evita tanto a proteção insuficiente quanto controles excessivos que inviabilizem a operação 100% remota?",
+      "a": "Proporcionalidade ao Risco.",
+      "choices": ["Menor Nível Possível.", "Responsabilidade do Proprietário da Informação.", "Classificação Dinâmica."],
+      "tf": { "s": "A POL.SI.03 descreve a AvantSoft como uma empresa 100% remota.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-015",
+      "section": "4.1. Princípios Gerais",
+      "page": 4,
+      "quote": "Classificação Dinâmica: a classificação pode ser revista e alterada ao longo do ciclo de vida da informação, conforme mudanças de contexto, finalidade ou requisitos aplicáveis.",
+      "q": "Qual princípio permite que a classificação seja revista e alterada ao longo do ciclo de vida da informação?",
+      "a": "Classificação Dinâmica.",
+      "choices": ["Menor Nível Possível.", "Simplicidade e Clareza.", "Proporcionalidade ao Risco."],
+      "tf": { "s": "Uma vez classificada, a informação não pode ter sua classificação alterada.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-016",
+      "section": "4.2. Papéis e Responsabilidades na Classificação",
+      "page": 4,
+      "quote": "CTO: informações e ativos técnicos, incluindo código-fonte, ambientes de desenvolvimento, credenciais de sistemas e infraestrutura;",
+      "q": "Quem é tipicamente o Proprietário da Informação de código-fonte, ambientes de desenvolvimento e credenciais de sistemas?",
+      "a": "O CTO.",
+      "choices": ["O COO/Gestor do SGSI.", "O Comercial.", "O UI/UX."],
+      "tf": { "s": "O CTO é tipicamente o proprietário das informações e ativos técnicos, incluindo código-fonte.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-017",
+      "section": "4.2. Papéis e Responsabilidades na Classificação",
+      "page": 4,
+      "quote": "COO/Gestor do SGSI: informações administrativas, financeiras e do próprio SGSI; RH: dados pessoais de colaboradores e candidatos;",
+      "q": "Quem é tipicamente o Proprietário da Informação de dados pessoais de colaboradores e candidatos?",
+      "a": "O RH.",
+      "choices": ["O CTO.", "O Comercial.", "O UI/UX."],
+      "tf": { "s": "O COO/Gestor do SGSI é proprietário das informações administrativas, financeiras e do próprio SGSI.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-018",
+      "section": "4.2. Papéis e Responsabilidades na Classificação",
+      "page": 4,
+      "quote": "Comercial: propostas, contratos e informações de clientes e prospects; UI/UX: ativos e entregáveis de design.",
+      "q": "Quem é tipicamente o Proprietário da Informação de propostas, contratos e informações de clientes e prospects?",
+      "a": "O Comercial.",
+      "choices": ["O RH.", "O CTO.", "O UI/UX."],
+      "tf": { "s": "O UI/UX é proprietário de propostas e contratos comerciais.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-019",
+      "section": "4.2. Papéis e Responsabilidades na Classificação",
+      "page": 4,
+      "quote": "Gestor do SGSI (COO/DPO) – orienta a aplicação desta Política, apoia os Proprietários da Informação, avalia exceções e limitações técnicas, define ou aprova controles compensatórios e mantém o Inventário de Ativos atualizado com o respectivo nível de classificação.",
+      "q": "Quem define ou aprova controles compensatórios e mantém o Inventário de Ativos atualizado com o nível de classificação?",
+      "a": "O Gestor do SGSI (COO/DPO).",
+      "choices": ["O CTO.", "Cada usuário da informação.", "O RH."],
+      "tf": { "s": "O Gestor do SGSI avalia exceções e limitações técnicas à POL.SI.03.", "v": true },
+      "cloze": { "text": "O Gestor do SGSI (COO/___) mantém o Inventário de Ativos atualizado.", "a": "DPO" }
+    },
+    {
+      "id": "POL.SI.03-020",
+      "section": "4.2. Papéis e Responsabilidades na Classificação",
+      "page": 4,
+      "quote": "Usuários da Informação – devem utilizar as informações exclusivamente para finalidades autorizadas, respeitar o nível de classificação atribuído, proteger as informações às quais têm acesso e comunicar imediatamente qualquer incidente, suspeita de uso inadequado, perda ou vazamento.",
+      "q": "O que os Usuários da Informação devem fazer diante de suspeita de uso inadequado, perda ou vazamento?",
+      "a": "Comunicar imediatamente.",
+      "choices": ["Aguardar a confirmação do incidente.", "Reclassificar a informação por conta própria.", "Apagar a informação."],
+      "tf": { "s": "Usuários da Informação podem usar as informações para qualquer finalidade, desde que internas.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-021",
+      "section": "4.3. Níveis de Classificação",
+      "page": 5,
+      "quote": "Pública | Uso Interno | Restrita | Confidencial",
+      "q": "Quais são os quatro níveis de classificação da informação adotados pela AvantSoft?",
+      "a": "Pública, Uso Interno, Restrita e Confidencial.",
+      "choices": ["Pública, Interna, Secreta e Ultrassecreta.", "Aberta, Interna, Sigilosa e Crítica.", "Pública, Privada, Restrita e Secreta."],
+      "tf": { "s": "A AvantSoft adota cinco níveis de classificação, incluindo Secreta.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-022",
+      "section": "4.3. Níveis de Classificação",
+      "page": 5,
+      "quote": "Pública | (sem rótulo) | A divulgação da informação não traz impacto negativo à organização. | Materiais institucionais, conteúdo do site e blog, vagas publicadas, posts em redes sociais.",
+      "q": "Qual é o critério do nível Pública e qual é o seu rótulo?",
+      "a": "A divulgação não traz impacto negativo à organização; sem rótulo.",
+      "choices": ["Dano pequeno ou inconveniência operacional; INTERNO (opcional).", "Dano considerável; RESTRITO.", "Dano catastrófico ou irreversível; CONFIDENCIAL."],
+      "tf": { "s": "Vagas publicadas e posts em redes sociais são exemplos de informação Pública.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-023",
+      "section": "4.3. Níveis de Classificação",
+      "page": 5,
+      "quote": "Uso Interno | INTERNO (opcional) | O acesso não autorizado pode causar dano pequeno ou inconveniência operacional. | Comunicados internos, atas de reunião não sensíveis, procedimentos operacionais, backlog de produto.",
+      "q": "Qual é o critério do nível Uso Interno?",
+      "a": "O acesso não autorizado pode causar dano pequeno ou inconveniência operacional.",
+      "choices": ["A divulgação não traz impacto negativo à organização.", "O acesso não autorizado pode causar dano considerável.", "O acesso não autorizado pode causar dano catastrófico ou irreversível."],
+      "tf": { "s": "O rótulo INTERNO é opcional para informações de Uso Interno.", "v": true },
+      "cloze": { "text": "O rótulo do nível Uso Interno é INTERNO (___).", "a": "opcional" }
+    },
+    {
+      "id": "POL.SI.03-024",
+      "section": "4.3. Níveis de Classificação",
+      "page": 5,
+      "quote": "Comunicados internos, atas de reunião não sensíveis, procedimentos operacionais, backlog de produto.",
+      "q": "Em qual nível de classificação se enquadram comunicados internos, atas não sensíveis, procedimentos operacionais e backlog de produto?",
+      "a": "Uso Interno.",
+      "choices": ["Pública.", "Restrita.", "Confidencial."],
+      "tf": { "s": "Backlog de produto é um exemplo de informação Confidencial.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-025",
+      "section": "4.3. Níveis de Classificação",
+      "page": 5,
+      "quote": "Restrita | RESTRITO | O acesso não autorizado pode causar dano considerável ao negócio, a clientes, parceiros ou titulares de dados pessoais. | Dados pessoais de colaboradores, candidatos e clientes; código-fonte de projetos de clientes; contratos e propostas comerciais; credenciais de acesso a sistemas e ambientes.",
+      "q": "Em qual nível se classificam código-fonte de projetos de clientes e credenciais de acesso a sistemas e ambientes?",
+      "a": "Restrita.",
+      "choices": ["Uso Interno.", "Pública.", "Confidencial."],
+      "tf": { "s": "Contratos e propostas comerciais são exemplos de informação Restrita.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-026",
+      "section": "4.3. Níveis de Classificação",
+      "page": 5,
+      "quote": "Confidencial | CONFIDENCIAL | O acesso não autorizado pode causar dano catastrófico ou irreversível ao negócio, a clientes ou parceiros. | Credenciais de administração (root/admin) de ambientes de produção; chaves criptográficas privadas; informações que o cliente exija tratamento reforçado por contrato.",
+      "q": "Em qual nível se classificam credenciais root/admin de produção e chaves criptográficas privadas?",
+      "a": "Confidencial.",
+      "choices": ["Restrita.", "Uso Interno.", "Pública."],
+      "tf": { "s": "Credenciais de administração (root/admin) de produção são classificadas como Restrita.", "v": false },
+      "cloze": { "text": "Chaves criptográficas privadas são classificadas como ___.", "a": "Confidencial" }
+    },
+    {
+      "id": "POL.SI.03-027",
+      "section": "4.3. Níveis de Classificação",
+      "page": 5,
+      "quote": "O acesso não autorizado pode causar dano catastrófico ou irreversível ao negócio, a clientes ou parceiros.",
+      "q": "Qual é o critério de classificação do nível Confidencial?",
+      "a": "O acesso não autorizado pode causar dano catastrófico ou irreversível.",
+      "choices": ["O acesso não autorizado pode causar dano considerável.", "O acesso não autorizado pode causar dano pequeno.", "A divulgação não traz impacto negativo."],
+      "tf": { "s": "Informações que o cliente exija tratamento reforçado por contrato são classificadas como Confidencial.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-028",
+      "section": "4.3. Níveis de Classificação",
+      "page": 5,
+      "quote": "Todo dado pessoal tratado pela AvantSoft, sensível ou não, deve ser classificado no mínimo como Restrita, em conformidade com a POL.SI.02 – Política de Privacidade.",
+      "q": "Qual é a classificação mínima de todo dado pessoal, sensível ou não?",
+      "a": "Restrita.",
+      "choices": ["Uso Interno.", "Confidencial.", "Pública."],
+      "tf": { "s": "Dados pessoais não sensíveis podem ser classificados como Uso Interno.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-029",
+      "section": "4.4. Lista de Pessoas Autorizadas",
+      "page": 6,
+      "quote": "As informações classificadas como Restrita ou Confidencial devem ter seu acesso limitado a um grupo definido de pessoas. Essa lista pode ser mantida diretamente pelos controles de acesso do próprio sistema utilizado (ex.: times e permissões na plataforma de repositório de código, cofres do 1Password, grupos do Google Workspace)",
+      "q": "Quais informações devem ter acesso limitado a um grupo definido de pessoas (lista de pessoas autorizadas)?",
+      "a": "As classificadas como Restrita ou Confidencial.",
+      "choices": ["Apenas as Confidenciais.", "Todas, inclusive as Públicas.", "Apenas as de Uso Interno."],
+      "tf": { "s": "A lista de pessoas autorizadas pode ser mantida pelos controles de acesso do próprio sistema, como cofres do 1Password.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-030",
+      "section": "4.4. Lista de Pessoas Autorizadas",
+      "page": 6,
+      "quote": "ou, quando não for tecnicamente viável, em registro complementar mantido pelo Proprietário da Informação.",
+      "q": "Quando não for viável manter a lista de pessoas autorizadas no próprio sistema, quem mantém o registro complementar?",
+      "a": "O Proprietário da Informação.",
+      "choices": ["O Gestor do SGSI.", "O RH.", "O fornecedor do sistema."],
+      "tf": { "s": "O registro complementar da lista de pessoas autorizadas é mantido pelo RH.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-031",
+      "section": "4.5. Reclassificação",
+      "page": 6,
+      "quote": "Os Proprietários da Informação devem revisar o nível de classificação de suas informações ao menos uma vez por ano, ou sempre que houver mudança relevante no contexto de uso. Sempre que possível, o nível de classificação deve ser reduzido.",
+      "q": "Com que frequência mínima os Proprietários da Informação devem revisar o nível de classificação?",
+      "a": "Ao menos uma vez por ano, ou sempre que houver mudança relevante no contexto de uso.",
+      "choices": ["A cada seis meses.", "A cada dois anos.", "Somente quando houver incidente."],
+      "tf": { "s": "Sempre que possível, o nível de classificação deve ser reduzido.", "v": true },
+      "cloze": { "text": "Sempre que possível, o nível de classificação deve ser ___.", "a": "reduzido" }
+    },
+    {
+      "id": "POL.SI.03-032",
+      "section": "5. Rotulagem da Informação",
+      "page": 6,
+      "quote": "Considerando que a operação da AvantSoft é 100% remota e baseada em serviços de nuvem, a rotulagem deve ser aplicada preferencialmente de forma lógica e digital",
+      "q": "De que forma a rotulagem deve ser aplicada preferencialmente na AvantSoft?",
+      "a": "De forma lógica e digital.",
+      "choices": ["Com etiquetas físicas impressas.", "Somente verbalmente.", "Com carimbos em papel."],
+      "tf": { "s": "A rotulagem deve ser aplicada preferencialmente com etiquetas físicas.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-033",
+      "section": "5. Rotulagem da Informação",
+      "page": 6,
+      "quote": "O nível de classificação deve ser indicado no cabeçalho, rodapé ou nas primeiras linhas do documento sempre que classificado como Restrita ou Confidencial. Dispensável para Pública e Uso Interno.",
+      "q": "Em documentos eletrônicos, para quais níveis a indicação da classificação (cabeçalho, rodapé ou primeiras linhas) é obrigatória?",
+      "a": "Restrita ou Confidencial (dispensável para Pública e Uso Interno).",
+      "choices": ["Para todos os níveis.", "Apenas para Confidencial.", "Apenas para Uso Interno."],
+      "tf": { "s": "Em documentos eletrônicos, o rótulo é dispensável para Pública e Uso Interno.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-034",
+      "section": "5. Rotulagem da Informação",
+      "page": 6,
+      "quote": "Quando a mensagem tratar de informação Restrita, recomenda-se indicar o nível de classificação no assunto (ex.: [RESTRITO]). O rótulo obrigatório é o do documento anexo, quando elaborado pela AvantSoft.",
+      "q": "Em e-mails com informação Restrita, o que se recomenda e qual rótulo é obrigatório?",
+      "a": "Recomenda-se indicar [RESTRITO] no assunto; o rótulo obrigatório é o do documento anexo, quando elaborado pela AvantSoft.",
+      "choices": ["É obrigatório [RESTRITO] no assunto; o anexo dispensa rótulo.", "Nenhum rótulo é necessário em e-mails.", "É obrigatório rotular o corpo do e-mail em vermelho."],
+      "tf": { "s": "Indicar [RESTRITO] no assunto do e-mail é obrigatório.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-035",
+      "section": "5. Rotulagem da Informação",
+      "page": 6,
+      "quote": "Informação Confidencial não é enviada por e-mail (item 6.2).",
+      "q": "Informação Confidencial pode ser enviada por e-mail?",
+      "a": "Não.",
+      "choices": ["Sim, com [CONFIDENCIAL] no assunto.", "Sim, se o destinatário for interno.", "Sim, com aprovação do gestor."],
+      "tf": { "s": "Informação Confidencial pode ser enviada por e-mail desde que rotulada no assunto.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-036",
+      "section": "5. Rotulagem da Informação",
+      "page": 6,
+      "quote": "O nível de classificação deve constar na descrição do repositório e ser refletido no controle de acesso (repositório privado, restrito ao time do projeto ou ao cliente, conforme aplicável).",
+      "q": "Como deve ser feita a rotulagem em repositórios de código?",
+      "a": "O nível deve constar na descrição do repositório e ser refletido no controle de acesso (repositório privado, restrito ao time do projeto ou ao cliente).",
+      "choices": ["No nome de cada arquivo de código.", "Não há rotulagem para repositórios.", "Somente no README público."],
+      "tf": { "s": "Em repositórios de código, o nível de classificação deve constar na descrição do repositório.", "v": true },
+      "cloze": { "text": "Em repositórios de código, o nível de classificação deve constar na ___ do repositório.", "a": "descrição" }
+    },
+    {
+      "id": "POL.SI.03-037",
+      "section": "5. Rotulagem da Informação",
+      "page": 7,
+      "quote": "Sempre que não for tecnicamente viável rotular a informação, a classificação deve ser conhecida pelos usuários do canal/workspace e substituída por controles compensatórios (controle de acesso, autenticação forte, segregação de canais). O nível mais alto de classificação tratado em cada sistema está registrado no FOR.SI.03 – Inventário de Ativos.",
+      "q": "Onde está registrado o nível mais alto de classificação tratado em cada sistema SaaS (Slack, Jira, Coda, 1Password etc.)?",
+      "a": "No FOR.SI.03 – Inventário de Ativos.",
+      "choices": ["No FOR.SI.01 – Lista Mestra.", "No FOR.SI.05 – Checklist de projeto.", "No DOC.SI.05 – Lista de Requisitos."],
+      "tf": { "s": "Quando não é viável rotular em plataformas SaaS, usam-se controles compensatórios como controle de acesso, autenticação forte e segregação de canais.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-038",
+      "section": "5. Rotulagem da Informação",
+      "page": 7,
+      "quote": "Recomenda-se avisar os participantes no início da conversa quando o assunto for informação Restrita ou Confidencial.",
+      "q": "Em calls e reuniões, o que se recomenda quando o assunto for informação Restrita ou Confidencial?",
+      "a": "Avisar os participantes no início da conversa.",
+      "choices": ["Gravar a reunião obrigatoriamente.", "Proibir a reunião.", "Enviar a ata por e-mail pessoal."],
+      "tf": { "s": "Avisar os participantes no início de calls sobre informação Restrita é obrigatório.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-039",
+      "section": "5. Rotulagem da Informação",
+      "page": 7,
+      "quote": "Documentos de origem externa que não possam ser rotulados, bem como softwares e sistemas de terceiros com limitações técnicas de rotulagem, devem ser avaliados pelo Gestor do SGSI quanto à melhor forma de adequação ou à adoção de controles compensatórios.",
+      "q": "Quem avalia documentos externos e sistemas de terceiros que não possam ser rotulados?",
+      "a": "O Gestor do SGSI.",
+      "choices": ["O CTO.", "O Proprietário da Informação.", "O fornecedor do sistema."],
+      "tf": { "s": "O Gestor do SGSI avalia documentos externos que não possam ser rotulados.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-040",
+      "section": "6.1. Regra Básica de Transferência",
+      "page": 7,
+      "quote": "Para informações classificadas como Restrita ou Confidencial, deve existir contrato, termo ou acordo formal de confidencialidade com a parte destinatária;",
+      "q": "O que deve existir com a parte destinatária antes de transferir informações Restritas ou Confidenciais?",
+      "a": "Contrato, termo ou acordo formal de confidencialidade.",
+      "choices": ["Apenas um e-mail de confirmação.", "Apenas autorização verbal do gestor.", "Nada, se for um cliente."],
+      "tf": { "s": "Para transferir informação Restrita, basta um aceite verbal do destinatário.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-041",
+      "section": "6.1. Regra Básica de Transferência",
+      "page": 7,
+      "quote": "Em meio digital, utilizar exclusivamente sistemas aprovados pelo Gestor do SGSI, conforme item 6.2;",
+      "q": "Em meio digital, quais sistemas podem ser usados para transferir informações?",
+      "a": "Exclusivamente sistemas aprovados pelo Gestor do SGSI (item 6.2).",
+      "choices": ["Qualquer sistema gratuito.", "Sistemas escolhidos pelo cliente, sem avaliação.", "Qualquer sistema com login."],
+      "tf": { "s": "Em meio digital, deve-se usar exclusivamente sistemas aprovados pelo Gestor do SGSI.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-042",
+      "section": "6.1. Regra Básica de Transferência",
+      "page": 7,
+      "quote": "É vedado o uso de ferramentas pessoais não corporativas (ex.: WhatsApp pessoal, Telegram, e-mail pessoal) e de dispositivos de armazenamento removível não autorizados para o tratamento de informações Restritas ou Confidenciais;",
+      "q": "Cite exemplos de ferramentas vedadas para o tratamento de informações Restritas ou Confidenciais.",
+      "a": "WhatsApp pessoal, Telegram, e-mail pessoal e dispositivos de armazenamento removível não autorizados.",
+      "choices": ["Google Workspace e Slack.", "GitHub e 1Password.", "ClickSign e TwinGate."],
+      "tf": { "s": "É permitido usar e-mail pessoal para informações Restritas, desde que com senha.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-043",
+      "section": "6.1. Regra Básica de Transferência",
+      "page": 7,
+      "quote": "Informações podem trafegar por qualquer canal quando devidamente criptografadas.",
+      "q": "Em que condição as informações podem trafegar por qualquer canal?",
+      "a": "Quando devidamente criptografadas.",
+      "choices": ["Quando o destinatário for interno.", "Quando o arquivo for compactado.", "Nunca."],
+      "tf": { "s": "Informações podem trafegar por qualquer canal quando devidamente criptografadas.", "v": true },
+      "cloze": { "text": "Informações podem trafegar por qualquer canal quando devidamente ___.", "a": "criptografadas" }
+    },
+    {
+      "id": "POL.SI.03-044",
+      "section": "6.2. Sistemas Aprovados para Transferência",
+      "page": 8,
+      "quote": "O Gestor do SGSI é responsável por manter esta lista atualizada e por avaliar a inclusão de novas ferramentas.",
+      "q": "Quem mantém a lista de sistemas aprovados para transferência e avalia a inclusão de novas ferramentas?",
+      "a": "O Gestor do SGSI.",
+      "choices": ["O CTO.", "Cada líder de projeto.", "O Comercial."],
+      "tf": { "s": "O CTO é responsável por manter a lista de sistemas aprovados para transferência.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-045",
+      "section": "6.2. Sistemas Aprovados para Transferência",
+      "page": 8,
+      "quote": "Google Workspace (Gmail e Drive) | Autenticação com MFA e controle de acesso por usuário | Pública, Uso Interno e Restrita | Interno e externo",
+      "q": "Até qual nível de informação o Google Workspace (Gmail e Drive) está aprovado?",
+      "a": "Pública, Uso Interno e Restrita.",
+      "choices": ["Pública, Uso Interno, Restrita e Confidencial.", "Somente Pública.", "Somente Restrita e Confidencial."],
+      "tf": { "s": "O Google Workspace está aprovado para informação Confidencial.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-046",
+      "section": "6.2. Sistemas Aprovados para Transferência",
+      "page": 8,
+      "quote": "GitHub | Controle de acesso, MFA e chaves de acesso (SSH) | Pública, Uso Interno, Restrita e Confidencial (código-fonte) | Interno (acesso externo restrito ao time do cliente, quando aplicável)",
+      "q": "Quais níveis de informação o GitHub está aprovado a tratar?",
+      "a": "Pública, Uso Interno, Restrita e Confidencial (código-fonte).",
+      "choices": ["Somente Pública.", "Pública e Uso Interno.", "Somente Restrita."],
+      "tf": { "s": "No GitHub, o acesso externo é restrito ao time do cliente, quando aplicável.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-047",
+      "section": "6.2. Sistemas Aprovados para Transferência",
+      "page": 8,
+      "quote": "1Password | Cofre de credenciais com criptografia e MFA | Restrita e Confidencial (credenciais e segredos) | Interno",
+      "q": "Qual sistema aprovado é o cofre de credenciais para informações Restritas e Confidenciais (credenciais e segredos)?",
+      "a": "1Password.",
+      "choices": ["Slack.", "Google Drive.", "ClickSign."],
+      "tf": { "s": "O 1Password é um cofre de credenciais com criptografia e MFA, de uso interno.", "v": true },
+      "cloze": { "text": "Credenciais e segredos são guardados no ___.", "a": "1Password" }
+    },
+    {
+      "id": "POL.SI.03-048",
+      "section": "6.2. Sistemas Aprovados para Transferência",
+      "page": 8,
+      "quote": "TwinGate | Acesso remoto seguro (ZTNA) a ambientes e servidores | Restrita e Confidencial (canal de transporte) | Interno",
+      "q": "Qual sistema provê acesso remoto seguro (ZTNA) a ambientes e servidores?",
+      "a": "TwinGate.",
+      "choices": ["1Password.", "GitHub.", "Slack."],
+      "tf": { "s": "O TwinGate está aprovado para uso externo com clientes.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-049",
+      "section": "6.2. Sistemas Aprovados para Transferência",
+      "page": 8,
+      "quote": "ClickSign | Plataforma certificada ISO/IEC 27001 e 27701 para assinatura eletrônica | Pública, Uso Interno e Restrita (documentos formais e dados pessoais) | Interno e externo",
+      "q": "Qual plataforma certificada ISO/IEC 27001 e 27701 é usada para assinatura eletrônica?",
+      "a": "ClickSign.",
+      "choices": ["TwinGate.", "1Password.", "Google Workspace."],
+      "tf": { "s": "O ClickSign está aprovado para informação Confidencial.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-050",
+      "section": "6.2. Sistemas Aprovados para Transferência",
+      "page": 8,
+      "quote": "Slack | Controle de acesso por login/senha ou SSO | Pública, Uso Interno e Restrita, com as restrições do item 6.4 | Interno e externo (quando aplicável)",
+      "q": "Até qual nível de informação o Slack está aprovado, e com quais restrições?",
+      "a": "Pública, Uso Interno e Restrita, com as restrições do item 6.4.",
+      "choices": ["Somente Pública, sem restrições.", "Todos os níveis, inclusive Confidencial.", "Somente Uso Interno, com as restrições do item 8."],
+      "tf": { "s": "O Slack está aprovado para informação Restrita, com as restrições do item 6.4.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-051",
+      "section": "6.2. Sistemas Aprovados para Transferência",
+      "page": 8,
+      "quote": "Qualquer outro sistema que não conste no Inventário de Ativos | Sem mecanismos de segurança avaliados | Pública | Interno e externo",
+      "q": "Qual nível de informação pode ser tratado em qualquer sistema que não conste no Inventário de Ativos?",
+      "a": "Somente Pública.",
+      "choices": ["Uso Interno.", "Restrita.", "Nenhum nível."],
+      "tf": { "s": "Sistemas fora do Inventário de Ativos podem tratar informação de Uso Interno.", "v": false },
+      "cloze": { "text": "Sistemas que não constem no Inventário de Ativos só podem tratar informação ___.", "a": "Pública" }
+    },
+    {
+      "id": "POL.SI.03-052",
+      "section": "6.2. Sistemas Aprovados para Transferência",
+      "page": 9,
+      "quote": "Os demais sistemas que constam no FOR.SI.03 – Inventário de Ativos podem tratar informações até o nível de classificação registrado para cada um no inventário, com os controles de acesso do próprio sistema.",
+      "q": "Até que nível os demais sistemas que constam no Inventário de Ativos podem tratar informações?",
+      "a": "Até o nível de classificação registrado para cada um no inventário.",
+      "choices": ["Até Confidencial, sempre.", "Somente Pública.", "Somente Uso Interno."],
+      "tf": { "s": "Os demais sistemas do Inventário de Ativos tratam informações até o nível registrado para cada um.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-053",
+      "section": "6.3. Armazenamento e Transferência por Nível de Classificação",
+      "page": 9,
+      "quote": "Uso Interno: Deve ser armazenada em sistemas corporativos com controle de acesso.",
+      "q": "Como deve ser armazenada a informação de Uso Interno?",
+      "a": "Em sistemas corporativos com controle de acesso.",
+      "choices": ["Em ambientes públicos autorizados.", "Apenas em sistemas com criptografia, acesso restrito e MFA.", "Em qualquer local, sem restrição."],
+      "tf": { "s": "Informação de Uso Interno pode ser armazenada em ambientes públicos.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-054",
+      "section": "6.3. Armazenamento e Transferência por Nível de Classificação",
+      "page": 9,
+      "quote": "Pública: Pode ser armazenada em ambientes institucionais ou públicos autorizados.",
+      "q": "Onde a informação Pública pode ser armazenada?",
+      "a": "Em ambientes institucionais ou públicos autorizados.",
+      "choices": ["Somente em sistemas corporativos com MFA.", "Somente no 1Password.", "Somente em papel."],
+      "tf": { "s": "Informação Pública pode ser armazenada em ambientes institucionais ou públicos autorizados.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-055",
+      "section": "6.3. Armazenamento e Transferência por Nível de Classificação",
+      "page": 9,
+      "quote": "Confidencial: Deve ser armazenada apenas em sistemas corporativos com criptografia, controle de acesso restrito e MFA.",
+      "q": "Como deve ser armazenada a informação Confidencial?",
+      "a": "Apenas em sistemas corporativos com criptografia, controle de acesso restrito e MFA.",
+      "choices": ["Em sistemas corporativos com controle de acesso, apenas.", "Em ambientes públicos autorizados.", "Em pendrive autorizado pelo gestor."],
+      "tf": { "s": "Informação Restrita deve ser armazenada exclusivamente em sistemas corporativos aprovados, com controle de acesso, autenticação forte e criptografia quando aplicável.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-056",
+      "section": "6.3. Armazenamento e Transferência por Nível de Classificação",
+      "page": 10,
+      "quote": "Uso Interno: Deve ser transferida por canais corporativos aprovados.",
+      "q": "Como deve ser feita a transferência eletrônica de informação de Uso Interno?",
+      "a": "Por canais corporativos aprovados.",
+      "choices": ["Livremente por qualquer canal.", "Apenas por canais criptografados ponta a ponta.", "Somente presencialmente."],
+      "tf": { "s": "Informação de Uso Interno pode ser transferida livremente por qualquer canal, sem aprovação.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-057",
+      "section": "6.3. Armazenamento e Transferência por Nível de Classificação",
+      "page": 10,
+      "quote": "Confidencial: Deve ser transferida apenas por canais criptografados ponta a ponta e com destinatários previamente autorizados.",
+      "q": "Como deve ser feita a transferência eletrônica de informação Confidencial?",
+      "a": "Apenas por canais criptografados ponta a ponta e com destinatários previamente autorizados.",
+      "choices": ["Por canais corporativos aprovados, sem exigência de criptografia.", "Livremente pelos canais corporativos.", "Por e-mail com rótulo no assunto."],
+      "tf": { "s": "Informação Restrita deve ser transferida por canais aprovados, preferencialmente criptografados, com destinatários autorizados.", "v": true },
+      "cloze": { "text": "Informação Confidencial deve ser transferida apenas por canais criptografados ___.", "a": "ponta a ponta" }
+    },
+    {
+      "id": "POL.SI.03-058",
+      "section": "6.3. Armazenamento e Transferência por Nível de Classificação",
+      "page": 10,
+      "quote": "Uso Interno: Deve ser comunicada apenas a pessoas autorizadas, em ambientes apropriados.",
+      "q": "Em meio físico ou verbal, como deve ser tratada a informação de Uso Interno?",
+      "a": "Deve ser comunicada apenas a pessoas autorizadas, em ambientes apropriados.",
+      "choices": ["Sem restrições específicas.", "Deve ser evitada ao máximo.", "Deve ser evitada; quando necessária, com alerta prévio."],
+      "tf": { "s": "Em meio físico ou verbal, informação de Uso Interno não tem restrições específicas.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-059",
+      "section": "6.3. Armazenamento e Transferência por Nível de Classificação",
+      "page": 10,
+      "quote": "Confidencial: Deve ser evitada ao máximo; quando estritamente necessária, adotar medidas de proteção reforçadas e alerta prévio.",
+      "q": "Em meio físico ou verbal, como deve ser tratada a informação Confidencial?",
+      "a": "Deve ser evitada ao máximo; quando estritamente necessária, adotar medidas de proteção reforçadas e alerta prévio.",
+      "choices": ["Sem restrições específicas.", "Comunicada a pessoas autorizadas em ambientes apropriados.", "É permitida livremente em reuniões internas."],
+      "tf": { "s": "Em meio físico ou verbal, informação Pública não tem restrições específicas.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-060",
+      "section": "6.4. Relações com Partes Externas",
+      "page": 10,
+      "quote": "Antes de transferir informações classificadas como Restrita ou Confidencial a uma parte externa, deve existir contrato, termo ou acordo com cláusulas de confidencialidade e proteção da informação, cuja formalização é de responsabilidade do gestor da área comercial ou técnica envolvida, em conjunto com o Gestor do SGSI.",
+      "q": "Quem é responsável pela formalização do acordo de confidencialidade antes de transferir informação Restrita ou Confidencial a uma parte externa?",
+      "a": "O gestor da área comercial ou técnica envolvida, em conjunto com o Gestor do SGSI.",
+      "choices": ["O colaborador que enviará a informação, sozinho.", "O RH.", "A própria parte externa."],
+      "tf": { "s": "A formalização do acordo de confidencialidade com partes externas é responsabilidade exclusiva do RH.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-061",
+      "section": "6.4. Relações com Partes Externas",
+      "page": 10,
+      "quote": "A comunicação com clientes ocorre somente em canais dedicados ao projeto, com os colaboradores alocados nele;",
+      "q": "Onde deve ocorrer a comunicação com clientes pelo Slack e outras ferramentas?",
+      "a": "Somente em canais dedicados ao projeto, com os colaboradores alocados nele.",
+      "choices": ["Em canais gerais abertos a toda a empresa.", "Em mensagens diretas pessoais.", "Em grupos de WhatsApp pessoais."],
+      "tf": { "s": "A comunicação com clientes ocorre somente em canais dedicados ao projeto.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-062",
+      "section": "6.4. Relações com Partes Externas",
+      "page": 10,
+      "quote": "Credenciais e chaves de API não são enviadas em mensagens nem em arquivos, em nenhum canal, interno ou com cliente; são compartilhadas pelo 1Password;",
+      "q": "Como devem ser compartilhadas credenciais e chaves de API?",
+      "a": "Pelo 1Password (nunca em mensagens ou arquivos, em nenhum canal).",
+      "choices": ["Por mensagem direta no Slack.", "Em arquivo no Google Drive.", "Por e-mail com [RESTRITO] no assunto."],
+      "tf": { "s": "Credenciais podem ser enviadas por mensagem no Slack se o canal for interno.", "v": false },
+      "cloze": { "text": "Credenciais e chaves de API são compartilhadas pelo ___.", "a": "1Password" }
+    },
+    {
+      "id": "POL.SI.03-063",
+      "section": "6.4. Relações com Partes Externas",
+      "page": 11,
+      "quote": "Dados de produção e dados pessoais não são enviados em mensagens nem em arquivos nos canais com clientes; documentos são compartilhados pelo Google Drive, com acesso restrito às pessoas necessárias;",
+      "q": "Como documentos devem ser compartilhados com clientes, em vez de enviar dados de produção ou pessoais nos canais?",
+      "a": "Pelo Google Drive, com acesso restrito às pessoas necessárias.",
+      "choices": ["Como anexo no canal do Slack.", "Por WhatsApp.", "Por e-mail pessoal."],
+      "tf": { "s": "Dados de produção podem ser enviados como arquivos nos canais com clientes.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-064",
+      "section": "6.4. Relações com Partes Externas",
+      "page": 11,
+      "quote": "Capturas de tela e arquivos com dados pessoais reais têm esses dados ocultados antes de qualquer compartilhamento, inclusive no Figma;",
+      "q": "O que deve ser feito com capturas de tela e arquivos com dados pessoais reais antes de compartilhá-los, inclusive no Figma?",
+      "a": "Ocultar esses dados antes de qualquer compartilhamento.",
+      "choices": ["Nada, se o destinatário for o cliente.", "Apenas comprimir o arquivo.", "Apenas renomear o arquivo."],
+      "tf": { "s": "Dados pessoais reais em capturas de tela devem ser ocultados antes de qualquer compartilhamento, inclusive no Figma.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-065",
+      "section": "6.4. Relações com Partes Externas",
+      "page": 11,
+      "quote": "O uso de outra ferramenta de mensagens a pedido do cliente (por exemplo, grupo de WhatsApp) depende de exceção registrada conforme o item 8;",
+      "q": "O que é necessário para usar outra ferramenta de mensagens a pedido do cliente, como um grupo de WhatsApp?",
+      "a": "Exceção registrada conforme o item 8.",
+      "choices": ["Apenas o pedido do cliente.", "Autorização verbal do líder do projeto.", "Nada, é livre."],
+      "tf": { "s": "Um grupo de WhatsApp com o cliente pode ser criado livremente a pedido do cliente.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-066",
+      "section": "6.4. Relações com Partes Externas",
+      "page": 11,
+      "quote": "Na saída do projeto ou da empresa, o colaborador é removido dos canais e dos grupos de mensagens do cliente, conforme o PRC.RH.02;",
+      "q": "O que acontece com o acesso do colaborador aos canais do cliente na saída do projeto ou da empresa?",
+      "a": "É removido dos canais e grupos de mensagens do cliente, conforme o PRC.RH.02.",
+      "choices": ["Permanece como observador.", "É mantido até o fim do contrato.", "É removido somente se o cliente pedir."],
+      "tf": { "s": "Na saída do projeto, o colaborador é removido dos canais do cliente conforme o PRC.RH.02.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-067",
+      "section": "6.4. Relações com Partes Externas",
+      "page": 11,
+      "quote": "O envio indevido de informação em canal com cliente é comunicado ao seguranca@avantsoft.com.br, conforme o PRC.SI.03.",
+      "q": "Para onde deve ser comunicado o envio indevido de informação em canal com cliente?",
+      "a": "Para seguranca@avantsoft.com.br, conforme o PRC.SI.03.",
+      "choices": ["Para o próprio cliente apenas.", "Para o RH, conforme o PRC.RH.02.", "Não precisa ser comunicado se a mensagem for apagada."],
+      "tf": { "s": "O envio indevido de informação em canal com cliente deve ser comunicado ao seguranca@avantsoft.com.br.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-068",
+      "section": "7. Transferência e Tratamento de Dados Pessoais",
+      "page": 11,
+      "quote": "Somente devem ser utilizadas as ferramentas aprovadas conforme o item 6.2, com destaque para o ClickSign, plataforma certificada nas normas ISO/IEC 27001 e 27701, utilizada para centralizar dados pessoais tratados em documentos formais;",
+      "q": "Qual ferramenta é destacada para centralizar dados pessoais tratados em documentos formais?",
+      "a": "ClickSign.",
+      "choices": ["Slack.", "1Password.", "TwinGate."],
+      "tf": { "s": "A transferência de dados pessoais deve ser limitada ao mínimo necessário para a finalidade pretendida.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-069",
+      "section": "7. Transferência e Tratamento de Dados Pessoais",
+      "page": 11,
+      "quote": "O Encarregado pelo Tratamento de Dados Pessoais (DPO) deve ser acionado em caso de dúvida sobre a adequação de uma transferência de dados pessoais, especialmente em transferências internacionais ou para novos operadores.",
+      "q": "Quem deve ser acionado em caso de dúvida sobre a adequação de uma transferência de dados pessoais?",
+      "a": "O Encarregado pelo Tratamento de Dados Pessoais (DPO).",
+      "choices": ["O CTO.", "O Comercial.", "O cliente."],
+      "tf": { "s": "Em dúvidas sobre transferências internacionais de dados pessoais, deve-se acionar o CTO.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-070",
+      "section": "7. Transferência e Tratamento de Dados Pessoais",
+      "page": 11,
+      "quote": "A pessoa que realizar a transferência deve verificar cuidadosamente os destinatários da mensagem, de forma a evitar o vazamento de dados pessoais;",
+      "q": "O que a pessoa que transfere dados pessoais deve verificar cuidadosamente?",
+      "a": "Os destinatários da mensagem.",
+      "choices": ["O tamanho do arquivo.", "O horário de envio.", "A cor do rótulo."],
+      "tf": { "s": "Quem realiza a transferência deve verificar cuidadosamente os destinatários para evitar vazamento de dados pessoais.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-071",
+      "section": "8. Exceções",
+      "page": 12,
+      "quote": "Justificada com base em risco; Avaliada e aprovada pelo Gestor do SGSI; Tratada por meio de controles compensatórios adequados, quando aplicável.",
+      "q": "Quem avalia e aprova as exceções à POL.SI.03?",
+      "a": "O Gestor do SGSI.",
+      "choices": ["O CTO.", "O Proprietário da Informação.", "O cliente."],
+      "tf": { "s": "As exceções à POL.SI.03 devem ser justificadas com base em risco.", "v": true },
+      "cloze": { "text": "As exceções devem ser avaliadas e aprovadas pelo ___.", "a": "Gestor do SGSI" }
+    },
+    {
+      "id": "POL.SI.03-072",
+      "section": "8. Exceções",
+      "page": 12,
+      "quote": "As exceções concedidas devem ser temporárias e revistas sempre que houver mudança no contexto que motivou sua concessão.",
+      "q": "As exceções concedidas à POL.SI.03 são permanentes?",
+      "a": "Não, devem ser temporárias e revistas quando o contexto mudar.",
+      "choices": ["Sim, são permanentes.", "Sim, até o fim do contrato do colaborador.", "Sim, salvo pedido do cliente."],
+      "tf": { "s": "As exceções concedidas são permanentes.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-073",
+      "section": "8. Exceções",
+      "page": 12,
+      "quote": "Cada exceção é registrada em documento próprio, com a justificativa, a avaliação de risco, os controles compensatórios, a aprovação e o prazo de validade, guardado no repositório do SGSI e acompanhado por chamado no sistema de chamados (GLPI).",
+      "q": "Onde cada exceção é registrada e acompanhada?",
+      "a": "Em documento próprio guardado no repositório do SGSI e acompanhado por chamado no GLPI.",
+      "choices": ["Apenas em mensagem no Slack.", "No 1Password.", "No GitHub do projeto."],
+      "tf": { "s": "O registro de cada exceção inclui o prazo de validade.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-074",
+      "section": "9. Controle de Registros",
+      "page": 12,
+      "quote": "Inventário de Ativos (com classificação da informação) | Repositório do SGSI (Google Drive) | Gestor do SGSI | Controle de acesso e backup | 3 anos",
+      "q": "Qual é o tempo de retenção do Inventário de Ativos (com classificação da informação)?",
+      "a": "3 anos.",
+      "choices": ["5 anos.", "10 anos.", "1 ano."],
+      "tf": { "s": "O Inventário de Ativos é mantido pelo Gestor do SGSI no repositório do SGSI (Google Drive).", "v": true }
+    },
+    {
+      "id": "POL.SI.03-075",
+      "section": "9. Controle de Registros",
+      "page": 12,
+      "quote": "Contratos e termos com cláusulas de confidencialidade | Google Drive / ClickSign | Comercial / Gestor do SGSI | Controle de acesso e backup | 10 anos, ou conforme prazo contratual",
+      "q": "Qual é o tempo de retenção dos contratos e termos com cláusulas de confidencialidade?",
+      "a": "10 anos, ou conforme prazo contratual.",
+      "choices": ["3 anos.", "5 anos.", "1 ano."],
+      "tf": { "s": "Contratos com cláusulas de confidencialidade são retidos por 3 anos.", "v": false },
+      "cloze": { "text": "Contratos com cláusulas de confidencialidade são retidos por ___ anos, ou conforme prazo contratual.", "a": "10" }
+    },
+    {
+      "id": "POL.SI.03-076",
+      "section": "9. Controle de Registros",
+      "page": 12,
+      "quote": "Lista de pessoas autorizadas (informações Restritas e Confidenciais) | Sistema de origem (GitHub, 1Password) ou registro complementar | Proprietário da Informação | Controle de acesso | 3 anos",
+      "q": "Quem é o responsável pela Lista de pessoas autorizadas (informações Restritas e Confidenciais) e qual a retenção?",
+      "a": "Proprietário da Informação; 3 anos.",
+      "choices": ["Gestor do SGSI; 10 anos.", "RH; 5 anos.", "CTO; 1 ano."],
+      "tf": { "s": "Os registros de exceção à POL.SI.03 são retidos por 3 anos.", "v": true }
+    },
+    {
+      "id": "POL.SI.03-077",
+      "section": "10. Validade e Gestão de Documentos",
+      "page": 13,
+      "quote": "Este documento é válido a partir da data de sua aprovação e deve ser revisado ao menos uma vez por ano. O proprietário do documento é o Gestor do SGSI",
+      "q": "Quem é o proprietário da POL.SI.03 e com que frequência mínima ela deve ser revisada?",
+      "a": "O Gestor do SGSI; ao menos uma vez por ano.",
+      "choices": ["O CTO; a cada dois anos.", "O Diretor Comercial; a cada seis meses.", "O RH; anualmente."],
+      "tf": { "s": "A POL.SI.03 deve ser revisada ao menos a cada dois anos.", "v": false }
+    },
+    {
+      "id": "POL.SI.03-078",
+      "section": "11. Histórico de Alterações",
+      "page": 13,
+      "quote": "02/09/2026 | 0.1 | Versão inicial, aprovada em 04/09/2026.",
+      "q": "Quando foi aprovada a versão inicial (0.1) da POL.SI.03?",
+      "a": "Em 04/09/2026.",
+      "choices": ["Em 12/08/2026.", "Em 16/12/2026.", "Em 02/09/2026."],
+      "tf": { "s": "A versão 1.0 da POL.SI.03 incluiu regras para o uso do Slack e de outras ferramentas de comunicação com clientes (6.4).", "v": true }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Configuração local do Claude Code (servidor de preview, permissões)
+.claude/
+
+# PDFs originais das políticas: classificação "Interno" e páginas de assinatura
+# da Clicksign com nomes, e-mails e IPs. Os cartões em data/cards/ já citam
+# documento, seção e página.
+*.pdf
+
+# Progresso exportado pelo app ("Exportar")
+flashiso27001-progresso-*.json
+
+# Dependências (caso algum dia sejam adicionadas)
+node_modules/
+
+# Observação: data/cards.js é gerado por scripts/build-data.mjs, mas deve ser
+# versionado, porque o site estático (GitHub Pages) o carrega diretamente.

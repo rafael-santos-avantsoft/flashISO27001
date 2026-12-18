@@ -1,0 +1,996 @@
+{
+  "doc": "POL.SI.04",
+  "title": "Política de Desenvolvimento Seguro",
+  "file": "POL.SI.04 - Política de Desenvolvimento Seguro - AvantSoft v1.0.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações",
+  "cards": [
+    {
+      "id": "POL.SI.04-001",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "Classificação: Interno",
+      "q": "Qual é a classificação da Política de Desenvolvimento Seguro (POL.SI.04)?",
+      "a": "Interno.",
+      "choices": ["Público.", "Confidencial.", "Restrito."],
+      "tf": { "s": "A POL.SI.04 é classificada como Confidencial.", "v": false },
+      "cloze": { "text": "A POL.SI.04 tem classificação ___.", "a": "Interno" }
+    },
+    {
+      "id": "POL.SI.04-002",
+      "section": "Histórico de Alterações",
+      "page": 1,
+      "quote": "25/03/2026 0.1 ... Versão inicial, aprovada em 12/08/2026.",
+      "q": "Em que data foi aprovada a versão inicial (0.1) da POL.SI.04?",
+      "a": "12/08/2026.",
+      "choices": ["25/03/2026.", "16/12/2026.", "30/03/2026."],
+      "tf": { "s": "A versão 1.0 da POL.SI.04 é de 16/12/2026.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-003",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "O objetivo desta Política é definir as diretrizes, requisitos e controles de segurança aplicáveis ao ciclo de vida de desenvolvimento de software (SDLC) na AvantSoft",
+      "q": "Qual é o objetivo da Política de Desenvolvimento Seguro?",
+      "a": "Definir as diretrizes, requisitos e controles de segurança aplicáveis ao ciclo de vida de desenvolvimento de software (SDLC).",
+      "choices": ["Definir regras para o uso aceitável dos ativos de informação.", "Definir regras para dispositivos móveis e trabalho remoto.", "Definir os critérios de classificação da informação."],
+      "tf": { "s": "A POL.SI.04 define controles de segurança aplicáveis ao ciclo de vida de desenvolvimento de software (SDLC).", "v": true }
+    },
+    {
+      "id": "POL.SI.04-004",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "Abrange tanto projetos internos quanto soluções desenvolvidas sob demanda para clientes, estando integrada ao Sistema de Gestão da Segurança da Informação (SGSI) conforme definido no DOC.SI.01 — Manual de Gestão do SGSI.",
+      "q": "A POL.SI.04 abrange quais tipos de projeto?",
+      "a": "Tanto projetos internos quanto soluções desenvolvidas sob demanda para clientes.",
+      "choices": ["Apenas projetos internos.", "Apenas soluções desenvolvidas para clientes.", "Apenas projetos em ambientes do cliente."],
+      "tf": { "s": "A POL.SI.04 se aplica apenas a projetos internos da AvantSoft.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-005",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "bem como o Diretor de Operações (Gestor do SGSI), o CTO e a Alta Direção, que possuem responsabilidades específicas na implementação e monitoramento dos controles aqui estabelecidos.",
+      "q": "Segundo a POL.SI.04, quem ocupa o papel de Gestor do SGSI?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O CEO.", "O Líder Técnico."],
+      "tf": { "s": "Na POL.SI.04, o CTO é identificado como Gestor do SGSI.", "v": false },
+      "cloze": { "text": "O ___ é o Gestor do SGSI.", "a": "Diretor de Operações" }
+    },
+    {
+      "id": "POL.SI.04-006",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "Norma ABNT NBR ISO/IEC 27001:2022, cláusulas A.8.4, A.8.25, A.8.26, A.8.27, A.8.28, A.8.29, A.8.31, A.8.32 e A.8.33.",
+      "q": "Qual destes controles da ISO/IEC 27001:2022 é referenciado pela POL.SI.04?",
+      "a": "A.8.25.",
+      "choices": ["A.5.9.", "A.7.7.", "A.6.7."],
+      "tf": { "s": "A POL.SI.04 referencia o controle A.8.28 da ISO/IEC 27001:2022.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-007",
+      "section": "2. Documentos de Referência",
+      "page": 4,
+      "quote": "FOR.SI.05 — Checklist de Segurança para Início de Projeto.",
+      "q": "Qual formulário corresponde ao Checklist de Segurança para Início de Projeto?",
+      "a": "FOR.SI.05.",
+      "choices": ["FOR.SI.02.", "FOR.SI.03.", "FOR.SI.04."],
+      "tf": { "s": "O FOR.SI.04 é o Checklist de Segurança para Início de Projeto.", "v": false },
+      "cloze": { "text": "O Checklist de Segurança para Início de Projeto é o formulário ___.", "a": "FOR.SI.05" }
+    },
+    {
+      "id": "POL.SI.04-008",
+      "section": "2. Documentos de Referência",
+      "page": 4,
+      "quote": "FOR.SI.04 — Tabela de Controles de Segurança da Informação e Privacidade (SOA).",
+      "q": "Qual documento é a Tabela de Controles de Segurança da Informação e Privacidade (SOA)?",
+      "a": "FOR.SI.04.",
+      "choices": ["FOR.SI.02.", "FOR.SI.05.", "DOC.SI.03."],
+      "tf": { "s": "O FOR.SI.02 é a Tabela de Avaliação e Tratamento de Riscos.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-009",
+      "section": "3. Princípios e Diretrizes Gerais de Desenvolvimento Seguro",
+      "page": 4,
+      "quote": "a segurança da informação deve ser parte integrante do ciclo de vida de desenvolvimento de software, não sendo tratada como uma etapa posterior ou complementar, mas como requisito fundamental desde a concepção das soluções.",
+      "q": "Como a AvantSoft trata a segurança da informação no ciclo de desenvolvimento?",
+      "a": "Como parte integrante e requisito fundamental desde a concepção, não como etapa posterior ou complementar.",
+      "choices": ["Como etapa complementar após a codificação.", "Como etapa executada apenas antes do deploy.", "Como atividade opcional definida pelo cliente."],
+      "tf": { "s": "Na AvantSoft, a segurança é tratada como uma etapa posterior ao desenvolvimento.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-010",
+      "section": "3.1. Princípios de Engenharia Segura",
+      "page": 4,
+      "quote": "Segurança por design (Security by Design): a segurança deve ser projetada em todas as camadas da arquitetura — negócios, dados, aplicações e tecnologia.",
+      "q": "Segundo o princípio de Segurança por design, em quais camadas da arquitetura a segurança deve ser projetada?",
+      "a": "Em todas: negócios, dados, aplicações e tecnologia.",
+      "choices": ["Apenas na camada de aplicações.", "Apenas nas camadas de dados e tecnologia.", "Apenas na camada de infraestrutura de rede."],
+      "tf": { "s": "Pelo princípio de Security by Design, a segurança é projetada apenas na camada de aplicações.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-011",
+      "section": "3.1. Princípios de Engenharia Segura",
+      "page": 4,
+      "quote": "Confiança zero (Zero Trust): toda solicitação de acesso deve ser autenticada e autorizada, independentemente de sua origem, assumindo que os sistemas podem estar comprometidos.",
+      "q": "Qual princípio determina que toda solicitação de acesso deve ser autenticada e autorizada, independentemente de sua origem?",
+      "a": "Confiança zero (Zero Trust).",
+      "choices": ["Defesa em profundidade.", "Menor privilégio.", "Segurança por design."],
+      "tf": { "s": "O princípio Zero Trust assume que os sistemas podem estar comprometidos.", "v": true },
+      "cloze": { "text": "Pelo princípio ___, toda solicitação de acesso deve ser autenticada e autorizada, independentemente de sua origem.", "a": "Zero Trust" }
+    },
+    {
+      "id": "POL.SI.04-012",
+      "section": "3.1. Princípios de Engenharia Segura",
+      "page": 4,
+      "quote": "Defesa em profundidade: múltiplas camadas de controles de segurança devem ser implementadas para proteger informações e sistemas contra ameaças identificadas.",
+      "q": "O que estabelece o princípio de Defesa em profundidade?",
+      "a": "Implementar múltiplas camadas de controles de segurança para proteger informações e sistemas.",
+      "choices": ["Conceder acessos apenas na medida estritamente necessária.", "Separar os ambientes de desenvolvimento, testes e produção.", "Incorporar a proteção de dados pessoais desde a concepção."],
+      "tf": { "s": "Defesa em profundidade significa implementar múltiplas camadas de controles de segurança.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-013",
+      "section": "3.1. Princípios de Engenharia Segura",
+      "page": 5,
+      "quote": "Segregação de funções: quem desenvolve uma alteração não é quem a aprova, e o deploy em produção não depende de uma única pessoa (itens 3.4 e 11.1).",
+      "q": "O que estabelece o princípio de Segregação de funções na POL.SI.04?",
+      "a": "Quem desenvolve uma alteração não é quem a aprova, e o deploy em produção não depende de uma única pessoa.",
+      "choices": ["Cada desenvolvedor aprova suas próprias alterações após testá-las.", "O deploy em produção é feito exclusivamente pelo CTO.", "Os ambientes de desenvolvimento e produção devem estar em contas separadas."],
+      "tf": { "s": "Pela segregação de funções, quem desenvolve uma alteração pode aprová-la se tiver conhecimento técnico.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-014",
+      "section": "3.1. Princípios de Engenharia Segura",
+      "page": 5,
+      "quote": "Esses princípios são comunicados às equipes por meio desta Política e revisados pelo CTO, em conjunto com o Diretor de Operações, na revisão anual do documento",
+      "q": "Quem revisa os princípios de engenharia segura na revisão anual do documento?",
+      "a": "O CTO, em conjunto com o Diretor de Operações.",
+      "choices": ["A Alta Direção (CEO), isoladamente.", "O Líder Técnico de cada projeto.", "O Responsável de RH, em conjunto com o CTO."],
+      "tf": { "s": "Os princípios de engenharia segura são revisados na revisão anual do documento.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-015",
+      "section": "3.2. Ciclo de Vida de Desenvolvimento Seguro (SSDLC)",
+      "page": 5,
+      "quote": "Design e Arquitetura | Modelagem de ameaças (threat modeling); definição da arquitetura de segurança; seleção de padrões de autenticação, criptografia e controle de acesso; revisão de segurança do design. | CTO / Líder Técnico",
+      "q": "Em qual fase do SSDLC é realizada a modelagem de ameaças (threat modeling)?",
+      "a": "Design e Arquitetura.",
+      "choices": ["Planejamento e Requisitos.", "Testes.", "Manutenção e Operação."],
+      "tf": { "s": "A modelagem de ameaças ocorre na fase de Codificação.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-016",
+      "section": "3.2. Ciclo de Vida de Desenvolvimento Seguro (SSDLC)",
+      "page": 5,
+      "quote": "Implantação (Deploy) | Revisão de segurança pré-deploy; verificação da superfície de ataque; hardening de configurações; deploy controlado via pipeline CI/CD. | CTO / DevOps",
+      "q": "Quem são os responsáveis pela fase de Implantação (Deploy) no SSDLC?",
+      "a": "CTO / DevOps.",
+      "choices": ["QA / CTO.", "Desenvolvedores / CTO.", "Diretor de Operações / CTO."],
+      "tf": { "s": "A fase de Implantação (Deploy) do SSDLC tem como responsáveis o CTO e o DevOps.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-017",
+      "section": "3.2. Ciclo de Vida de Desenvolvimento Seguro (SSDLC)",
+      "page": 5,
+      "quote": "Testes | Testes de segurança (SAST, DAST, SCA); testes de aceitação de segurança; validação de requisitos de segurança; proteção de dados de teste. | QA / CTO",
+      "q": "Quem são os responsáveis pela fase de Testes no SSDLC?",
+      "a": "QA / CTO.",
+      "choices": ["CTO / DevOps.", "CTO / Líder Técnico.", "Desenvolvedores / CTO."],
+      "tf": { "s": "A fase de Testes do SSDLC tem como responsáveis o Diretor de Operações e o CTO.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-018",
+      "section": "3.2. Ciclo de Vida de Desenvolvimento Seguro (SSDLC)",
+      "page": 5,
+      "quote": "Planejamento e Requisitos | Levantamento de requisitos de segurança da informação junto ao cliente; definição de requisitos de privacidade (LGPD); análise preliminar de riscos; definição de critérios de aceitação de segurança. | Diretor de Operações / CTO",
+      "q": "Em qual fase do SSDLC é feita a análise preliminar de riscos?",
+      "a": "Planejamento e Requisitos.",
+      "choices": ["Design e Arquitetura.", "Implantação (Deploy).", "Testes."],
+      "tf": { "s": "A definição de requisitos de privacidade (LGPD) ocorre na fase de Planejamento e Requisitos.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-019",
+      "section": "3.2. Ciclo de Vida de Desenvolvimento Seguro (SSDLC)",
+      "page": 6,
+      "quote": "O CTO é responsável por garantir que as atividades de segurança definidas para cada fase sejam efetivamente executadas e documentadas, reportando ao Diretor de Operações os resultados e eventuais desvios identificados.",
+      "q": "A quem o CTO reporta os resultados e desvios das atividades de segurança do SSDLC?",
+      "a": "Ao Diretor de Operações.",
+      "choices": ["Ao Líder Técnico.", "Ao CEO.", "Ao cliente do projeto."],
+      "tf": { "s": "O CTO reporta ao Diretor de Operações os resultados e desvios das atividades de segurança de cada fase.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-020",
+      "section": "3.3. Checklist de Segurança para Início de Projeto",
+      "page": 6,
+      "quote": "Este checklist deve ser preenchido pelo CTO ou Líder Técnico designado antes do início das atividades de codificação em todo novo projeto de desenvolvimento de software.",
+      "q": "Quem preenche o FOR.SI.05 e quando?",
+      "a": "O CTO ou Líder Técnico designado, antes do início das atividades de codificação.",
+      "choices": ["O Diretor de Operações, após o primeiro deploy.", "Os desenvolvedores, ao final da fase de testes.", "O QA, antes da homologação."],
+      "tf": { "s": "O FOR.SI.05 deve ser preenchido antes do início das atividades de codificação.", "v": true },
+      "cloze": { "text": "O FOR.SI.05 deve ser preenchido antes do início das atividades de ___.", "a": "codificação" }
+    },
+    {
+      "id": "POL.SI.04-021",
+      "section": "3.3. Checklist de Segurança para Início de Projeto",
+      "page": 6,
+      "quote": "O resultado do checklist (aprovado, aprovado com ressalvas ou reprovado) deve ser registrado e armazenado como evidência documental do SGSI.",
+      "q": "Quais são os resultados possíveis do Checklist de Segurança para Início de Projeto?",
+      "a": "Aprovado, aprovado com ressalvas ou reprovado.",
+      "choices": ["Conforme ou não conforme.", "Baixo, médio ou alto risco.", "Aprovado ou pendente."],
+      "tf": { "s": "O resultado do checklist pode ser 'aprovado com ressalvas'.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-022",
+      "section": "3.3. Checklist de Segurança para Início de Projeto",
+      "page": 6,
+      "quote": "Projetos que não tenham o checklist de início formalmente aprovado não devem iniciar a fase de codificação, salvo autorização excepcional do Diretor de Operações com registro formal da justificativa.",
+      "q": "Quem pode autorizar excepcionalmente o início da codificação sem o checklist de início aprovado?",
+      "a": "O Diretor de Operações, com registro formal da justificativa.",
+      "choices": ["O CTO, verbalmente.", "O Líder Técnico do projeto.", "O cliente do projeto."],
+      "tf": { "s": "O CTO pode autorizar excepcionalmente o início da codificação sem o checklist aprovado.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-023",
+      "section": "3.4. Gestão de Mudanças em Produção",
+      "page": 6,
+      "quote": "Revisão: a alteração só entra na branch principal por Pull Request aprovado por, no mínimo, um revisor que não seja o autor (itens 4.2 e 11.1).",
+      "q": "Como uma alteração entra na branch principal, segundo a gestão de mudanças em produção?",
+      "a": "Por Pull Request aprovado por, no mínimo, um revisor que não seja o autor.",
+      "choices": ["Por push direto do líder técnico.", "Por Pull Request aprovado por, no mínimo, dois revisores.", "Por Pull Request aprovado pelo próprio autor após testes."],
+      "tf": { "s": "A alteração entra na branch principal por PR aprovado por, no mínimo, dois revisores.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-024",
+      "section": "3.4. Gestão de Mudanças em Produção",
+      "page": 6,
+      "quote": "Registro da mudança: a lista de deploy tem uma aba de gestão de mudança, preenchida pelo líder técnico antes do deploy, com a avaliação de impacto na segurança, os testes realizados em homologação, o plano de rollback e a aprovação.",
+      "q": "Quem preenche a aba de gestão de mudança da lista de deploy, e quando?",
+      "a": "O líder técnico, antes do deploy.",
+      "choices": ["O CTO, após o deploy.", "O Diretor de Operações, antes do deploy.", "O QA, após os testes em homologação."],
+      "tf": { "s": "A aba de gestão de mudança inclui o plano de rollback.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-025",
+      "section": "3.4. Gestão de Mudanças em Produção",
+      "page": 6,
+      "quote": "Execução: o deploy em produção é feito em reunião gravada, conduzida pelo líder técnico com a participação de, no mínimo, mais uma pessoa da equipe.",
+      "q": "Como é executado o deploy em produção?",
+      "a": "Em reunião gravada, conduzida pelo líder técnico com a participação de, no mínimo, mais uma pessoa da equipe.",
+      "choices": ["Pelo líder técnico sozinho, com registro em log.", "Em reunião gravada com a participação obrigatória do CTO e do Diretor de Operações.", "Automaticamente pelo pipeline, sem participação humana."],
+      "tf": { "s": "O deploy em produção é feito em reunião gravada.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-026",
+      "section": "3.4. Gestão de Mudanças em Produção",
+      "page": 6,
+      "quote": "O endereço deploy-monitoring@avantsoft.com.br é convidado para a reunião, para que a gravação fique guardada pela AvantSoft.",
+      "q": "Qual endereço é convidado para a reunião de deploy para que a gravação fique guardada?",
+      "a": "deploy-monitoring@avantsoft.com.br",
+      "choices": ["seguranca@avantsoft.com.br", "deploy@avantsoft.com.br", "cto@avantsoft.com.br"],
+      "tf": { "s": "O endereço seguranca@avantsoft.com.br é convidado para as reuniões de deploy.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-027",
+      "section": "3.4. Gestão de Mudanças em Produção",
+      "page": 7,
+      "quote": "Mudanças que afetem mecanismos de autenticação, dados pessoais, integrações com terceiros ou configurações de ambientes exigem também a aprovação do Diretor de Operações (Gestor do SGSI), registrada na aba de gestão de mudança.",
+      "q": "Mudanças que afetem autenticação, dados pessoais, integrações com terceiros ou configurações de ambientes exigem também a aprovação de quem?",
+      "a": "Do Diretor de Operações (Gestor do SGSI).",
+      "choices": ["Do CEO.", "Do cliente.", "De dois revisores adicionais."],
+      "tf": { "s": "Mudanças que afetem dados pessoais exigem também a aprovação do Diretor de Operações.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-028",
+      "section": "3.4. Gestão de Mudanças em Produção",
+      "page": 7,
+      "quote": "Nesses casos, a aba de gestão de mudança deve ser preenchida em até 1 (um) dia útil após a execução, com a justificativa da urgência, as ações realizadas e a avaliação posterior.",
+      "q": "Em mudanças emergenciais, em quanto tempo a aba de gestão de mudança deve ser preenchida?",
+      "a": "Em até 1 dia útil após a execução.",
+      "choices": ["Em até 24 horas corridas antes da execução.", "Em até 5 dias úteis após a execução.", "Em até 48 horas úteis após a execução."],
+      "tf": { "s": "Em mudanças emergenciais, a aba de gestão de mudança deve ser preenchida em até 5 dias úteis.", "v": false },
+      "cloze": { "text": "Em mudanças emergenciais, a aba de gestão de mudança deve ser preenchida em até ___ dia útil após a execução.", "a": "1" }
+    },
+    {
+      "id": "POL.SI.04-029",
+      "section": "4. Acesso ao Código-Fonte",
+      "page": 7,
+      "quote": "A AvantSoft reconhece que o código-fonte é um dos ativos mais críticos da organização e de seus clientes.",
+      "q": "Como a POL.SI.04 caracteriza o código-fonte?",
+      "a": "Como um dos ativos mais críticos da organização e de seus clientes.",
+      "choices": ["Como um ativo público de baixo risco.", "Como propriedade exclusiva do desenvolvedor.", "Como ativo de classificação Interno sem controles especiais."],
+      "tf": { "s": "A AvantSoft considera o código-fonte um dos ativos mais críticos da organização e de seus clientes.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-030",
+      "section": "4.1. Repositório Central e Controle de Acesso",
+      "page": 7,
+      "quote": "O acesso de escrita (push/merge) deve ser restrito a desenvolvedores designados para o projeto.",
+      "q": "A quem deve ser restrito o acesso de escrita (push/merge) ao código-fonte?",
+      "a": "A desenvolvedores designados para o projeto.",
+      "choices": ["A todos os colaboradores da empresa.", "Apenas ao CTO.", "A qualquer colaborador com acesso de leitura."],
+      "tf": { "s": "O acesso de escrita (push/merge) deve ser restrito a desenvolvedores designados para o projeto.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-031",
+      "section": "4.1. Repositório Central e Controle de Acesso",
+      "page": 7,
+      "quote": "Colaboradores externos (prestadores de serviço PJ) devem ter acesso limitado exclusivamente aos repositórios dos projetos em que estão alocados, com revisão periódica de permissões.",
+      "q": "Qual acesso a repositórios os prestadores de serviço PJ devem ter?",
+      "a": "Acesso limitado exclusivamente aos repositórios dos projetos em que estão alocados, com revisão periódica de permissões.",
+      "choices": ["Acesso de leitura a todos os repositórios da empresa.", "Nenhum acesso a repositórios.", "Acesso total enquanto durar o contrato."],
+      "tf": { "s": "Prestadores de serviço PJ podem ter acesso de leitura a todos os repositórios.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-032",
+      "section": "4.1. Repositório Central e Controle de Acesso",
+      "page": 7,
+      "quote": "O CTO é responsável pela definição e manutenção da estrutura de grupos e permissões na plataforma de repositório.",
+      "q": "Quem é responsável pela estrutura de grupos e permissões na plataforma de repositório?",
+      "a": "O CTO.",
+      "choices": ["O Diretor de Operações.", "O Líder Técnico do projeto.", "O Responsável de RH."],
+      "tf": { "s": "O Diretor de Operações define a estrutura de grupos e permissões na plataforma de repositório.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-033",
+      "section": "4.2. Proteção de Branches e Pull Requests",
+      "page": 8,
+      "quote": "Push direto nas branches protegidas é proibido. Todas as alterações devem ser feitas por meio de Pull Requests (PRs).",
+      "q": "É permitido push direto nas branches protegidas?",
+      "a": "Não. Todas as alterações devem ser feitas por meio de Pull Requests.",
+      "choices": ["Sim, apenas para o CTO.", "Sim, em mudanças emergenciais.", "Sim, desde que haja testes automatizados."],
+      "tf": { "s": "Push direto nas branches protegidas é proibido.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-034",
+      "section": "4.2. Proteção de Branches e Pull Requests",
+      "page": 7,
+      "quote": "as branches principais (main, master, develop ou equivalentes definidas para cada projeto) devem ser protegidas",
+      "q": "Quais branches devem ser protegidas segundo a POL.SI.04?",
+      "a": "As branches principais: main, master, develop ou equivalentes definidas para cada projeto.",
+      "choices": ["Apenas a branch main.", "Todas as branches de feature.", "Apenas as branches de release."],
+      "tf": { "s": "A branch develop está entre as branches principais que devem ser protegidas.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-035",
+      "section": "4.3. Registro de Auditoria",
+      "page": 8,
+      "quote": "Os registros de auditoria ficam disponíveis por 6 (seis) meses na plataforma de repositório, que é o prazo de retenção padrão da plataforma.",
+      "q": "Por quanto tempo os registros de auditoria ficam disponíveis na plataforma de repositório?",
+      "a": "6 meses.",
+      "choices": ["1 ano.", "3 anos.", "3 meses."],
+      "tf": { "s": "Os registros de auditoria ficam disponíveis por 1 ano na plataforma de repositório.", "v": false },
+      "cloze": { "text": "Os registros de auditoria ficam disponíveis por ___ meses na plataforma de repositório.", "a": "6" }
+    },
+    {
+      "id": "POL.SI.04-036",
+      "section": "4.3. Registro de Auditoria",
+      "page": 8,
+      "quote": "A ferramenta de repositório deve manter registros de auditoria de todos os acessos e de todas as alterações no código-fonte, incluindo commits, merges, criação e exclusão de branches, alterações de permissões e configurações de pipelines.",
+      "q": "Cite eventos que devem constar nos registros de auditoria da ferramenta de repositório.",
+      "a": "Commits, merges, criação e exclusão de branches, alterações de permissões e configurações de pipelines.",
+      "choices": ["Apenas commits na branch main.", "Apenas logins na plataforma.", "Apenas alterações feitas pelo CTO."],
+      "tf": { "s": "Alterações de permissões devem constar nos registros de auditoria do repositório.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-037",
+      "section": "4.4. Revisão Periódica de Acessos",
+      "page": 8,
+      "quote": "O CTO deve conduzir revisão periódica dos acessos aos repositórios de código-fonte, no mínimo a cada 6 (seis) meses",
+      "q": "Com que frequência mínima o CTO deve revisar os acessos aos repositórios de código-fonte?",
+      "a": "A cada 6 meses.",
+      "choices": ["A cada 12 meses.", "A cada 3 meses.", "A cada mês."],
+      "tf": { "s": "O CTO deve revisar os acessos aos repositórios no mínimo a cada 6 meses.", "v": true },
+      "cloze": { "text": "A revisão de acessos aos repositórios deve ocorrer no mínimo a cada ___ meses.", "a": "6" }
+    },
+    {
+      "id": "POL.SI.04-038",
+      "section": "4.4. Revisão Periódica de Acessos",
+      "page": 8,
+      "quote": "Acessos de colaboradores desligados ou que não atuam mais em determinado projeto devem ser revogados imediatamente conforme o processo de offboarding.",
+      "q": "Quando devem ser revogados os acessos de colaboradores desligados ou que saíram de um projeto?",
+      "a": "Imediatamente, conforme o processo de offboarding.",
+      "choices": ["Na próxima revisão semestral.", "Em até 30 dias.", "Ao final do projeto."],
+      "tf": { "s": "Acessos de colaboradores desligados podem ser mantidos até a próxima revisão periódica.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-039",
+      "section": "5.1. Diretrizes de Codificação Segura",
+      "page": 8,
+      "quote": "Validação de dados de entrada: toda informação recebida de fontes externas (usuários, APIs, arquivos) deve ser validada quanto ao tipo, formato, tamanho e conteúdo antes de ser processada.",
+      "q": "Quanto a quais aspectos os dados de entrada de fontes externas devem ser validados?",
+      "a": "Tipo, formato, tamanho e conteúdo.",
+      "choices": ["Apenas o tipo.", "Origem e data de envio.", "Apenas o tamanho e a codificação."],
+      "tf": { "s": "Dados de entrada de fontes externas devem ser validados antes de serem processados.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-040",
+      "section": "5.1. Diretrizes de Codificação Segura",
+      "page": 9,
+      "quote": "Tratamento seguro de erros: mensagens de erro não devem expor informações internas do sistema, como stack traces, caminhos de diretórios, versões de software ou detalhes de banco de dados.",
+      "q": "O que as mensagens de erro não devem expor?",
+      "a": "Informações internas do sistema, como stack traces, caminhos de diretórios, versões de software ou detalhes de banco de dados.",
+      "choices": ["O código HTTP da resposta.", "A mensagem amigável ao usuário.", "O horário da requisição."],
+      "tf": { "s": "Mensagens de erro podem exibir stack traces para facilitar o suporte.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-041",
+      "section": "5.1. Diretrizes de Codificação Segura",
+      "page": 9,
+      "quote": "Criptografia adequada: dados sensíveis devem ser protegidos em trânsito (TLS/HTTPS) e em repouso, utilizando algoritmos e chaves criptográficas reconhecidos e atualizados.",
+      "q": "Como os dados sensíveis devem ser protegidos segundo as diretrizes de codificação segura?",
+      "a": "Em trânsito (TLS/HTTPS) e em repouso, com algoritmos e chaves criptográficas reconhecidos e atualizados.",
+      "choices": ["Apenas em trânsito.", "Apenas em repouso.", "Apenas por ofuscação de código."],
+      "tf": { "s": "Dados sensíveis devem ser protegidos em trânsito e em repouso.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-042",
+      "section": "5.1. Diretrizes de Codificação Segura",
+      "page": 9,
+      "quote": "Secrets devem ser gerenciados por meio de variáveis de ambiente seguras, cofres de credenciais (como 1Password, HashiCorp Vault) ou mecanismos equivalentes integrados ao pipeline CI/CD.",
+      "q": "Quais cofres de credenciais são citados como exemplo na POL.SI.04?",
+      "a": "1Password e HashiCorp Vault.",
+      "choices": ["LastPass e Bitwarden.", "KeePass e Dashlane.", "Google Drive e Slack."],
+      "tf": { "s": "A POL.SI.04 cita o HashiCorp Vault como exemplo de cofre de credenciais.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-043",
+      "section": "5.1. Diretrizes de Codificação Segura",
+      "page": 9,
+      "quote": "Proibição de técnicas inseguras: é expressamente proibido o uso de senhas hardcoded no código-fonte, amostras de código não aprovadas e demais itens que possam colocar em riscos a informação.",
+      "q": "Cite técnicas inseguras expressamente proibidas na codificação.",
+      "a": "Senhas hardcoded no código-fonte e amostras de código não aprovadas.",
+      "choices": ["Uso de bibliotecas de código aberto.", "Uso de variáveis de ambiente.", "Uso de autenticação multifator."],
+      "tf": { "s": "O uso de senhas hardcoded no código-fonte é expressamente proibido.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-044",
+      "section": "5.1. Diretrizes de Codificação Segura",
+      "page": 9,
+      "quote": "Princípio do menor privilégio no código: aplicações devem ser projetadas para operar com o menor nível de privilégio necessário, evitando execução com permissões administrativas.",
+      "q": "Segundo o princípio do menor privilégio no código, as aplicações devem evitar o quê?",
+      "a": "Execução com permissões administrativas.",
+      "choices": ["Uso de criptografia.", "Validação de entradas.", "Uso de variáveis de ambiente."],
+      "tf": { "s": "Aplicações devem ser projetadas para operar com permissões administrativas para evitar falhas.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-045",
+      "section": "5.2. Gestão de Dependências e Bibliotecas Externas",
+      "page": 9,
+      "quote": "As bibliotecas externas utilizadas devem ser gerenciadas por meio de ferramentas de gerenciamento de pacotes padrão (npm, pip, Maven, Gradle, Composer ou equivalente), mantendo registro das versões utilizadas.",
+      "q": "Como as bibliotecas externas devem ser gerenciadas?",
+      "a": "Por ferramentas de gerenciamento de pacotes padrão (npm, pip, Maven, Gradle, Composer ou equivalente), com registro das versões.",
+      "choices": ["Copiando o código das bibliotecas para o repositório manualmente.", "Por download direto de sites de terceiros.", "Por aprovação verbal do Líder Técnico."],
+      "tf": { "s": "Bibliotecas externas devem ser gerenciadas por gerenciadores de pacotes padrão, mantendo registro das versões.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-046",
+      "section": "5.2. Gestão de Dependências e Bibliotecas Externas",
+      "page": 10,
+      "quote": "O inventário das dependências de cada projeto, com as versões utilizadas e as respectivas licenças, é mantido pelos arquivos do gerenciador de pacotes versionados no repositório e pelo grafo de dependências da plataforma de repositório.",
+      "q": "Como é mantido o inventário das dependências de cada projeto?",
+      "a": "Pelos arquivos do gerenciador de pacotes versionados no repositório e pelo grafo de dependências da plataforma de repositório.",
+      "choices": ["Em uma planilha no Google Drive mantida pelo CTO.", "No FOR.SI.03 – Inventário de Ativos de Informação.", "No sistema de chamados."],
+      "tf": { "s": "O inventário de dependências é mantido em uma planilha no Google Drive corporativo.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-047",
+      "section": "5.2. Gestão de Dependências e Bibliotecas Externas",
+      "page": 10,
+      "quote": "A análise automatizada de dependências (Software Composition Analysis – SCA) é feita pela plataforma de repositório, que gera alertas e propostas de atualização para vulnerabilidades conhecidas.",
+      "q": "Quem realiza a análise automatizada de dependências (SCA)?",
+      "a": "A plataforma de repositório.",
+      "choices": ["O QA manualmente.", "O CTO trimestralmente.", "Um fornecedor externo contratado."],
+      "tf": { "s": "A análise SCA é feita pela plataforma de repositório, que gera alertas e propostas de atualização.", "v": true },
+      "cloze": { "text": "A análise automatizada de dependências é chamada de ___ (Software Composition Analysis).", "a": "SCA" }
+    },
+    {
+      "id": "POL.SI.04-048",
+      "section": "5.2. Gestão de Dependências e Bibliotecas Externas",
+      "page": 10,
+      "quote": "Componentes com vulnerabilidades conhecidas (CVEs) de severidade alta ou crítica devem ser atualizados ou substituídos dentro dos prazos definidos na gestão de vulnerabilidades.",
+      "q": "O que deve ser feito com componentes com CVEs de severidade alta ou crítica?",
+      "a": "Devem ser atualizados ou substituídos dentro dos prazos definidos na gestão de vulnerabilidades.",
+      "choices": ["Podem ser mantidos se o projeto estiver em produção.", "Devem ser apenas documentados no README.", "Devem ser reportados ao cliente e mantidos."],
+      "tf": { "s": "Componentes com CVEs de severidade alta ou crítica devem ser atualizados ou substituídos.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-049",
+      "section": "6.1. Identificação de Requisitos de Segurança",
+      "page": 10,
+      "quote": "Para cada novo projeto ou alteração significativa em sistema existente, o líder do projeto deve identificar e documentar os requisitos de segurança aplicáveis",
+      "q": "Quem deve identificar e documentar os requisitos de segurança para cada novo projeto ou alteração significativa?",
+      "a": "O líder do projeto.",
+      "choices": ["O Diretor de Operações.", "O QA.", "O cliente."],
+      "tf": { "s": "O líder do projeto deve identificar e documentar os requisitos de segurança aplicáveis.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-050",
+      "section": "6.1. Identificação de Requisitos de Segurança",
+      "page": 10,
+      "quote": "Resiliência contra ataques maliciosos ou disrupções não intencionais (proteção contra injeção, buffer overflow, XSS, CSRF).",
+      "q": "Quais ataques são citados no requisito de resiliência contra ataques maliciosos?",
+      "a": "Injeção, buffer overflow, XSS e CSRF.",
+      "choices": ["Phishing, vishing e smishing.", "DDoS e ransomware apenas.", "Engenharia social e tailgating."],
+      "tf": { "s": "CSRF está entre os ataques citados no requisito de resiliência da POL.SI.04.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-051",
+      "section": "6.2. Segurança em Aplicações Acessíveis por Redes Públicas",
+      "page": 11,
+      "quote": "Criptografia de todo o tráfego de dados da aplicação por meio de HTTPS com certificados digitais válidos emitidos por autoridade certificadora reconhecida.",
+      "q": "Como deve ser criptografado o tráfego de aplicações acessíveis pela internet?",
+      "a": "Por HTTPS com certificados digitais válidos emitidos por autoridade certificadora reconhecida.",
+      "choices": ["Por HTTPS com certificados autoassinados.", "Por VPN apenas para usuários internos.", "Por HTTP com autenticação básica."],
+      "tf": { "s": "Aplicações acessíveis por redes públicas podem usar certificados autoassinados.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-052",
+      "section": "7.1. Tipos de Testes de Segurança",
+      "page": 11,
+      "quote": "Análise Estática de Segurança de Aplicações (SAST): verificação automatizada do código-fonte para identificação de vulnerabilidades de segurança durante o desenvolvimento. Deve ser integrada progressivamente aos pipelines CI/CD.",
+      "q": "O que é SAST segundo a POL.SI.04?",
+      "a": "Análise Estática de Segurança de Aplicações: verificação automatizada do código-fonte para identificar vulnerabilidades durante o desenvolvimento.",
+      "choices": ["Verificação automatizada de dependências de terceiros.", "Análise crítica do código por pares.", "Validação de funcionalidades de segurança especificadas nos requisitos."],
+      "tf": { "s": "O SAST deve ser integrado progressivamente aos pipelines CI/CD.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-053",
+      "section": "7.1. Tipos de Testes de Segurança",
+      "page": 11,
+      "quote": "Software Composition Analysis (SCA): verificação automatizada de dependências e bibliotecas de terceiros para identificação de vulnerabilidades conhecidas (CVEs) e problemas de licenciamento.",
+      "q": "Qual tipo de teste verifica dependências e bibliotecas de terceiros quanto a CVEs e problemas de licenciamento?",
+      "a": "SCA (Software Composition Analysis).",
+      "choices": ["SAST.", "DAST.", "Testes de aceitação de segurança."],
+      "tf": { "s": "O SCA identifica problemas de licenciamento em bibliotecas de terceiros.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-054",
+      "section": "7.2. Critérios e Plano de Testes",
+      "page": 12,
+      "quote": "A extensão dos testes deve ser proporcional à importância do sistema e ao impacto potencial da mudança.",
+      "q": "A extensão dos testes de segurança deve ser proporcional a quê?",
+      "a": "À importância do sistema e ao impacto potencial da mudança.",
+      "choices": ["Ao número de desenvolvedores do projeto.", "Ao orçamento do cliente.", "Ao tamanho do código-fonte."],
+      "tf": { "s": "A extensão dos testes deve ser proporcional à importância do sistema e ao impacto potencial da mudança.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-055",
+      "section": "7.3. Correção de Vulnerabilidades",
+      "page": 12,
+      "quote": "Crítica | Até 48 horas úteis | CTO",
+      "q": "Qual é o prazo para correção de vulnerabilidade de severidade Crítica?",
+      "a": "Até 48 horas úteis.",
+      "choices": ["Até 5 dias úteis.", "Até 24 horas corridas.", "Até 15 dias úteis."],
+      "tf": { "s": "Vulnerabilidades críticas devem ser corrigidas em até 48 horas úteis.", "v": true },
+      "cloze": { "text": "Vulnerabilidades de severidade crítica devem ser corrigidas em até ___ horas úteis.", "a": "48" }
+    },
+    {
+      "id": "POL.SI.04-056",
+      "section": "7.3. Correção de Vulnerabilidades",
+      "page": 12,
+      "quote": "Crítica | Até 48 horas úteis | CTO",
+      "q": "Quem é o responsável pela decisão na correção de vulnerabilidades de severidade Crítica?",
+      "a": "O CTO.",
+      "choices": ["O Líder Técnico do projeto.", "O Diretor de Operações.", "O QA."],
+      "tf": { "s": "Para vulnerabilidades críticas, o responsável pela decisão é o Líder Técnico do projeto.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-057",
+      "section": "7.3. Correção de Vulnerabilidades",
+      "page": 12,
+      "quote": "Alta | Até 5 dias úteis | Líder Técnico do projeto",
+      "q": "Qual é o prazo para correção de vulnerabilidade de severidade Alta?",
+      "a": "Até 5 dias úteis.",
+      "choices": ["Até 48 horas úteis.", "Até 15 dias úteis.", "Até 30 dias úteis."],
+      "tf": { "s": "Vulnerabilidades de severidade alta devem ser corrigidas em até 15 dias úteis.", "v": false },
+      "cloze": { "text": "Vulnerabilidades de severidade alta devem ser corrigidas em até ___ dias úteis.", "a": "5" }
+    },
+    {
+      "id": "POL.SI.04-058",
+      "section": "7.3. Correção de Vulnerabilidades",
+      "page": 12,
+      "quote": "Média | Até 15 dias úteis | Líder Técnico do projeto",
+      "q": "Qual é o prazo para correção de vulnerabilidade de severidade Média?",
+      "a": "Até 15 dias úteis.",
+      "choices": ["Até 5 dias úteis.", "Até 30 dias úteis.", "Até 10 dias úteis."],
+      "tf": { "s": "Vulnerabilidades de severidade média devem ser corrigidas em até 15 dias úteis.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-059",
+      "section": "7.3. Correção de Vulnerabilidades",
+      "page": 12,
+      "quote": "Baixa | Até 30 dias úteis ou próximo ciclo de release | Líder Técnico do projeto",
+      "q": "Qual é o prazo para correção de vulnerabilidade de severidade Baixa?",
+      "a": "Até 30 dias úteis ou próximo ciclo de release.",
+      "choices": ["Até 15 dias úteis.", "Até 60 dias úteis.", "Não há prazo definido."],
+      "tf": { "s": "Vulnerabilidades de severidade baixa podem ser corrigidas no próximo ciclo de release.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-060",
+      "section": "7.3. Correção de Vulnerabilidades",
+      "page": 12,
+      "quote": "Vulnerabilidades que não possam ser corrigidas dentro dos prazos estabelecidos devem ser formalmente documentadas e submetidas à análise do Diretor de Operações para aceitação ou definição de ações alternativas de mitigação.",
+      "q": "A quem são submetidas as vulnerabilidades que não podem ser corrigidas dentro do prazo?",
+      "a": "Ao Diretor de Operações, para aceitação ou definição de ações alternativas de mitigação.",
+      "choices": ["Ao CTO, para reclassificação da severidade.", "Ao cliente, para aceite formal.", "Ao Líder Técnico, para adiamento automático."],
+      "tf": { "s": "Vulnerabilidades fora do prazo são submetidas à análise do CTO para aceitação.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-061",
+      "section": "8.1. Requisitos de Segregação",
+      "page": 13,
+      "quote": "Testes em ambientes de produção são proibidos, exceto em circunstâncias excepcionais previamente aprovadas pelo CTO.",
+      "q": "Quem pode aprovar, em circunstâncias excepcionais, testes em ambiente de produção?",
+      "a": "O CTO, previamente.",
+      "choices": ["O Diretor de Operações.", "O Líder Técnico do projeto.", "O cliente."],
+      "tf": { "s": "Testes em produção são proibidos, exceto em circunstâncias excepcionais previamente aprovadas pelo CTO.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-062",
+      "section": "8.1. Requisitos de Segregação",
+      "page": 13,
+      "quote": "Os ambientes de desenvolvimento, testes/homologação e produção devem operar em domínios ou instâncias separados, utilizando ambientes virtuais, contas de nuvem ou namespaces distintos.",
+      "q": "Como os ambientes de desenvolvimento, testes/homologação e produção devem operar?",
+      "a": "Em domínios ou instâncias separados, usando ambientes virtuais, contas de nuvem ou namespaces distintos.",
+      "choices": ["No mesmo servidor, com pastas diferentes.", "Na mesma conta de nuvem, com usuários distintos.", "No mesmo banco de dados, com prefixos diferentes."],
+      "tf": { "s": "Os ambientes de desenvolvimento e produção podem compartilhar a mesma instância se houver controle de acesso.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-063",
+      "section": "8.1. Requisitos de Segregação",
+      "page": 13,
+      "quote": "Compiladores, editores, ferramentas de desenvolvimento e programas utilitários não devem ser acessíveis a partir dos sistemas de produção, salvo quando estritamente necessário.",
+      "q": "Compiladores e ferramentas de desenvolvimento podem estar acessíveis a partir dos sistemas de produção?",
+      "a": "Não, salvo quando estritamente necessário.",
+      "choices": ["Sim, sempre.", "Sim, desde que o CTO esteja presente.", "Sim, apenas em horário comercial."],
+      "tf": { "s": "Ferramentas de desenvolvimento não devem ser acessíveis a partir dos sistemas de produção, salvo quando estritamente necessário.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-064",
+      "section": "8.2. Padronização por Projeto",
+      "page": 13,
+      "quote": "A definição mínima deve incluir: identificação dos ambientes utilizados, método de segregação adotado, regras de acesso por ambiente e processo de promoção entre ambientes (deploy).",
+      "q": "Quem define a estrutura de ambientes no início de cada projeto?",
+      "a": "O CTO.",
+      "choices": ["O Diretor de Operações.", "O cliente.", "O DevOps."],
+      "tf": { "s": "A definição mínima da estrutura de ambientes inclui o processo de promoção entre ambientes (deploy).", "v": true }
+    },
+    {
+      "id": "POL.SI.04-065",
+      "section": "9.1. Diretrizes para Dados de Teste",
+      "page": 13,
+      "quote": "A utilização de dados pessoais reais ou dados de produção em ambientes de desenvolvimento ou teste é proibida como regra geral.",
+      "q": "É permitido usar dados pessoais reais ou de produção em ambientes de desenvolvimento ou teste?",
+      "a": "Não, é proibido como regra geral.",
+      "choices": ["Sim, sem restrições.", "Sim, desde que o Líder Técnico autorize.", "Sim, se o ambiente for de homologação."],
+      "tf": { "s": "O uso de dados de produção em ambientes de teste é proibido como regra geral.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-066",
+      "section": "9.1. Diretrizes para Dados de Teste",
+      "page": 14,
+      "quote": "Quando, excepcionalmente, a utilização de dados reais for indispensável para fins de teste, a cópia deve ser autorizada formalmente pelo Diretor de Operações, com registro da justificativa e prazo para utilização.",
+      "q": "Quem autoriza formalmente a cópia de dados reais para fins de teste?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O Líder Técnico.", "O QA."],
+      "tf": { "s": "A cópia excepcional de dados reais para teste deve ser autorizada pelo CTO.", "v": false },
+      "cloze": { "text": "A cópia de dados reais para teste deve ser autorizada formalmente pelo ___.", "a": "Diretor de Operações" }
+    },
+    {
+      "id": "POL.SI.04-067",
+      "section": "9.1. Diretrizes para Dados de Teste",
+      "page": 14,
+      "quote": "As informações operacionais devem ser excluídas do ambiente de teste imediatamente após a conclusão dos testes, para evitar uso não autorizado.",
+      "q": "Quando as informações operacionais devem ser excluídas do ambiente de teste?",
+      "a": "Imediatamente após a conclusão dos testes.",
+      "choices": ["Em até 30 dias após os testes.", "Ao final do projeto.", "Na próxima revisão semestral."],
+      "tf": { "s": "Informações operacionais podem permanecer no ambiente de teste até o fim do projeto.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-068",
+      "section": "9.1. Diretrizes para Dados de Teste",
+      "page": 14,
+      "quote": "Dados de teste devem ser gerados artificialmente (dados fictícios ou sintéticos) ou, quando dados reais forem estritamente necessários, devem ser previamente anonimizados ou mascarados",
+      "q": "Como devem ser os dados de teste?",
+      "a": "Gerados artificialmente (fictícios ou sintéticos) ou, se reais forem estritamente necessários, previamente anonimizados ou mascarados.",
+      "choices": ["Cópias integrais da produção.", "Dados reais criptografados sem anonimização.", "Dados fornecidos diretamente pelos clientes sem tratamento."],
+      "tf": { "s": "Dados reais estritamente necessários para teste devem ser previamente anonimizados ou mascarados.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-069",
+      "section": "9.2. Responsabilidades",
+      "page": 14,
+      "quote": "O CTO é responsável por garantir que as equipes de desenvolvimento e QA cumpram as diretrizes de proteção de dados de teste.",
+      "q": "Quem garante que as equipes de desenvolvimento e QA cumpram as diretrizes de proteção de dados de teste?",
+      "a": "O CTO.",
+      "choices": ["O Diretor de Operações.", "O Líder de Design (UI/UX).", "O Responsável de RH."],
+      "tf": { "s": "O CTO garante o cumprimento das diretrizes de proteção de dados de teste pelas equipes.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-070",
+      "section": "10. Gestão de Secrets e Credenciais no Desenvolvimento",
+      "page": 14,
+      "quote": "É proibido armazenar secrets de qualquer natureza diretamente no código-fonte, em arquivos de configuração versionados ou em comentários de commits.",
+      "q": "Onde é proibido armazenar secrets?",
+      "a": "No código-fonte, em arquivos de configuração versionados ou em comentários de commits.",
+      "choices": ["Em cofres de credenciais.", "Em variáveis protegidas do pipeline CI/CD.", "Em mecanismos nativos de secrets da nuvem."],
+      "tf": { "s": "É permitido armazenar secrets em arquivos de configuração versionados, desde que privados.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-071",
+      "section": "10. Gestão de Secrets e Credenciais no Desenvolvimento",
+      "page": 15,
+      "quote": "Em caso de detecção de secret exposto em repositório, o responsável deve revogar imediatamente a credencial comprometida, registrar o incidente e avaliar o impacto junto ao CTO e ao Diretor de Operações.",
+      "q": "Qual é a primeira ação ao detectar um secret exposto em repositório?",
+      "a": "Revogar imediatamente a credencial comprometida (depois registrar o incidente e avaliar o impacto com o CTO e o Diretor de Operações).",
+      "choices": ["Apenas apagar o commit do histórico.", "Aguardar a próxima revisão de acessos.", "Renomear a variável no código."],
+      "tf": { "s": "Ao detectar um secret exposto, o responsável deve revogar imediatamente a credencial.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-072",
+      "section": "10. Gestão de Secrets e Credenciais no Desenvolvimento",
+      "page": 15,
+      "quote": "Credenciais de acesso a ambientes de produção devem ser distintas das credenciais utilizadas em ambientes de desenvolvimento e teste.",
+      "q": "As credenciais de produção podem ser as mesmas dos ambientes de desenvolvimento e teste?",
+      "a": "Não, devem ser distintas.",
+      "choices": ["Sim, para facilitar o deploy.", "Sim, se armazenadas em cofre.", "Sim, apenas para o CTO."],
+      "tf": { "s": "Credenciais de produção devem ser distintas das de desenvolvimento e teste.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-073",
+      "section": "10. Gestão de Secrets e Credenciais no Desenvolvimento",
+      "page": 15,
+      "quote": "O secret scanning automatizado deve ser implementado nos repositórios para detecção proativa de credenciais expostas acidentalmente.",
+      "q": "Qual mecanismo deve ser implementado nos repositórios para detectar credenciais expostas acidentalmente?",
+      "a": "Secret scanning automatizado.",
+      "choices": ["DAST.", "Revisão manual mensal.", "Antivírus de endpoint."],
+      "tf": { "s": "O secret scanning automatizado deve ser implementado nos repositórios.", "v": true },
+      "cloze": { "text": "O ___ automatizado deve ser implementado nos repositórios para detecção proativa de credenciais expostas.", "a": "secret scanning" }
+    },
+    {
+      "id": "POL.SI.04-074",
+      "section": "11.1. Regras de Code Review",
+      "page": 15,
+      "quote": "Pull Requests com observações de segurança não resolvidas não devem ser aprovados.",
+      "q": "Um Pull Request com observações de segurança não resolvidas pode ser aprovado?",
+      "a": "Não.",
+      "choices": ["Sim, se o autor justificar.", "Sim, se for uma mudança emergencial.", "Sim, com aprovação do Líder Técnico."],
+      "tf": { "s": "Pull Requests com observações de segurança não resolvidas não devem ser aprovados.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-075",
+      "section": "11.1. Regras de Code Review",
+      "page": 15,
+      "quote": "O code review deve verificar, no mínimo: aderência aos padrões de codificação segura definidos nesta política; ausência de secrets ou credenciais no código; tratamento adequado de dados de entrada; tratamento seguro de erros; e conformidade com os requisitos funcionais e de segurança do projeto.",
+      "q": "Cite itens que o code review deve verificar no mínimo.",
+      "a": "Aderência à codificação segura, ausência de secrets no código, tratamento de dados de entrada, tratamento seguro de erros e conformidade com requisitos funcionais e de segurança.",
+      "choices": ["Apenas a formatação e o estilo do código.", "Apenas a cobertura de testes unitários.", "Apenas o desempenho da aplicação."],
+      "tf": { "s": "A ausência de secrets ou credenciais no código é um dos itens mínimos do code review.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-076",
+      "section": "11.1. Regras de Code Review",
+      "page": 15,
+      "quote": "O revisor deve ser um desenvolvedor que não seja o autor da alteração, com conhecimento técnico suficiente para avaliar o código submetido.",
+      "q": "Quem pode ser o revisor de um code review?",
+      "a": "Um desenvolvedor que não seja o autor da alteração, com conhecimento técnico suficiente.",
+      "choices": ["O próprio autor, se for sênior.", "Qualquer colaborador da empresa.", "Somente o CTO."],
+      "tf": { "s": "O autor da alteração pode aprovar o próprio Pull Request se for o Líder Técnico.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-077",
+      "section": "11.2. Responsabilidades",
+      "page": 16,
+      "quote": "O CTO é responsável por definir e manter os padrões de code review, incluindo a designação de revisores, a definição de critérios mínimos de aprovação e o acompanhamento da execução do processo.",
+      "q": "Quem define e mantém os padrões de code review, incluindo a designação de revisores?",
+      "a": "O CTO.",
+      "choices": ["O Diretor de Operações.", "Os próprios desenvolvedores.", "O QA."],
+      "tf": { "s": "O CTO designa os revisores de code review.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-078",
+      "section": "12.1. Controles de Segurança no Pipeline",
+      "page": 16,
+      "quote": "Builds que identifiquem vulnerabilidades de severidade crítica ou alta devem ser bloqueados automaticamente ou sinalizados para avaliação obrigatória antes da promoção ao ambiente de produção.",
+      "q": "O que deve acontecer com builds que identifiquem vulnerabilidades de severidade crítica ou alta?",
+      "a": "Devem ser bloqueados automaticamente ou sinalizados para avaliação obrigatória antes da promoção à produção.",
+      "choices": ["Devem seguir para produção com registro em log.", "Devem ser ignorados se os testes funcionais passarem.", "Devem ser enviados ao cliente para aprovação."],
+      "tf": { "s": "Builds com vulnerabilidades de severidade média devem ser bloqueados automaticamente.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-079",
+      "section": "12.1. Controles de Segurança no Pipeline",
+      "page": 16,
+      "quote": "Variables e secrets utilizados nos pipelines devem ser protegidos (armazenados como segredos da plataforma) e não devem ser expostos em logs de execução.",
+      "q": "Variables e secrets dos pipelines podem aparecer nos logs de execução?",
+      "a": "Não. Devem ser protegidos (como segredos da plataforma) e não expostos em logs.",
+      "choices": ["Sim, para facilitar a depuração.", "Sim, apenas em ambiente de homologação.", "Sim, se o log for privado."],
+      "tf": { "s": "Secrets dos pipelines não devem ser expostos em logs de execução.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-080",
+      "section": "12.1. Controles de Segurança no Pipeline",
+      "page": 16,
+      "quote": "A promoção de código entre ambientes (desenvolvimento → homologação → produção) deve seguir processo controlado e rastreável via pipeline, evitando deploys manuais não documentados.",
+      "q": "Qual é a sequência de promoção de código entre ambientes?",
+      "a": "Desenvolvimento → homologação → produção.",
+      "choices": ["Desenvolvimento → produção → homologação.", "Homologação → desenvolvimento → produção.", "Desenvolvimento → produção."],
+      "tf": { "s": "A promoção de código entre ambientes deve evitar deploys manuais não documentados.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-081",
+      "section": "12.2. Monitoramento e Manutenção",
+      "page": 16,
+      "quote": "O CTO deve acompanhar o funcionamento e a disponibilidade dos pipelines CI/CD e garantir que os registros de execução estejam disponíveis para análise e auditoria.",
+      "q": "Quem acompanha o funcionamento e a disponibilidade dos pipelines CI/CD?",
+      "a": "O CTO.",
+      "choices": ["O Diretor de Operações.", "O DevOps exclusivamente.", "O QA."],
+      "tf": { "s": "O Diretor de Operações acompanha a disponibilidade dos pipelines CI/CD.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-082",
+      "section": "13. Capacitação em Desenvolvimento Seguro",
+      "page": 17,
+      "quote": "Treinamentos periódicos em DevSecOps e codificação segura devem ser promovidos pelo menos uma vez ao ano, abordando temas como OWASP Top 10",
+      "q": "Com que frequência mínima devem ser promovidos treinamentos em DevSecOps e codificação segura?",
+      "a": "Pelo menos uma vez ao ano.",
+      "choices": ["A cada 6 meses.", "A cada 2 anos.", "Somente no onboarding."],
+      "tf": { "s": "Treinamentos em DevSecOps devem ocorrer pelo menos uma vez ao ano.", "v": true },
+      "cloze": { "text": "Treinamentos em DevSecOps e codificação segura devem ser promovidos pelo menos uma vez ao ___.", "a": "ano" }
+    },
+    {
+      "id": "POL.SI.04-083",
+      "section": "13. Capacitação em Desenvolvimento Seguro",
+      "page": 17,
+      "quote": "O Diretor de Operações deve manter registros das capacitações realizadas como evidência documental para o SGSI.",
+      "q": "Quem mantém os registros das capacitações em desenvolvimento seguro?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O Responsável de RH.", "O Líder Técnico."],
+      "tf": { "s": "O CTO mantém os registros das capacitações em desenvolvimento seguro.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-084",
+      "section": "13. Capacitação em Desenvolvimento Seguro",
+      "page": 17,
+      "quote": "Simulações de phishing e campanhas de conscientização de segurança devem incluir os desenvolvedores, reforçando a importância da proteção de credenciais e do comportamento seguro.",
+      "q": "Os desenvolvedores devem ser incluídos nas simulações de phishing?",
+      "a": "Sim.",
+      "choices": ["Não, apenas a área administrativa.", "Não, apenas prestadores PJ.", "Somente quando solicitado pelo cliente."],
+      "tf": { "s": "Simulações de phishing devem incluir os desenvolvedores.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-085",
+      "section": "14. Papéis e Responsabilidades",
+      "page": 17,
+      "quote": "Alta Direção (CEO) | Aprovar esta política e assegurar a disponibilização de recursos adequados para implementação dos controles de segurança no desenvolvimento.",
+      "q": "Qual papel aprova a POL.SI.04 e assegura recursos para sua implementação?",
+      "a": "Alta Direção (CEO).",
+      "choices": ["CTO.", "Diretor de Operações.", "Líder Técnico."],
+      "tf": { "s": "A Alta Direção (CEO) aprova a Política de Desenvolvimento Seguro.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-086",
+      "section": "14. Papéis e Responsabilidades",
+      "page": 18,
+      "quote": "Líder de Design (UI/UX) | Garantir que dados pessoais reais não sejam utilizados em protótipos e mockups; segregar projetos de clientes no Figma com permissões adequadas.",
+      "q": "Qual papel deve garantir que dados pessoais reais não sejam usados em protótipos e mockups?",
+      "a": "Líder de Design (UI/UX).",
+      "choices": ["Desenvolvedores e QA.", "CTO.", "Prestadores de Serviço (PJs)."],
+      "tf": { "s": "O Líder de Design (UI/UX) deve segregar projetos de clientes no Figma.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-087",
+      "section": "14. Papéis e Responsabilidades",
+      "page": 18,
+      "quote": "As atividades atribuídas ao CTO nesta Política podem ser executadas pelo CEO ou pelo Diretor de Operações, por delegação aprovada pela Diretoria Executiva. O CTO permanece responsável pelo resultado.",
+      "q": "Quando as atividades do CTO são delegadas ao CEO ou ao Diretor de Operações, quem permanece responsável pelo resultado?",
+      "a": "O CTO.",
+      "choices": ["Quem executou a atividade.", "A Diretoria Executiva.", "O Diretor de Operações."],
+      "tf": { "s": "Ao delegar suas atividades, o CTO deixa de ser responsável pelo resultado.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-088",
+      "section": "15. Exceções",
+      "page": 18,
+      "quote": "Exceções devem ser aprovadas pelo Diretor de Operações em conjunto com o CTO e registradas como informação documentada do SGSI, contendo prazo de validade e condições para revisão.",
+      "q": "Quem aprova exceções à Política de Desenvolvimento Seguro?",
+      "a": "O Diretor de Operações em conjunto com o CTO.",
+      "choices": ["Somente o CTO.", "O CEO.", "O Líder Técnico do projeto."],
+      "tf": { "s": "Exceções à POL.SI.04 devem conter prazo de validade e condições para revisão.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-089",
+      "section": "15. Exceções",
+      "page": 18,
+      "quote": "a gestão técnica e operacional desses ambientes está fora do escopo desta política. Contudo, os colaboradores alocados nesses cenários permanecem sujeitos às diretrizes de conduta ética, confidencialidade e codificação segura estabelecidas pela AvantSoft.",
+      "q": "Quando a AvantSoft desenvolve em ambientes tecnológicos do cliente, o que fica fora do escopo da POL.SI.04?",
+      "a": "A gestão técnica e operacional desses ambientes.",
+      "choices": ["As diretrizes de codificação segura.", "As regras de confidencialidade.", "As diretrizes de conduta ética."],
+      "tf": { "s": "Colaboradores alocados em ambientes do cliente continuam sujeitos às diretrizes de codificação segura da AvantSoft.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-090",
+      "section": "16. Gestão de Registros",
+      "page": 18,
+      "quote": "Registros de code review e pull requests | Plataforma de repositório | CTO | Controle de acesso por usuário e senha | 3 anos",
+      "q": "Qual é o tempo de retenção dos registros de code review e pull requests?",
+      "a": "3 anos.",
+      "choices": ["6 meses.", "1 ano.", "5 anos."],
+      "tf": { "s": "Os registros de code review e pull requests são retidos por 1 ano.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-091",
+      "section": "16. Gestão de Registros",
+      "page": 19,
+      "quote": "Registros de execução de pipelines CI/CD | Plataforma de repositório | CTO | Controle de acesso por usuário e senha | 1 ano",
+      "q": "Qual é o tempo de retenção dos registros de execução de pipelines CI/CD?",
+      "a": "1 ano.",
+      "choices": ["6 meses.", "3 anos.", "5 anos."],
+      "tf": { "s": "Os registros de execução de pipelines CI/CD são retidos por 1 ano.", "v": true },
+      "cloze": { "text": "Os registros de execução de pipelines CI/CD são retidos por ___.", "a": "1 ano" }
+    },
+    {
+      "id": "POL.SI.04-092",
+      "section": "16. Gestão de Registros",
+      "page": 19,
+      "quote": "Autorizações de uso de dados reais em teste | Google Drive corporativo | Diretor de Operações | Controle de acesso e backup | 3 anos",
+      "q": "Onde são armazenadas e por quanto tempo as autorizações de uso de dados reais em teste?",
+      "a": "No Google Drive corporativo, por 3 anos.",
+      "choices": ["Na plataforma de repositório, por 1 ano.", "No sistema de chamados, por 5 anos.", "No Google Drive corporativo, por 6 meses."],
+      "tf": { "s": "As autorizações de uso de dados reais em teste têm como responsável o Diretor de Operações.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-093",
+      "section": "16. Gestão de Registros",
+      "page": 19,
+      "quote": "Registros de gestão de mudança (aba da lista de deploy) e gravações das reuniões de deploy | Google Drive corporativo | CTO | Controle de acesso e backup | 1 ano",
+      "q": "Qual é o tempo de retenção dos registros de gestão de mudança e das gravações das reuniões de deploy?",
+      "a": "1 ano.",
+      "choices": ["3 anos.", "6 meses.", "5 anos."],
+      "tf": { "s": "As gravações das reuniões de deploy são retidas por 3 anos.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-094",
+      "section": "16. Gestão de Registros",
+      "page": 19,
+      "quote": "FOR.SI.05 — Checklist de Segurança para Início de Projeto (preenchidos) | Google Drive corporativo | CTO | Controle de acesso e backup | 3 anos",
+      "q": "Qual é o tempo de retenção dos FOR.SI.05 preenchidos?",
+      "a": "3 anos.",
+      "choices": ["1 ano.", "6 meses.", "5 anos."],
+      "tf": { "s": "Os FOR.SI.05 preenchidos são armazenados no Google Drive corporativo sob responsabilidade do CTO.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-095",
+      "section": "16. Gestão de Registros",
+      "page": 19,
+      "quote": "Registros de capacitação em desenvolvimento seguro | Google Drive corporativo | Diretor de Operações | Controle de acesso e backup | 3 anos",
+      "q": "Qual é o tempo de retenção dos registros de capacitação em desenvolvimento seguro?",
+      "a": "3 anos.",
+      "choices": ["1 ano.", "5 anos.", "6 meses."],
+      "tf": { "s": "Os registros de capacitação em desenvolvimento seguro são retidos por 3 anos.", "v": true }
+    },
+    {
+      "id": "POL.SI.04-096",
+      "section": "16. Gestão de Registros",
+      "page": 19,
+      "quote": "Logs de auditoria da plataforma de repositório | Plataforma de repositório | CTO | Controle de acesso e backup | 6 meses",
+      "q": "Qual é o tempo de retenção dos logs de auditoria da plataforma de repositório?",
+      "a": "6 meses.",
+      "choices": ["1 ano.", "3 anos.", "2 anos."],
+      "tf": { "s": "Os logs de auditoria da plataforma de repositório são retidos por 3 anos.", "v": false }
+    },
+    {
+      "id": "POL.SI.04-097",
+      "section": "17. Validade e Gestão de Documentos",
+      "page": 19,
+      "quote": "O proprietário deste documento é o Diretor de Operações da AvantSoft, que deve verificar e, se necessário, atualizar o documento pelo menos uma vez a cada 12 (doze) meses",
+      "q": "Quem é o proprietário da POL.SI.04 e com que frequência ela deve ser revisada?",
+      "a": "O Diretor de Operações; pelo menos uma vez a cada 12 meses.",
+      "choices": ["O CTO; a cada 6 meses.", "O CEO; a cada 24 meses.", "O Diretor de Operações; a cada 24 meses."],
+      "tf": { "s": "O proprietário da POL.SI.04 é o CTO.", "v": false },
+      "cloze": { "text": "A POL.SI.04 deve ser revisada pelo menos uma vez a cada ___ meses.", "a": "12" }
+    }
+  ]
+}

@@ -1,0 +1,1224 @@
+{
+  "doc": "POL.SI.15",
+  "title": "Política de Uso de Inteligência Artificial",
+  "file": "POL.SI.15 - Politica de Uso de Inteligencia Artificial - AvantSoft.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações (Gestor do SGSI)",
+  "cards": [
+    {
+      "id": "POL.SI.15-001",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "Código: POL.SI.15 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é a classificação da Política de Uso de Inteligência Artificial (POL.SI.15)?",
+      "a": "Interno.",
+      "choices": [
+        "Público.",
+        "Restrito.",
+        "Confidencial."
+      ],
+      "tf": {
+        "s": "A POL.SI.15 é classificada como documento Restrito.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-002",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 2,
+      "quote": "Esta política define as regras para o uso de Inteligência Artificial (IA) na AvantSoft, com ênfase no desenvolvimento de software, para que a IA seja usada com segurança e sem expor informações da AvantSoft e de seus clientes.",
+      "q": "Em qual atividade a Política de Uso de IA tem ênfase?",
+      "a": "No desenvolvimento de software.",
+      "choices": [
+        "No atendimento comercial.",
+        "Na gestão de RH.",
+        "No design de interfaces."
+      ],
+      "tf": {
+        "s": "A POL.SI.15 define regras para o uso de IA com ênfase no desenvolvimento de software.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Esta política define as regras para o uso de IA na AvantSoft, com ênfase no ___.",
+        "a": "desenvolvimento de software"
+      }
+    },
+    {
+      "id": "POL.SI.15-003",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 2,
+      "quote": "Aplica-se a todos os colaboradores, estagiários, prestadores de serviço (PJ) e terceiros que usem IA em atividades da AvantSoft, inclusive em equipamentos pessoais (BYOD).",
+      "q": "A Política de Uso de IA também se aplica ao uso de IA em equipamentos pessoais?",
+      "a": "Sim, inclusive em equipamentos pessoais (BYOD).",
+      "choices": [
+        "Não, apenas em equipamentos corporativos.",
+        "Somente para prestadores de serviço (PJ).",
+        "Somente quando o equipamento tem MDM."
+      ],
+      "tf": {
+        "s": "A POL.SI.15 não se aplica a terceiros, apenas a colaboradores CLT.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-004",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 2,
+      "quote": "Em projetos para clientes, valem as regras de IA do cliente, quando existirem. Na falta delas, vale esta política.",
+      "q": "Em projetos para clientes, quais regras de IA valem?",
+      "a": "As regras de IA do cliente, quando existirem; na falta delas, vale a POL.SI.15.",
+      "choices": [
+        "Sempre a POL.SI.15, ignorando as regras do cliente.",
+        "A regra mais permissiva entre as duas.",
+        "Apenas as regras definidas pelo CTO para o projeto."
+      ],
+      "tf": {
+        "s": "Em projetos para clientes, a POL.SI.15 sempre prevalece sobre as regras de IA do cliente.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-005",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "Lei nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais (LGPD).",
+      "q": "Qual lei é citada como documento de referência da Política de Uso de IA?",
+      "a": "Lei nº 13.709/2018 – LGPD.",
+      "choices": [
+        "Lei nº 14.063/2020.",
+        "Lei nº 12.965/2014 – Marco Civil da Internet.",
+        "Lei nº 15.352/2026."
+      ],
+      "cloze": {
+        "text": "Lei nº ___ – Lei Geral de Proteção de Dados Pessoais (LGPD).",
+        "a": "13.709/2018"
+      }
+    },
+    {
+      "id": "POL.SI.15-006",
+      "section": "3. Terminologia Básica",
+      "page": 2,
+      "quote": "IA corporativa: ferramenta de IA contratada pela AvantSoft, acessada por conta corporativa com SSO e sem uso dos dados inseridos para treinamento de modelos.",
+      "q": "Como a POL.SI.15 define \"IA corporativa\"?",
+      "a": "Ferramenta de IA contratada pela AvantSoft, acessada por conta corporativa com SSO e sem uso dos dados inseridos para treinamento de modelos.",
+      "choices": [
+        "Qualquer ferramenta de IA usada no horário de trabalho.",
+        "Modelo de IA instalado em infraestrutura controlada pela AvantSoft.",
+        "Ferramenta de IA gratuita aprovada pelo colaborador."
+      ],
+      "tf": {
+        "s": "Na IA corporativa, os dados inseridos podem ser usados para treinamento de modelos.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-007",
+      "section": "3. Terminologia Básica",
+      "page": 2,
+      "quote": "IA local: modelo de IA instalado e executado em infraestrutura controlada pela AvantSoft, sem envio de dados a terceiros.",
+      "q": "O que é \"IA local\" segundo a POL.SI.15?",
+      "a": "Modelo de IA instalado e executado em infraestrutura controlada pela AvantSoft, sem envio de dados a terceiros.",
+      "choices": [
+        "Ferramenta de IA acessada por conta pessoal no notebook.",
+        "Ferramenta de IA contratada e acessada via SSO.",
+        "Qualquer plano gratuito de IA."
+      ],
+      "tf": {
+        "s": "IA local é um modelo executado em infraestrutura controlada pela AvantSoft, sem envio de dados a terceiros.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-008",
+      "section": "3. Terminologia Básica",
+      "page": 2,
+      "quote": "IA pública, gratuita ou pessoal: qualquer ferramenta de IA que não seja corporativa, incluindo planos gratuitos e contas pessoais.",
+      "q": "O que a POL.SI.15 considera \"IA pública, gratuita ou pessoal\"?",
+      "a": "Qualquer ferramenta de IA que não seja corporativa, incluindo planos gratuitos e contas pessoais.",
+      "choices": [
+        "Somente ferramentas de IA de código aberto.",
+        "Apenas ferramentas sem login.",
+        "Ferramentas contratadas sem MFA."
+      ],
+      "tf": {
+        "s": "Uma conta pessoal em uma ferramenta aprovada é considerada IA pública, gratuita ou pessoal.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-009",
+      "section": "3. Terminologia Básica",
+      "page": 2,
+      "quote": "Agente de IA: ferramenta de IA que, além de responder, executa ações no computador ou em sistemas, como ler arquivos, rodar comandos e fazer commits. Exemplo: Claude Code.",
+      "q": "Qual ferramenta a POL.SI.15 cita como exemplo de Agente de IA?",
+      "a": "Claude Code.",
+      "choices": [
+        "Gemini no Google Meet.",
+        "Claude (chat e Desktop).",
+        "Gemini (Google Workspace)."
+      ],
+      "tf": {
+        "s": "Agente de IA é a ferramenta que, além de responder, executa ações como ler arquivos, rodar comandos e fazer commits.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Agente de IA: ferramenta de IA que, além de responder, executa ações no computador ou em sistemas. Exemplo: ___.",
+        "a": "Claude Code"
+      }
+    },
+    {
+      "id": "POL.SI.15-010",
+      "section": "3. Terminologia Básica",
+      "page": 3,
+      "quote": "Auto-accept: modo em que o agente executa as ações sem pedir aprovação do usuário a cada passo.",
+      "q": "O que é o modo \"auto-accept\"?",
+      "a": "Modo em que o agente executa as ações sem pedir aprovação do usuário a cada passo.",
+      "choices": [
+        "Modo em que o PR é aprovado automaticamente.",
+        "Modo em que a IA aceita apenas dados mascarados.",
+        "Modo em que novas ferramentas são aprovadas automaticamente."
+      ],
+      "cloze": {
+        "text": "___: modo em que o agente executa as ações sem pedir aprovação do usuário a cada passo.",
+        "a": "Auto-accept"
+      }
+    },
+    {
+      "id": "POL.SI.15-011",
+      "section": "4. Regras Essenciais",
+      "page": 3,
+      "quote": "As regras abaixo não admitem exceção. • Usar apenas ferramentas de IA fornecidas pela AvantSoft, listadas no item 5.1. • Não usar IA para fazer alterações diretamente em ambiente produtivo de clientes.",
+      "q": "Quais são as duas Regras Essenciais (sem exceção) da Política de Uso de IA?",
+      "a": "Usar apenas ferramentas de IA fornecidas pela AvantSoft (item 5.1) e não usar IA para alterar diretamente o ambiente produtivo de clientes.",
+      "choices": [
+        "Usar IA apenas com dados mascarados e somente em horário comercial.",
+        "Usar apenas IA local e nunca enviar código-fonte à IA.",
+        "Pedir aprovação do CTO a cada uso e registrar todo prompt no sistema de chamados."
+      ],
+      "tf": {
+        "s": "As Regras Essenciais da POL.SI.15 podem receber exceção aprovada pelo CEO ou CTO.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-012",
+      "section": "4. Regras Essenciais",
+      "page": 3,
+      "quote": "Não usar IA para fazer alterações diretamente em ambiente produtivo de clientes.",
+      "q": "É permitido usar IA para fazer alterações diretamente em ambiente produtivo de clientes?",
+      "a": "Não. É uma regra essencial que não admite exceção.",
+      "choices": [
+        "Sim, desde que em auto-accept dentro de devcontainer.",
+        "Sim, com aprovação do CTO.",
+        "Sim, se o cliente não tiver regras de IA."
+      ],
+      "tf": {
+        "s": "Com aprovação do CEO, a IA pode alterar diretamente o ambiente produtivo de clientes.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-013",
+      "section": "5.1. Ferramentas Aprovadas",
+      "page": 3,
+      "quote": "Somente as ferramentas abaixo estão aprovadas e devem ser acessadas pela conta corporativa (SSO).",
+      "q": "Como as ferramentas de IA aprovadas devem ser acessadas?",
+      "a": "Pela conta corporativa (SSO).",
+      "choices": [
+        "Por conta pessoal com MFA.",
+        "Por VPN com conta compartilhada.",
+        "Por qualquer conta, desde que paga."
+      ],
+      "tf": {
+        "s": "As ferramentas de IA aprovadas podem ser acessadas por conta pessoal, desde que com MFA.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-014",
+      "section": "5.1. Ferramentas Aprovadas",
+      "page": 3,
+      "quote": "Claude Code | Teams | Desenvolvedores | Desenvolvimento de software",
+      "q": "Quem pode usar o Claude Code, segundo a tabela de ferramentas aprovadas?",
+      "a": "Desenvolvedores (finalidade: desenvolvimento de software).",
+      "choices": [
+        "Todos os colaboradores.",
+        "Somente o CTO.",
+        "Design e Comercial."
+      ],
+      "tf": {
+        "s": "O Claude Code está aprovado para uso por todos os colaboradores.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-015",
+      "section": "5.1. Ferramentas Aprovadas",
+      "page": 3,
+      "quote": "Claude (chat e Desktop) | Teams | Todos | Uso geral ... Gemini (Google Workspace) | Business | Todos | Uso geral",
+      "q": "Quais ferramentas de IA estão aprovadas para uso geral por todos?",
+      "a": "Claude (chat e Desktop), plano Teams, e Gemini (Google Workspace), plano Business.",
+      "choices": [
+        "ChatGPT e Copilot.",
+        "Claude Code e Gemini no Google Meet.",
+        "Otter e Fireflies."
+      ],
+      "tf": {
+        "s": "O Gemini (Google Workspace) aprovado é o do plano Business.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-016",
+      "section": "5.1. Ferramentas Aprovadas",
+      "page": 3,
+      "quote": "Gemini no Google Meet | Google Workspace | Todos | Transcrição de reuniões",
+      "q": "Qual ferramenta está aprovada para transcrição de reuniões?",
+      "a": "Gemini no Google Meet.",
+      "choices": [
+        "Otter.",
+        "Fireflies.",
+        "Claude (chat e Desktop)."
+      ],
+      "cloze": {
+        "text": "A ferramenta aprovada para transcrição de reuniões é o ___.",
+        "a": "Gemini no Google Meet"
+      }
+    },
+    {
+      "id": "POL.SI.15-017",
+      "section": "5.2. Regras de Uso",
+      "page": 3,
+      "quote": "É proibido usar contas pessoais ou planos gratuitos de IA em atividades da AvantSoft, inclusive das ferramentas aprovadas.",
+      "q": "Posso usar minha conta pessoal do Claude (ferramenta aprovada) em atividades da AvantSoft?",
+      "a": "Não. É proibido usar contas pessoais ou planos gratuitos, inclusive das ferramentas aprovadas.",
+      "choices": [
+        "Sim, porque o Claude é ferramenta aprovada.",
+        "Sim, desde que use MFA.",
+        "Sim, apenas para dados internos sem dados sensíveis."
+      ],
+      "tf": {
+        "s": "Contas pessoais de ferramentas aprovadas podem ser usadas em atividades da AvantSoft.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-018",
+      "section": "5.2. Regras de Uso",
+      "page": 3,
+      "quote": "Qualquer outra ferramenta de IA e recursos de IA de outros sistemas (Slack, Jira, GitHub, Figma, Coda e similares), só pode ser ativada ou usada após aprovação (item 5.3).",
+      "q": "Recursos de IA embutidos em sistemas como Slack, Jira, GitHub, Figma ou Coda podem ser ativados livremente?",
+      "a": "Não. Só podem ser ativados ou usados após aprovação (item 5.3).",
+      "choices": [
+        "Sim, porque são sistemas já contratados.",
+        "Sim, se o cliente permitir.",
+        "Sim, desde que sem dados pessoais."
+      ],
+      "tf": {
+        "s": "Recursos de IA do Jira ou do Slack só podem ser ativados após aprovação.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-019",
+      "section": "5.2. Regras de Uso",
+      "page": 3,
+      "quote": "Não é permitido testar ferramentas de IA não aprovadas, nem com dados fictícios.",
+      "q": "Posso testar uma ferramenta de IA não aprovada usando apenas dados fictícios?",
+      "a": "Não. Não é permitido testar ferramentas não aprovadas, nem com dados fictícios.",
+      "choices": [
+        "Sim, se forem apenas dados fictícios.",
+        "Sim, por até 30 dias.",
+        "Sim, em equipamento pessoal (BYOD)."
+      ],
+      "tf": {
+        "s": "É permitido testar ferramentas de IA não aprovadas desde que se usem apenas dados fictícios.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-020",
+      "section": "5.3. Aprovação de Novas Ferramentas e Exceções",
+      "page": 3,
+      "quote": "O CEO ou o CTO aprova novas ferramentas de IA e exceções a esta política. As regras do item 4 não admitem exceção.",
+      "q": "Quem aprova novas ferramentas de IA e exceções à POL.SI.15?",
+      "a": "O CEO ou o CTO.",
+      "choices": [
+        "O Diretor de Operações.",
+        "O Encarregado (DPO).",
+        "O gestor imediato do colaborador."
+      ],
+      "tf": {
+        "s": "O Diretor de Operações aprova novas ferramentas de IA.",
+        "v": false
+      },
+      "cloze": {
+        "text": "O ___ ou o CTO aprova novas ferramentas de IA e exceções a esta política.",
+        "a": "CEO"
+      }
+    },
+    {
+      "id": "POL.SI.15-021",
+      "section": "5.3. Aprovação de Novas Ferramentas e Exceções",
+      "page": 3,
+      "quote": "Critérios obrigatórios para aprovar uma ferramenta: os dados inseridos não podem ser usados para treinamento de modelos e o acesso deve ser por SSO com MFA.",
+      "q": "Quais são os critérios obrigatórios para aprovar uma nova ferramenta de IA?",
+      "a": "Os dados inseridos não podem ser usados para treinamento de modelos e o acesso deve ser por SSO com MFA.",
+      "choices": [
+        "Ser gratuita e ter versão local.",
+        "Ter servidor no Brasil e contrato anual.",
+        "Ter certificação ISO 27001 e suporte 24x7."
+      ],
+      "tf": {
+        "s": "Um critério obrigatório para aprovar uma ferramenta de IA é o acesso por SSO com MFA.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-022",
+      "section": "5.3. Aprovação de Novas Ferramentas e Exceções",
+      "page": 3,
+      "quote": "A contratação também segue a POL.SI.11 e a POL.SI.12, com avaliação de risco do fornecedor.",
+      "q": "Quais outras políticas a contratação de uma nova ferramenta de IA também segue?",
+      "a": "POL.SI.11 e POL.SI.12, com avaliação de risco do fornecedor.",
+      "choices": [
+        "POL.SI.04 e POL.SI.07.",
+        "POL.SI.02 e POL.SI.03.",
+        "POL.SI.06 e POL.SI.08."
+      ],
+      "tf": {
+        "s": "A contratação de ferramenta de IA segue a POL.SI.04 e a POL.SI.07.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-023",
+      "section": "5.3. Aprovação de Novas Ferramentas e Exceções",
+      "page": 4,
+      "quote": "O Diretor de Operações registra a aprovação ou a exceção (neste caso, com justificativa e prazo de validade) no sistema de chamados e inclui a ferramenta aprovada no Inventário de Ativos (FOR.SI.03), com o nível de classificação permitido.",
+      "q": "Quem registra a aprovação de uma ferramenta de IA ou de uma exceção, e onde?",
+      "a": "O Diretor de Operações, no sistema de chamados, incluindo a ferramenta no Inventário de Ativos (FOR.SI.03).",
+      "choices": [
+        "O CTO, no repositório do GitHub.",
+        "O CEO, na plataforma Wizer.",
+        "O próprio colaborador, no Slack."
+      ],
+      "tf": {
+        "s": "Uma exceção à POL.SI.15 deve ser registrada com justificativa e prazo de validade.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-024",
+      "section": "6.1. Matriz de Uso",
+      "page": 4,
+      "quote": "A tabela define o que pode ser enviado a cada tipo de IA. Para as informações marcadas como “Permitido” não é necessário mascarar os dados.",
+      "q": "É necessário mascarar dados marcados como \"Permitido\" na Matriz de Uso antes de enviá-los à IA?",
+      "a": "Não. Para informações marcadas como \"Permitido\" não é necessário mascarar os dados.",
+      "choices": [
+        "Sim, sempre.",
+        "Sim, apenas dados pessoais.",
+        "Sim, quando enviados à IA local."
+      ],
+      "tf": {
+        "s": "Para informações marcadas como “Permitido” na matriz, não é necessário mascarar os dados.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-025",
+      "section": "6.1. Matriz de Uso",
+      "page": 4,
+      "quote": "Credenciais, tokens, chaves e arquivos .env | Proibido | Proibido | Permitido",
+      "q": "Para qual tipo de IA é permitido enviar credenciais, tokens, chaves e arquivos .env?",
+      "a": "Somente para IA local.",
+      "choices": [
+        "Para IA corporativa e IA local.",
+        "Para nenhum tipo de IA.",
+        "Para IA corporativa apenas."
+      ],
+      "tf": {
+        "s": "Credenciais e arquivos .env podem ser enviados à IA corporativa.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-026",
+      "section": "6.1. Matriz de Uso",
+      "page": 4,
+      "quote": "Dados de RH (remuneração, avaliações de desempenho, dados de saúde e documentos pessoais) | Proibido | Proibido | Permitido",
+      "q": "Dados de RH (remuneração, avaliações de desempenho, saúde, documentos pessoais) podem ser enviados à IA corporativa?",
+      "a": "Não. São proibidos na IA corporativa e na pública; permitidos apenas na IA local.",
+      "choices": [
+        "Sim, sem necessidade de mascarar.",
+        "Sim, desde que mascarados.",
+        "Sim, com aprovação do Diretor de Operações."
+      ],
+      "tf": {
+        "s": "Dados de RH são proibidos na IA corporativa.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-027",
+      "section": "6.1. Matriz de Uso",
+      "page": 4,
+      "quote": "Código-fonte de clientes (Restrito) | Permitido | Proibido | Permitido",
+      "q": "Código-fonte de clientes (Restrito) pode ser enviado à IA corporativa?",
+      "a": "Sim, é permitido na IA corporativa (e na IA local); proibido na IA pública, gratuita ou pessoal.",
+      "choices": [
+        "Não, é proibido em qualquer IA.",
+        "Somente na IA local.",
+        "Somente após mascaramento."
+      ],
+      "tf": {
+        "s": "Código-fonte de clientes pode ser enviado a uma IA gratuita.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-028",
+      "section": "6.1. Matriz de Uso",
+      "page": 4,
+      "quote": "Dados pessoais reais (clientes, colaboradores, candidatos) | Permitido | Proibido | Permitido ... Dados de produção, dumps e logs com dados reais | Permitido | Proibido | Permitido",
+      "q": "Dados de produção, dumps e logs com dados reais podem ser enviados à IA corporativa?",
+      "a": "Sim, é permitido na IA corporativa e na IA local; proibido na IA pública, gratuita ou pessoal.",
+      "choices": [
+        "Não, é proibido em toda IA.",
+        "Somente na IA local.",
+        "Somente com autorização do cliente por escrito."
+      ],
+      "tf": {
+        "s": "Dados pessoais reais de candidatos podem ser enviados à IA corporativa segundo a matriz.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-029",
+      "section": "6.1. Matriz de Uso",
+      "page": 4,
+      "quote": "Propostas, contratos e dados financeiros | Permitido | Proibido | Permitido ... Backlog, atas e documentos internos sem dados sensíveis | Permitido | Proibido | Permitido",
+      "q": "Qual tipo de IA é proibido para TODOS os tipos de informação da Matriz de Uso?",
+      "a": "IA pública, gratuita ou pessoal.",
+      "choices": [
+        "IA corporativa.",
+        "IA local.",
+        "Agentes de IA."
+      ],
+      "tf": {
+        "s": "Até backlog e atas sem dados sensíveis são proibidos na IA pública, gratuita ou pessoal.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-030",
+      "section": "6.2. Regras",
+      "page": 4,
+      "quote": "A classificação da informação continua valendo (POL.SI.03). Quando o contrato do cliente restringir ou proibir o uso de IA, a regra do contrato prevalece.",
+      "q": "Se o contrato do cliente proibir o uso de IA, mas a matriz permitir, qual regra prevalece?",
+      "a": "A regra do contrato do cliente.",
+      "choices": [
+        "A Matriz de Uso da POL.SI.15.",
+        "A decisão do desenvolvedor.",
+        "A regra da POL.SI.03."
+      ],
+      "tf": {
+        "s": "Quando o contrato do cliente restringe o uso de IA, a matriz da POL.SI.15 prevalece.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-031",
+      "section": "6.2. Regras",
+      "page": 4,
+      "quote": "Dados pessoais enviados a IA corporativa seguem a POL.SI.02.",
+      "q": "Qual política os dados pessoais enviados a IA corporativa seguem?",
+      "a": "POL.SI.02.",
+      "choices": [
+        "POL.SI.04.",
+        "POL.SI.11.",
+        "POL.SI.07."
+      ],
+      "cloze": {
+        "text": "Dados pessoais enviados a IA corporativa seguem a ___.",
+        "a": "POL.SI.02"
+      }
+    },
+    {
+      "id": "POL.SI.15-032",
+      "section": "6.2. Regras",
+      "page": 4,
+      "quote": "A cópia de dados reais de produção para ambientes de desenvolvimento e teste continua sujeita à POL.SI.04, item 9.1, mesmo quando a matriz permitir o envio à IA corporativa.",
+      "q": "A cópia de dados reais de produção para ambientes de desenvolvimento e teste continua sujeita a qual regra?",
+      "a": "À POL.SI.04, item 9.1.",
+      "choices": [
+        "À POL.SI.03, item 5.",
+        "À POL.SI.02, item 13.",
+        "À POL.SI.12, item 4.2."
+      ],
+      "tf": {
+        "s": "Se a matriz permite enviar dados à IA corporativa, a cópia de dados de produção para desenvolvimento deixa de seguir a POL.SI.04.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-033",
+      "section": "6.2. Regras",
+      "page": 5,
+      "quote": "Em caso de dúvida sobre o enquadramento de uma informação na matriz, consultar o Diretor de Operações antes de usar a IA.",
+      "q": "Quem deve ser consultado em caso de dúvida sobre o enquadramento de uma informação na Matriz de Uso?",
+      "a": "O Diretor de Operações, antes de usar a IA.",
+      "choices": [
+        "O CTO.",
+        "O Encarregado (DPO).",
+        "O cliente."
+      ],
+      "tf": {
+        "s": "Em caso de dúvida sobre a matriz, deve-se consultar o CTO antes de usar a IA.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-034",
+      "section": "7.1. Uso Permitido e Responsabilidade",
+      "page": 5,
+      "quote": "A geração de funcionalidades inteiras por IA (vibe coding) é permitida, desde que o código passe pela revisão humana do item 7.2.",
+      "q": "O \"vibe coding\" (geração de funcionalidades inteiras por IA) é permitido?",
+      "a": "Sim, desde que o código passe pela revisão humana do item 7.2.",
+      "choices": [
+        "Não, é proibido.",
+        "Sim, sem necessidade de revisão.",
+        "Somente com IA local."
+      ],
+      "tf": {
+        "s": "Vibe coding é permitido desde que o código passe por revisão humana.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-035",
+      "section": "7.1. Uso Permitido e Responsabilidade",
+      "page": 5,
+      "quote": "O autor do Pull Request (PR) é responsável pelo código enviado, inclusive o gerado por IA, e deve revisá-lo e testá-lo antes de abrir o PR.",
+      "q": "Quem é responsável pelo código gerado por IA enviado em um Pull Request?",
+      "a": "O autor do Pull Request (PR).",
+      "choices": [
+        "O revisor do PR.",
+        "O CTO.",
+        "O fornecedor da ferramenta de IA."
+      ],
+      "tf": {
+        "s": "O autor do PR deve revisar e testar o código gerado por IA antes de abrir o PR.",
+        "v": true
+      },
+      "cloze": {
+        "text": "O ___ do Pull Request é responsável pelo código enviado, inclusive o gerado por IA.",
+        "a": "autor"
+      }
+    },
+    {
+      "id": "POL.SI.15-036",
+      "section": "7.1. Uso Permitido e Responsabilidade",
+      "page": 5,
+      "quote": "Dependências sugeridas por IA seguem a POL.SI.04, item 5.2.",
+      "q": "Dependências sugeridas por IA seguem qual regra?",
+      "a": "POL.SI.04, item 5.2.",
+      "choices": [
+        "POL.SI.04, item 10.",
+        "POL.SI.11, item 5.2.",
+        "POL.SI.04, item 8.1."
+      ],
+      "cloze": {
+        "text": "Dependências sugeridas por IA seguem a POL.SI.04, item ___.",
+        "a": "5.2"
+      }
+    },
+    {
+      "id": "POL.SI.15-037",
+      "section": "7.2. Revisão de Código",
+      "page": 5,
+      "quote": "PR com código gerado por IA segue as mesmas regras de qualquer outro PR: code review obrigatório, com aprovação de pelo menos 1 revisor que não seja o autor, e demais controles da POL.SI.04 (itens 4.2, 10, 11 e 12).",
+      "q": "Quantos revisores, no mínimo, devem aprovar um PR com código gerado por IA?",
+      "a": "Pelo menos 1 revisor que não seja o autor.",
+      "choices": [
+        "Pelo menos 2 revisores.",
+        "Nenhum, a IA revisa.",
+        "Pelo menos 3 revisores, incluindo o CTO."
+      ],
+      "tf": {
+        "s": "PR com código gerado por IA exige aprovação de pelo menos 2 revisores.",
+        "v": false
+      },
+      "cloze": {
+        "text": "Code review obrigatório, com aprovação de pelo menos ___ revisor que não seja o autor.",
+        "a": "1"
+      }
+    },
+    {
+      "id": "POL.SI.15-038",
+      "section": "7.2. Revisão de Código",
+      "page": 5,
+      "quote": "A IA pode ser usada para revisar PRs e analisar vulnerabilidades como revisão preliminar. Ela não substitui a revisão humana: a aprovação do PR é sempre de uma pessoa.",
+      "q": "A IA pode aprovar um Pull Request?",
+      "a": "Não. A IA pode fazer revisão preliminar, mas a aprovação do PR é sempre de uma pessoa.",
+      "choices": [
+        "Sim, se configurada em auto-accept.",
+        "Sim, para PRs pequenos.",
+        "Sim, se o CTO autorizar."
+      ],
+      "tf": {
+        "s": "A IA pode ser usada como revisão preliminar de PRs, mas não substitui a revisão humana.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-039",
+      "section": "7.3. Agentes de IA",
+      "page": 5,
+      "quote": "O agente pode executar ações com aprovação do usuário a cada ação ou em auto-accept dentro de devcontainer ou sandbox.",
+      "q": "Em que condições um agente de IA pode rodar em auto-accept?",
+      "a": "Dentro de devcontainer ou sandbox (e, provisoriamente, em equipamento local).",
+      "choices": [
+        "Somente em servidores de produção.",
+        "Somente com aprovação do CEO.",
+        "Nunca, auto-accept é proibido."
+      ],
+      "tf": {
+        "s": "O agente pode executar ações em auto-accept diretamente no ambiente de produção.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-040",
+      "section": "7.3. Agentes de IA",
+      "page": 5,
+      "quote": "Até a AvantSoft disponibilizar a ferramenta própria de devcontainer com IA, o auto-accept também é permitido em equipamento local. Quando essa ferramenta entrar em uso, esta regra deve ser revisada (item 13).",
+      "q": "Atualmente, o auto-accept é permitido em equipamento local?",
+      "a": "Sim, até a AvantSoft disponibilizar a ferramenta própria de devcontainer com IA.",
+      "choices": [
+        "Não, nunca.",
+        "Sim, permanentemente.",
+        "Somente em equipamento pessoal (BYOD)."
+      ],
+      "tf": {
+        "s": "Quando a ferramenta própria de devcontainer com IA entrar em uso, a regra de auto-accept local deve ser revisada.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-041",
+      "section": "7.3. Agentes de IA",
+      "page": 6,
+      "quote": "Instalar pacotes e dependências | Não | O desenvolvedor instala, após avaliar conforme POL.SI.04, item 5.2",
+      "q": "O agente de IA pode instalar pacotes e dependências?",
+      "a": "Não. O desenvolvedor instala, após avaliar conforme a POL.SI.04, item 5.2.",
+      "choices": [
+        "Sim, sem restrições.",
+        "Sim, apenas em auto-accept.",
+        "Sim, se a dependência for open source."
+      ],
+      "tf": {
+        "s": "O agente de IA pode instalar pacotes e dependências em auto-accept.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-042",
+      "section": "7.3. Agentes de IA",
+      "page": 6,
+      "quote": "Fazer commit e push | Sim | Push apenas em branch não protegida (POL.SI.04, item 4.2)",
+      "q": "O agente de IA pode fazer commit e push? Com qual condição?",
+      "a": "Sim, com push apenas em branch não protegida (POL.SI.04, item 4.2).",
+      "choices": [
+        "Não, nunca.",
+        "Sim, em qualquer branch.",
+        "Sim, apenas na branch principal."
+      ],
+      "tf": {
+        "s": "O agente de IA pode fazer push em branch protegida.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-043",
+      "section": "7.3. Agentes de IA",
+      "page": 6,
+      "quote": "Fazer merge de Pull Request | Não | Merge somente por pessoa, após o code review",
+      "q": "O agente de IA pode fazer merge de Pull Request?",
+      "a": "Não. Merge somente por pessoa, após o code review.",
+      "choices": [
+        "Sim, após o code review.",
+        "Sim, em branch não protegida.",
+        "Sim, em auto-accept."
+      ],
+      "tf": {
+        "s": "Merge de PR é feito somente por pessoa, após o code review.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-044",
+      "section": "7.3. Agentes de IA",
+      "page": 6,
+      "quote": "Disparar deploy em staging | Não | Deploy somente por pipeline CI/CD (POL.SI.04, item 8.1)",
+      "q": "O agente de IA pode disparar deploy em staging?",
+      "a": "Não. Deploy somente por pipeline CI/CD (POL.SI.04, item 8.1).",
+      "choices": [
+        "Sim, apenas em staging.",
+        "Sim, com aprovação do usuário.",
+        "Sim, em auto-accept dentro de sandbox."
+      ],
+      "tf": {
+        "s": "O agente de IA pode disparar deploy em staging, mas não em produção.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-045",
+      "section": "7.3. Agentes de IA",
+      "page": 6,
+      "quote": "Acessar banco de dados de produção | Não | Nenhum acesso do agente",
+      "q": "Qual acesso o agente de IA pode ter ao banco de dados de produção?",
+      "a": "Nenhum acesso.",
+      "choices": [
+        "Somente leitura.",
+        "Leitura e escrita com aprovação.",
+        "Acesso total em auto-accept."
+      ],
+      "tf": {
+        "s": "O agente de IA pode ler o banco de dados de produção, mas não alterá-lo.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-046",
+      "section": "7.3. Agentes de IA",
+      "page": 6,
+      "quote": "Ler arquivos do repositório local | Sim | Exceto arquivos .env e segredos ... Executar comandos no terminal | Sim | Sem alterar ambiente de produção",
+      "q": "O agente de IA pode ler arquivos do repositório local? Com qual exceção?",
+      "a": "Sim, exceto arquivos .env e segredos.",
+      "choices": [
+        "Sim, sem exceção.",
+        "Não, nunca.",
+        "Sim, exceto arquivos de teste."
+      ],
+      "tf": {
+        "s": "O agente de IA pode executar comandos no terminal, sem alterar o ambiente de produção.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-047",
+      "section": "7.3. Agentes de IA",
+      "page": 6,
+      "quote": "Usar conectores (Jira, Slack, Drive, e-mail) | Sim | Somente os da lista aprovada na conta corporativa",
+      "q": "Quais conectores (Jira, Slack, Drive, e-mail) o agente de IA pode usar?",
+      "a": "Somente os da lista aprovada na conta corporativa.",
+      "choices": [
+        "Qualquer conector disponível.",
+        "Nenhum conector.",
+        "Somente os instalados pelo próprio desenvolvedor."
+      ],
+      "tf": {
+        "s": "O agente de IA só pode usar conectores da lista aprovada na conta corporativa.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-048",
+      "section": "7.3. Agentes de IA",
+      "page": 6,
+      "quote": "Conectores e MCP servers: usar somente os habilitados pelo administrador nas configurações da conta corporativa (lista aprovada). Qualquer pessoa com acesso à conta pode usar os itens da lista. Itens novos dependem de aprovação (item 5.3).",
+      "q": "Quais conectores e MCP servers podem ser usados?",
+      "a": "Somente os habilitados pelo administrador nas configurações da conta corporativa (lista aprovada); itens novos dependem de aprovação (item 5.3).",
+      "choices": [
+        "Qualquer MCP server open source.",
+        "Os que o desenvolvedor instalar localmente.",
+        "Os recomendados pelo fornecedor da IA."
+      ],
+      "tf": {
+        "s": "Novos conectores ou MCP servers dependem de aprovação conforme o item 5.3.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-049",
+      "section": "7.3. Agentes de IA",
+      "page": 6,
+      "quote": "Skills, plugins e extensões de agentes podem ser usados desde que não deem ao agente acesso a sistemas ou informações além dos conectores aprovados e não contrariem esta política.",
+      "q": "Skills, plugins e extensões de agentes podem ser usados?",
+      "a": "Sim, desde que não deem ao agente acesso além dos conectores aprovados e não contrariem a política.",
+      "choices": [
+        "Não, são proibidos.",
+        "Sim, sem restrições.",
+        "Somente com aprovação do CEO."
+      ],
+      "tf": {
+        "s": "Skills e plugins de agentes são sempre proibidos.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-050",
+      "section": "7.4. Segredos e Ambientes",
+      "page": 6,
+      "quote": "Se um secret for exposto a uma IA, o responsável deve revogar a credencial imediatamente e registrar o incidente (item 10).",
+      "q": "O que fazer se um secret for exposto a uma IA?",
+      "a": "Revogar a credencial imediatamente e registrar o incidente (item 10).",
+      "choices": [
+        "Apagar a conversa com a IA e seguir normalmente.",
+        "Aguardar a revisão anual da política.",
+        "Avisar apenas o cliente."
+      ],
+      "tf": {
+        "s": "Se um secret for exposto a uma IA, basta apagar o histórico do chat.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-051",
+      "section": "7.4. Segredos e Ambientes",
+      "page": 6,
+      "quote": "Agentes de IA não fazem deploy nem acessam banco de dados de produção. Alterações em produção seguem o processo e os pipelines da POL.SI.04 (itens 8.1 e 12.1).",
+      "q": "Alterações em produção seguem quais itens da POL.SI.04?",
+      "a": "Itens 8.1 e 12.1.",
+      "choices": [
+        "Itens 4.2 e 10.",
+        "Itens 5.2 e 9.1.",
+        "Itens 11 e 12."
+      ],
+      "tf": {
+        "s": "Agentes de IA não fazem deploy nem acessam banco de dados de produção.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-052",
+      "section": "8.1. Transcrição de Reuniões",
+      "page": 7,
+      "quote": "Outras ferramentas de transcrição por IA, como Otter e Fireflies, não são permitidas em reuniões internas. Em reuniões organizadas por clientes, vale a ferramenta do cliente.",
+      "q": "Em reuniões organizadas por clientes, qual ferramenta de transcrição por IA vale?",
+      "a": "A ferramenta do cliente.",
+      "choices": [
+        "Somente o Gemini no Google Meet.",
+        "Otter ou Fireflies.",
+        "Nenhuma, é proibido transcrever."
+      ],
+      "tf": {
+        "s": "Otter e Fireflies são permitidos em reuniões internas.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-053",
+      "section": "8.2. IA em Equipamentos Pessoais (BYOD)",
+      "page": 7,
+      "quote": "O uso de IA em equipamento pessoal é permitido para quem está autorizado a usar equipamento pessoal e cumpre a POL.SI.07.",
+      "q": "Quem pode usar IA em equipamento pessoal?",
+      "a": "Quem está autorizado a usar equipamento pessoal e cumpre a POL.SI.07.",
+      "choices": [
+        "Qualquer colaborador.",
+        "Somente o CTO.",
+        "Ninguém, é proibido."
+      ],
+      "cloze": {
+        "text": "O uso de IA em equipamento pessoal é permitido para quem está autorizado a usar equipamento pessoal e cumpre a ___.",
+        "a": "POL.SI.07"
+      }
+    },
+    {
+      "id": "POL.SI.15-054",
+      "section": "8.2. IA em Equipamentos Pessoais (BYOD)",
+      "page": 7,
+      "quote": "O único aplicativo de IA com acesso à máquina aprovado é o Claude Code. Os conectores permitidos são apenas os habilitados na conta corporativa.",
+      "q": "Qual é o único aplicativo de IA com acesso à máquina aprovado para equipamentos pessoais (BYOD)?",
+      "a": "Claude Code.",
+      "choices": [
+        "Claude Desktop.",
+        "Gemini (Google Workspace).",
+        "Qualquer IA local."
+      ],
+      "tf": {
+        "s": "Em BYOD, qualquer aplicativo de IA corporativa pode ter acesso à máquina.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-055",
+      "section": "8.3. Demais Áreas",
+      "page": 7,
+      "quote": "Design, Comercial e demais áreas podem usar IA corporativa em qualquer atividade do departamento, respeitada a matriz do item 6.1.",
+      "q": "As áreas de Design e Comercial podem usar IA corporativa?",
+      "a": "Sim, em qualquer atividade do departamento, respeitada a matriz do item 6.1.",
+      "choices": [
+        "Não, apenas desenvolvedores podem.",
+        "Somente com aprovação caso a caso do CEO.",
+        "Somente IA local."
+      ],
+      "tf": {
+        "s": "Design e Comercial podem usar IA corporativa em qualquer atividade, respeitada a matriz do item 6.1.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-056",
+      "section": "9. Papéis e Responsabilidades",
+      "page": 7,
+      "quote": "CEO e CTO | Aprovar novas ferramentas de IA e exceções. A aprovação de um deles é suficiente.",
+      "q": "Para aprovar uma nova ferramenta de IA, é necessária a aprovação do CEO e do CTO juntos?",
+      "a": "Não. A aprovação de um deles é suficiente.",
+      "choices": [
+        "Sim, ambos devem aprovar.",
+        "Sim, além do Diretor de Operações.",
+        "Não, basta o Diretor de Operações."
+      ],
+      "tf": {
+        "s": "A aprovação de apenas um entre CEO e CTO é suficiente para aprovar nova ferramenta de IA.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-057",
+      "section": "9. Papéis e Responsabilidades",
+      "page": 7,
+      "quote": "CTO | Manter a lista aprovada de conectores e MCP servers e aplicar os controles técnicos desta política nas ferramentas e agentes.",
+      "q": "Quem mantém a lista aprovada de conectores e MCP servers?",
+      "a": "O CTO.",
+      "choices": [
+        "O Diretor de Operações.",
+        "O CEO.",
+        "Cada desenvolvedor."
+      ],
+      "tf": {
+        "s": "O Diretor de Operações mantém a lista aprovada de conectores e MCP servers.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-058",
+      "section": "9. Papéis e Responsabilidades",
+      "page": 7,
+      "quote": "Diretor de Operações (Gestor do SGSI) | Manter esta política, o Inventário de Ativos (FOR.SI.03), os registros de aprovação e de incidentes e o treinamento.",
+      "q": "Quem mantém a POL.SI.15, o Inventário de Ativos (FOR.SI.03) e o treinamento?",
+      "a": "O Diretor de Operações (Gestor do SGSI).",
+      "choices": [
+        "O CTO.",
+        "O CEO.",
+        "O RH."
+      ],
+      "cloze": {
+        "text": "O ___ (Gestor do SGSI) mantém esta política, o Inventário de Ativos (FOR.SI.03), os registros e o treinamento.",
+        "a": "Diretor de Operações"
+      }
+    },
+    {
+      "id": "POL.SI.15-059",
+      "section": "9. Papéis e Responsabilidades",
+      "page": 7,
+      "quote": "Colaboradores, estagiários, PJ e terceiros | Cumprir esta política, usar somente IA aprovada, responder pelo resultado gerado com IA e reportar incidentes.",
+      "q": "Quais são as responsabilidades de colaboradores, estagiários, PJ e terceiros na POL.SI.15?",
+      "a": "Cumprir a política, usar somente IA aprovada, responder pelo resultado gerado com IA e reportar incidentes.",
+      "choices": [
+        "Aprovar ferramentas e manter o inventário.",
+        "Manter a lista de conectores.",
+        "Apenas fazer o treinamento anual."
+      ],
+      "tf": {
+        "s": "Colaboradores respondem pelo resultado gerado com IA.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-060",
+      "section": "10. Incidentes e Violações",
+      "page": 7,
+      "quote": "Todo descumprimento desta política deve ser reportado imediatamente pelo e-mail seguranca@avantsoft.com.br, canal oficial de relato de incidentes, conforme a PRC.SI.03.",
+      "q": "Por qual canal deve ser reportado um descumprimento da Política de Uso de IA?",
+      "a": "Pelo e-mail seguranca@avantsoft.com.br.",
+      "choices": [
+        "Pelo canal #geral do Slack.",
+        "Diretamente no GitHub.",
+        "Pela plataforma Wizer."
+      ],
+      "tf": {
+        "s": "Descumprimentos da POL.SI.15 devem ser reportados imediatamente pelo e-mail seguranca@avantsoft.com.br.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-061",
+      "section": "10. Incidentes e Violações",
+      "page": 7,
+      "quote": "Devem ser reportados, entre outros: uso de ferramenta de IA não aprovada ou de conta pessoal com informações da AvantSoft ou de clientes; credencial ou secret informado a uma IA; informação enviada à IA em desacordo com a matriz do item 6.1; ação de agente de IA em ambiente de produção ou fora da tabela do item 7.3.",
+      "q": "Cite situações que devem ser reportadas como incidente na POL.SI.15.",
+      "a": "Uso de IA não aprovada ou conta pessoal; secret informado a uma IA; envio em desacordo com a matriz 6.1; ação de agente em produção ou fora da tabela 7.3.",
+      "choices": [
+        "Apenas vazamento de dados pessoais confirmado.",
+        "Somente uso de IA em equipamento pessoal.",
+        "Apenas falhas de disponibilidade da ferramenta de IA."
+      ],
+      "tf": {
+        "s": "Informar uma credencial a uma IA deve ser reportado como incidente.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-062",
+      "section": "10. Incidentes e Violações",
+      "page": 8,
+      "quote": "As violações são tratadas conforme a POL.SI.01 (item 4.7 – Sanções), de acordo com a gravidade da infração.",
+      "q": "Conforme qual documento e item as violações da POL.SI.15 são tratadas?",
+      "a": "POL.SI.01, item 4.7 – Sanções.",
+      "choices": [
+        "POL.SI.02, item 13.",
+        "PRC.SI.03, item 7.",
+        "POL.SI.04, item 10."
+      ],
+      "cloze": {
+        "text": "As violações são tratadas conforme a POL.SI.01 (item ___ – Sanções).",
+        "a": "4.7"
+      }
+    },
+    {
+      "id": "POL.SI.15-063",
+      "section": "11. Monitoramento e Treinamento",
+      "page": 8,
+      "quote": "O Diretor de Operações pode consultar, por meio do MDM, o inventário de aplicativos instalados nos equipamentos corporativos, para identificar aplicativos de IA não aprovados. Esse monitoramento não se aplica a equipamentos pessoais (BYOD).",
+      "q": "Como o Diretor de Operações pode identificar aplicativos de IA não aprovados nos equipamentos corporativos?",
+      "a": "Consultando, por meio do MDM, o inventário de aplicativos instalados.",
+      "choices": [
+        "Revisando o histórico de navegação.",
+        "Pelo firewall do escritório.",
+        "Pela plataforma Wizer."
+      ],
+      "tf": {
+        "s": "O monitoramento de aplicativos de IA via MDM também se aplica a equipamentos pessoais (BYOD).",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-064",
+      "section": "11. Monitoramento e Treinamento",
+      "page": 8,
+      "quote": "Esta política é publicada na plataforma de treinamento (Wizer), para leitura por todos na integração e a cada atualização relevante, e o uso seguro de IA é tema das campanhas de conscientização.",
+      "q": "Em qual plataforma a POL.SI.15 é publicada para leitura?",
+      "a": "Na plataforma de treinamento Wizer.",
+      "choices": [
+        "No Google Drive.",
+        "No Coda.",
+        "No GLPI."
+      ],
+      "tf": {
+        "s": "A POL.SI.15 é publicada no sistema de chamados (GLPI) para leitura.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-065",
+      "section": "12. Controle de Registros",
+      "page": 8,
+      "quote": "Aprovações de ferramentas, itens da lista aprovada e exceções | Sistema de chamados e FOR.SI.03 – Inventário de Ativos | Diretor de Operações | Controle de acesso e backup | 3 anos",
+      "q": "Qual o tempo de retenção dos registros de aprovações de ferramentas de IA, itens da lista aprovada e exceções?",
+      "a": "3 anos.",
+      "choices": [
+        "1 ano.",
+        "5 anos.",
+        "6 meses."
+      ],
+      "tf": {
+        "s": "Os registros de aprovações de ferramentas de IA são retidos por 5 anos.",
+        "v": false
+      },
+      "cloze": {
+        "text": "Os registros de aprovações de ferramentas de IA e exceções são retidos por ___.",
+        "a": "3 anos"
+      }
+    },
+    {
+      "id": "POL.SI.15-066",
+      "section": "12. Controle de Registros",
+      "page": 8,
+      "quote": "Registros de incidentes relacionados a IA | Sistema de chamados | Diretor de Operações | Controle de acesso por usuário e senha; backup | 3 anos",
+      "q": "Onde ficam armazenados os registros de incidentes relacionados a IA e quem é o responsável?",
+      "a": "No sistema de chamados, sob responsabilidade do Diretor de Operações.",
+      "choices": [
+        "Na plataforma Wizer, sob o CTO.",
+        "No GitHub, sob o autor do PR.",
+        "No FOR.SI.03, sob o CEO."
+      ],
+      "tf": {
+        "s": "Os registros de incidentes relacionados a IA ficam no sistema de chamados.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-067",
+      "section": "12. Controle de Registros",
+      "page": 8,
+      "quote": "Registros de treinamento | Plataforma de treinamento (Wizer) | Diretor de Operações | Controle de acesso e backup | 3 anos",
+      "q": "Onde ficam os registros de treinamento da POL.SI.15?",
+      "a": "Na plataforma de treinamento (Wizer).",
+      "choices": [
+        "No sistema de chamados.",
+        "No FOR.SI.03.",
+        "Na pasta do colaborador no RH."
+      ],
+      "tf": {
+        "s": "Os registros de treinamento ficam na Wizer, com retenção de 3 anos.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-068",
+      "section": "13. Validade e Gestão de Documentos",
+      "page": 8,
+      "quote": "O proprietário do documento é o Diretor de Operações (Gestor do SGSI), que deve revisá-lo pelo menos uma vez por ano e sempre que ocorrer:",
+      "q": "Quem é o proprietário da POL.SI.15 e com que frequência mínima deve revisá-la?",
+      "a": "O Diretor de Operações (Gestor do SGSI), pelo menos uma vez por ano.",
+      "choices": [
+        "O CTO, a cada seis meses.",
+        "O CEO, a cada dois anos.",
+        "O Diretor de Operações, a cada três anos."
+      ],
+      "tf": {
+        "s": "A POL.SI.15 deve ser revisada pelo menos a cada dois anos.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.15-069",
+      "section": "13. Validade e Gestão de Documentos",
+      "page": 8,
+      "quote": "aprovação ou retirada de uma ferramenta de IA; mudança nos termos de uso ou de privacidade de um fornecedor de IA aprovado; incidente relacionado ao uso de IA; entrada em uso da ferramenta própria de devcontainer com IA; mudança na legislação aplicável.",
+      "q": "Além da revisão anual, quais eventos disparam a revisão da POL.SI.15?",
+      "a": "Aprovação/retirada de ferramenta de IA; mudança nos termos de fornecedor aprovado; incidente com IA; entrada em uso do devcontainer próprio com IA; mudança na legislação.",
+      "choices": [
+        "Apenas mudança de CEO.",
+        "Somente auditorias externas.",
+        "Contratação de novos desenvolvedores."
+      ],
+      "tf": {
+        "s": "Um incidente relacionado ao uso de IA dispara a revisão da POL.SI.15.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.15-070",
+      "section": "14. Histórico de Alterações",
+      "page": 9,
+      "quote": "16/10/2026 | 0.1 | ... | Versão inicial, aprovada em 23/10/2026.",
+      "q": "Quando foi aprovada a versão inicial (0.1) da POL.SI.15?",
+      "a": "Em 23/10/2026.",
+      "choices": [
+        "Em 16/10/2026.",
+        "Em 16/12/2026.",
+        "Em 10/09/2026."
+      ],
+      "tf": {
+        "s": "A versão 1.0 da POL.SI.15 é de 16/12/2026.",
+        "v": true
+      }
+    }
+  ]
+}

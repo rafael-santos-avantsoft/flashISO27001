@@ -1,0 +1,974 @@
+{
+  "doc": "PRC.SI.03",
+  "title": "Procedimento de Gestão de Incidente de Segurança da Informação",
+  "file": "PRC.SI.03 - Procedimento de Gestao de Incidentes de Seguranca.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações",
+  "cards": [
+    {
+      "id": "PRC.SI.03-001",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 2,
+      "quote": "A finalidade deste procedimento é estabelecer os critérios e as diretrizes para a identificação, o registro, a classificação, o tratamento, a comunicação e a análise crítica de incidentes de segurança da informação e privacidade na AvantSoft",
+      "q": "Quais etapas da gestão de incidentes o PRC.SI.03 estabelece critérios e diretrizes?",
+      "a": "Identificação, registro, classificação, tratamento, comunicação e análise crítica de incidentes.",
+      "choices": [
+        "Apenas registro e encerramento.",
+        "Somente prevenção e auditoria.",
+        "Contratação, treinamento e sanção."
+      ],
+      "tf": {
+        "s": "O PRC.SI.03 abrange incidentes de segurança da informação e também de privacidade.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-002",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 2,
+      "quote": "este procedimento cobre especificamente eventos e incidentes ocorridos em ambientes de trabalho remoto (home office) e no ciclo de vida de desenvolvimento de software (SDLC), além dos ambientes em nuvem (IaaS, PaaS, SaaS) utilizados pela organização e por seus fornecedores.",
+      "q": "Quais ambientes o PRC.SI.03 cobre especificamente, considerando o modelo 100% remoto da AvantSoft?",
+      "a": "Trabalho remoto (home office), ciclo de desenvolvimento de software (SDLC) e ambientes em nuvem (IaaS, PaaS, SaaS) da organização e de fornecedores.",
+      "choices": [
+        "Apenas o escritório físico e o datacenter próprio.",
+        "Somente os ambientes de produção dos clientes.",
+        "Somente dispositivos corporativos."
+      ],
+      "tf": {
+        "s": "O PRC.SI.03 cobre também os ambientes em nuvem utilizados pelos fornecedores da AvantSoft.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-003",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 2,
+      "quote": "cabendo ao Diretor de Operações, responsável pela gestão do SGSI, a coordenação do processo de gestão de incidentes, a decisão quanto ao tratamento aplicado e a supervisão das ações necessárias até o encerramento formal do incidente.",
+      "q": "Quem coordena o processo de gestão de incidentes na AvantSoft?",
+      "a": "O Diretor de Operações, responsável pela gestão do SGSI.",
+      "choices": [
+        "O CTO.",
+        "O Encarregado (DPO).",
+        "A Diretoria Executiva."
+      ],
+      "tf": {
+        "s": "O CTO coordena o processo de gestão de incidentes e decide o tratamento aplicado.",
+        "v": false
+      },
+      "cloze": {
+        "text": "Cabe ao ___, responsável pela gestão do SGSI, a coordenação do processo de gestão de incidentes.",
+        "a": "Diretor de Operações"
+      }
+    },
+    {
+      "id": "PRC.SI.03-004",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "Norma ISO/IEC 27001:2022, Anexo A, controles A.5.24, A.5.25, A.5.26, A.5.27, A.5.28 e A.6.8",
+      "q": "Quais controles do Anexo A da ISO/IEC 27001:2022 o PRC.SI.03 referencia?",
+      "a": "A.5.24, A.5.25, A.5.26, A.5.27, A.5.28 e A.6.8.",
+      "choices": [
+        "A.8.24 apenas.",
+        "A.5.1, A.5.2 e A.5.3.",
+        "A.8.8, A.8.15 e A.8.16."
+      ],
+      "tf": {
+        "s": "O controle A.8.24 está entre as referências do PRC.SI.03.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-005",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Para os fins deste procedimento, aplicam-se os termos e definições da ISO/IEC 27000, complementados pelas definições abaixo:",
+      "q": "De qual norma o PRC.SI.03 adota os termos e definições, complementando-os?",
+      "a": "ISO/IEC 27000.",
+      "choices": [
+        "ISO/IEC 27002.",
+        "ISO/IEC 27701.",
+        "ISO 9001."
+      ],
+      "cloze": {
+        "text": "Aplicam-se os termos e definições da ___, complementados pelas definições abaixo.",
+        "a": "ISO/IEC 27000"
+      }
+    },
+    {
+      "id": "PRC.SI.03-006",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Evento de Segurança da Informação – ocorrência identificada no estado de um sistema, serviço ou rede que indique possível violação de uma política de segurança, falha de um controle ou situação até então desconhecida que possa ser relevante para a segurança da informação, sem que isso implique necessariamente a materialização de um incidente.",
+      "q": "Um Evento de Segurança da Informação implica necessariamente um incidente?",
+      "a": "Não. É uma ocorrência que indica possível violação ou falha, sem implicar necessariamente a materialização de um incidente.",
+      "choices": [
+        "Sim, todo evento é um incidente.",
+        "Sim, se envolver dados pessoais.",
+        "Sim, se durar mais de 4 horas."
+      ],
+      "tf": {
+        "s": "Todo evento de segurança da informação é, necessariamente, um incidente.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-007",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Incidente de Segurança da Informação – um ou mais eventos de segurança indesejados ou inesperados com probabilidade significativa de comprometer a confidencialidade, a integridade ou a disponibilidade das informações, ou de afetar as operações do negócio.",
+      "q": "Como o PRC.SI.03 define Incidente de Segurança da Informação?",
+      "a": "Um ou mais eventos indesejados ou inesperados com probabilidade significativa de comprometer a confidencialidade, integridade ou disponibilidade, ou de afetar as operações do negócio.",
+      "choices": [
+        "Qualquer pedido de suporte ou acesso.",
+        "Propriedade de um ativo que pode ser explorada por ameaças.",
+        "Conjunto de ações imediatas para limitar o impacto."
+      ],
+      "tf": {
+        "s": "Um incidente de segurança pode ser composto por um ou mais eventos de segurança indesejados ou inesperados.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-008",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Incidente de Privacidade – incidente de segurança que envolva dados pessoais e que possa resultar em risco ou dano aos titulares, incluindo acesso não autorizado, destruição, perda, alteração ou divulgação indevida de dados pessoais.",
+      "q": "O que caracteriza um Incidente de Privacidade?",
+      "a": "Incidente de segurança que envolva dados pessoais e possa resultar em risco ou dano aos titulares.",
+      "choices": [
+        "Qualquer incidente fora do horário comercial.",
+        "Incidente envolvendo apenas dados financeiros da empresa.",
+        "Falha de disponibilidade superior a 4 horas."
+      ]
+    },
+    {
+      "id": "PRC.SI.03-009",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Fragilidade – propriedade de um ativo, sistema, processo ou controle que pode ser explorada por uma ou mais ameaças, gerando risco à segurança da informação, ainda que nenhum incidente tenha ocorrido.",
+      "q": "Como o PRC.SI.03 define Fragilidade?",
+      "a": "Propriedade de um ativo, sistema, processo ou controle que pode ser explorada por ameaças, gerando risco, ainda que nenhum incidente tenha ocorrido.",
+      "choices": [
+        "Fator primário que originou o incidente.",
+        "Conjunto de ações para impedir a propagação de um incidente.",
+        "Incidente com impacto confirmado."
+      ],
+      "tf": {
+        "s": "Uma fragilidade só existe depois que um incidente ocorreu.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-010",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Causa Raiz – fator primário ou condição subjacente que originou o incidente, cuja identificação e tratamento adequado visam evitar sua recorrência.",
+      "q": "Qual o objetivo de identificar e tratar a Causa Raiz de um incidente?",
+      "a": "Evitar sua recorrência.",
+      "choices": [
+        "Definir a sanção do colaborador.",
+        "Classificar o incidente como baixo impacto.",
+        "Notificar a ANPD."
+      ],
+      "cloze": {
+        "text": "Causa Raiz – fator primário que originou o incidente, cuja identificação e tratamento visam evitar sua ___.",
+        "a": "recorrência"
+      }
+    },
+    {
+      "id": "PRC.SI.03-011",
+      "section": "3. Terminologia Básica de Segurança da Informação",
+      "page": 3,
+      "quote": "Contenção – conjunto de ações imediatas adotadas para limitar o impacto de um incidente e impedir sua propagação.",
+      "q": "O que é Contenção, segundo o PRC.SI.03?",
+      "a": "Conjunto de ações imediatas para limitar o impacto de um incidente e impedir sua propagação.",
+      "choices": [
+        "Análise consolidada semestral dos incidentes.",
+        "Coleta e preservação de evidências.",
+        "Registro formal do incidente no GLPI."
+      ],
+      "tf": {
+        "s": "Contenção são ações imediatas para limitar o impacto de um incidente e impedir sua propagação.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-012",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 3,
+      "quote": "Todo colaborador, fornecedor ou terceiro que identifique uma fragilidade, um evento de segurança ou um incidente deve comunicá-lo imediatamente à AvantSoft, independentemente da gravidade percebida. O canal oficial de comunicação é o e-mail seguranca@avantsoft.com.br.",
+      "q": "Qual é o canal oficial para comunicar fragilidades, eventos e incidentes de segurança?",
+      "a": "O e-mail seguranca@avantsoft.com.br.",
+      "choices": [
+        "O canal #seguranca no Slack.",
+        "Abrir chamado direto no GLPI.",
+        "Ligar para o CTO."
+      ],
+      "tf": {
+        "s": "Somente incidentes de alta gravidade precisam ser comunicados.",
+        "v": false
+      },
+      "cloze": {
+        "text": "O canal oficial de comunicação de incidentes é o e-mail ___.",
+        "a": "seguranca@avantsoft.com.br"
+      }
+    },
+    {
+      "id": "PRC.SI.03-013",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 3,
+      "quote": "Cada comunicação recebida é registrada como um chamado no sistema de chamados da AvantSoft (GLPI), na categoria “SGSI > Incidente de segurança”, em até 1 (um) dia útil, sob responsabilidade do Diretor de Operações.",
+      "q": "Em quanto tempo uma comunicação de incidente deve ser registrada no sistema de chamados?",
+      "a": "Em até 1 (um) dia útil.",
+      "choices": [
+        "Em até 4 horas.",
+        "Em até 3 dias úteis.",
+        "Em até 24 horas corridas."
+      ],
+      "tf": {
+        "s": "Cada comunicação de incidente deve ser registrada no GLPI em até 3 dias úteis.",
+        "v": false
+      },
+      "cloze": {
+        "text": "Cada comunicação recebida é registrada no GLPI em até ___ dia útil.",
+        "a": "1 (um)"
+      }
+    },
+    {
+      "id": "PRC.SI.03-014",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 3,
+      "quote": "registrada como um chamado no sistema de chamados da AvantSoft (GLPI), na categoria “SGSI > Incidente de segurança”",
+      "q": "Qual sistema e qual categoria são usados para registrar incidentes de segurança?",
+      "a": "GLPI, categoria “SGSI > Incidente de segurança”.",
+      "choices": [
+        "Jira, categoria “Bug”.",
+        "GLPI, categoria “SGSI > Requisição de acesso”.",
+        "Slack, canal #incidentes."
+      ],
+      "tf": {
+        "s": "Incidentes são registrados no GLPI na categoria “SGSI > Requisição de acesso”.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-015",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 4,
+      "quote": "O sistema de chamados é a ferramenta oficial de registro de incidentes. Quem comunica não precisa ter acesso a ele.",
+      "q": "Quem comunica um incidente precisa ter acesso ao sistema de chamados?",
+      "a": "Não. Quem comunica não precisa ter acesso a ele.",
+      "choices": [
+        "Sim, deve abrir o chamado pessoalmente.",
+        "Sim, se for colaborador.",
+        "Somente fornecedores precisam."
+      ],
+      "tf": {
+        "s": "Para comunicar um incidente, é preciso ter acesso ao sistema de chamados.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-016",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 4,
+      "quote": "Avisos de segurança enviados por fornecedores (por exemplo, comunicado de incidente, de vazamento de dados ou de vulnerabilidade em um serviço contratado) e recebidos por qualquer colaborador devem ser encaminhados ao mesmo canal.",
+      "q": "O que fazer ao receber um aviso de segurança de um fornecedor (ex.: vazamento ou vulnerabilidade em serviço contratado)?",
+      "a": "Encaminhá-lo ao mesmo canal oficial (seguranca@avantsoft.com.br).",
+      "choices": [
+        "Ignorar, pois é responsabilidade do fornecedor.",
+        "Responder diretamente ao fornecedor.",
+        "Encaminhar apenas ao CTO."
+      ],
+      "tf": {
+        "s": "Avisos de segurança de fornecedores recebidos por colaboradores devem ser encaminhados ao canal oficial.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-017",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 4,
+      "quote": "Em situação urgente, ou quando não for possível usar o e-mail, a comunicação pode ser feita diretamente ao Diretor de Operações por telefone, WhatsApp ou Slack, devendo ser formalizada pelo canal oficial assim que possível.",
+      "q": "Em situação urgente ou sem e-mail, como um incidente pode ser comunicado?",
+      "a": "Diretamente ao Diretor de Operações por telefone, WhatsApp ou Slack, formalizando depois pelo canal oficial assim que possível.",
+      "choices": [
+        "Apenas pelo e-mail, sem exceção.",
+        "Ao CTO por SMS, sem necessidade de formalizar.",
+        "Pela plataforma Wizer."
+      ],
+      "tf": {
+        "s": "A comunicação urgente por WhatsApp ao Diretor de Operações dispensa a formalização no canal oficial.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-018",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 4,
+      "quote": "E-mail, mensagem ou ligação suspeita (phishing), inclusive quando o link foi aberto ou algum dado foi informado;",
+      "q": "Um phishing deve ser comunicado mesmo se o link já foi aberto ou algum dado foi informado?",
+      "a": "Sim, inclusive quando o link foi aberto ou algum dado foi informado.",
+      "choices": [
+        "Não, só se nenhum dado foi informado.",
+        "Não, basta apagar o e-mail.",
+        "Somente se houver prejuízo financeiro."
+      ],
+      "tf": {
+        "s": "Phishing deve ser comunicado inclusive quando o link foi aberto.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-019",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 4,
+      "quote": "Alerta do antivírus ou de outra ferramenta de segurança; ... Perda, furto ou roubo de equipamento; Senha, chave ou token exposto ou compartilhado indevidamente; ... Informação enviada à pessoa ou ao canal errado; Equipamento travando ou com comportamento anormal;",
+      "q": "Cite ocorrências que devem ser comunicadas segundo o item 4.1 do PRC.SI.03.",
+      "a": "Alerta de antivírus, phishing, perda/furto/roubo de equipamento, senha/chave/token exposto, acesso indevido, informação enviada ao destino errado, equipamento com comportamento anormal, indisponibilidade de serviço.",
+      "choices": [
+        "Apenas ataques de ransomware confirmados.",
+        "Somente vazamentos de dados pessoais.",
+        "Apenas problemas de login."
+      ],
+      "tf": {
+        "s": "Informação enviada à pessoa ou ao canal errado deve ser comunicada como ocorrência de segurança.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-020",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 4,
+      "quote": "Indisponibilidade de serviço usado no trabalho, ou falta prolongada de internet ou de energia que impeça o trabalho.",
+      "q": "Uma falta prolongada de internet ou de energia que impeça o trabalho deve ser comunicada?",
+      "a": "Sim, está entre as ocorrências que devem ser comunicadas.",
+      "choices": [
+        "Não, é problema pessoal.",
+        "Somente ao gestor imediato.",
+        "Somente se durar mais de 24 horas."
+      ],
+      "tf": {
+        "s": "Falta prolongada de energia que impeça o trabalho deve ser comunicada.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-021",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 4,
+      "quote": "Pedidos de suporte e de acesso (por exemplo, problema de login ou solicitação de permissão) não são eventos de segurança. Quando chegam pelo canal oficial, são registrados na categoria “SGSI > Requisição de acesso” ou encaminhados ao suporte, conforme a POL.SI.10 – Política de Controle de Acesso.",
+      "q": "Pedidos de suporte e de acesso (ex.: problema de login) são eventos de segurança?",
+      "a": "Não. São registrados na categoria “SGSI > Requisição de acesso” ou encaminhados ao suporte (POL.SI.10).",
+      "choices": [
+        "Sim, são incidentes de baixo impacto.",
+        "Sim, são fragilidades.",
+        "Sim, devem ser classificados como alto impacto."
+      ],
+      "tf": {
+        "s": "Uma solicitação de permissão é um evento de segurança e deve ser registrada como incidente.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-022",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 4,
+      "quote": "O registro deve conter, no mínimo: Data e hora da identificação; Descrição da ocorrência; Ativos, sistemas ou informações potencialmente afetados; Responsável pelo registro; e Evidências iniciais disponíveis, quando aplicável.",
+      "q": "Quais informações mínimas o registro de um incidente deve conter?",
+      "a": "Data e hora da identificação, descrição, ativos/sistemas/informações afetados, responsável pelo registro e evidências iniciais (quando aplicável).",
+      "choices": [
+        "Apenas o nome de quem comunicou.",
+        "Somente a classificação de impacto e a causa raiz.",
+        "O custo estimado e a sanção aplicada."
+      ],
+      "tf": {
+        "s": "O registro de incidente deve conter, no mínimo, a data e hora da identificação.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-023",
+      "section": "4.1. Recebimento, Registro e Classificação de Incidentes",
+      "page": 5,
+      "quote": "Nenhum incidente poderá ser tratado ou encerrado sem o devido registro formal. Após o registro, o Diretor de Operações deve realizar a classificação inicial do evento, conforme os critérios definidos no item 4.2",
+      "q": "Um incidente pode ser tratado ou encerrado sem registro formal?",
+      "a": "Não. Nenhum incidente pode ser tratado ou encerrado sem o devido registro formal.",
+      "choices": [
+        "Sim, se for de baixo impacto.",
+        "Sim, se resolvido em menos de 1 dia.",
+        "Sim, se for uma fragilidade."
+      ],
+      "tf": {
+        "s": "Após o registro, o Diretor de Operações realiza a classificação inicial do evento.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-024",
+      "section": "4.2. Classificação dos Incidentes",
+      "page": 5,
+      "quote": "Nenhum incidente foi confirmado, mas uma condição, propriedade de um sistema ou situação identificada pode originar um incidente no futuro próximo ou distante. ... Enquadram-se aqui alertas de monitoramento, tentativas de acesso bloqueadas e fragilidades identificadas de forma preventiva.",
+      "q": "Em qual classificação se enquadram tentativas de acesso bloqueadas e alertas de monitoramento?",
+      "a": "Fragilidade ou Evento de Segurança.",
+      "choices": [
+        "Incidente de Baixo Impacto.",
+        "Incidente de Alto Impacto.",
+        "Incidente de Privacidade."
+      ],
+      "tf": {
+        "s": "Tentativas de acesso bloqueadas são classificadas como Incidente de Baixo Impacto.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-025",
+      "section": "4.2. Classificação dos Incidentes",
+      "page": 5,
+      "quote": "Incidente que não tem impacto relevante sobre a confidencialidade ou a integridade da informação e que não resulta em indisponibilidade de sistemas ou processos por período superior a 4 (quatro) horas.",
+      "q": "Qual o limite de indisponibilidade que separa um Incidente de Baixo Impacto de um de Alto Impacto?",
+      "a": "4 (quatro) horas.",
+      "choices": [
+        "1 hora.",
+        "8 horas.",
+        "1 dia útil."
+      ],
+      "tf": {
+        "s": "Indisponibilidade de sistemas por mais de 4 horas caracteriza Incidente de Alto Impacto.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Incidente de Baixo Impacto não resulta em indisponibilidade por período superior a ___ horas.",
+        "a": "4 (quatro)"
+      }
+    },
+    {
+      "id": "PRC.SI.03-026",
+      "section": "4.2. Classificação dos Incidentes",
+      "page": 5,
+      "quote": "Incidente que possa resultar em danos relevantes em razão da perda de confidencialidade ou de integridade das informações, que resulte em indisponibilidade de sistemas ou processos por período superior a 4 (quatro) horas, ou que envolva dados pessoais, risco contratual, legal, regulatório ou reputacional para a AvantSoft ou seus clientes.",
+      "q": "Quais critérios caracterizam um Incidente de Alto Impacto?",
+      "a": "Danos relevantes por perda de confidencialidade ou integridade, indisponibilidade superior a 4 horas, ou envolvimento de dados pessoais ou risco contratual, legal, regulatório ou reputacional.",
+      "choices": [
+        "Somente incidentes com prejuízo financeiro acima de um valor fixo.",
+        "Apenas incidentes ocorridos fora do horário comercial.",
+        "Somente incidentes que afetem mais de 100 titulares."
+      ],
+      "tf": {
+        "s": "Um incidente com risco reputacional para clientes é classificado como Alto Impacto.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-027",
+      "section": "4.2. Classificação dos Incidentes",
+      "page": 5,
+      "quote": "A classificação deve ser registrada formalmente na ferramenta de registro de incidentes e pode ser reavaliada a qualquer momento pelo Diretor de Operações, caso novas informações alterem o entendimento sobre o impacto do incidente.",
+      "q": "A classificação de um incidente pode ser alterada depois de registrada?",
+      "a": "Sim, pode ser reavaliada a qualquer momento pelo Diretor de Operações, se novas informações alterarem o entendimento do impacto.",
+      "choices": [
+        "Não, a classificação inicial é definitiva.",
+        "Sim, apenas pelo CTO.",
+        "Sim, somente na análise semestral."
+      ],
+      "tf": {
+        "s": "A classificação inicial de um incidente é definitiva e não pode ser revista.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-028",
+      "section": "4.3. Incidentes em Ambiente de Trabalho Remoto (Home Office)",
+      "page": 6,
+      "quote": "Exposição acidental de informações confidenciais durante videochamadas ou compartilhamento de tela (ex.: presença de terceiros no ambiente, captura de credenciais visíveis em segundo plano);",
+      "q": "Expor acidentalmente credenciais durante um compartilhamento de tela é considerado incidente de home office?",
+      "a": "Sim, é uma situação listada como incidente ou evento de segurança no home office.",
+      "choices": [
+        "Não, é apenas uma falha de etiqueta.",
+        "Somente se gravado.",
+        "Somente se o cliente reclamar."
+      ],
+      "tf": {
+        "s": "Exposição acidental de informações em videochamadas é um incidente de home office previsto no PRC.SI.03.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-029",
+      "section": "4.3. Incidentes em Ambiente de Trabalho Remoto (Home Office)",
+      "page": 5,
+      "quote": "Perda, furto ou roubo de notebook, celular ou outro dispositivo utilizado para o trabalho; Acesso a sistemas ou informações corporativas por meio de redes Wi-Fi domésticas ou públicas não seguras; ... Acesso não autorizado a dispositivos ou sistemas corporativos por familiares ou terceiros presentes no ambiente doméstico; Comprometimento de dispositivo pessoal utilizado em modelo BYOD",
+      "q": "Cite exemplos de incidentes típicos do trabalho remoto (home office) listados no PRC.SI.03.",
+      "a": "Perda/furto/roubo de dispositivo, uso de Wi-Fi não seguro, exposição em videochamadas, acesso por familiares ou terceiros, comprometimento de dispositivo BYOD.",
+      "choices": [
+        "Somente falta de energia.",
+        "Apenas atrasos em reuniões.",
+        "Somente problemas de login."
+      ],
+      "tf": {
+        "s": "Acesso a dispositivos corporativos por familiares no ambiente doméstico é um incidente de home office.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-030",
+      "section": "4.3. Incidentes em Ambiente de Trabalho Remoto (Home Office)",
+      "page": 6,
+      "quote": "O colaborador deve reportar o incidente imediatamente pelo canal oficial de registro, independentemente do horário em que ocorra.",
+      "q": "Se um incidente de home office ocorrer de madrugada, quando deve ser reportado?",
+      "a": "Imediatamente, independentemente do horário.",
+      "choices": [
+        "No próximo dia útil.",
+        "Em até 1 semana.",
+        "Somente no horário comercial."
+      ],
+      "tf": {
+        "s": "Incidentes de home office podem esperar o horário comercial para serem reportados.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-031",
+      "section": "4.3. Incidentes em Ambiente de Trabalho Remoto (Home Office)",
+      "page": 6,
+      "quote": "Nos casos que envolvam perda, furto ou comprometimento de dispositivo, o Diretor de Operações deve avaliar e, quando aplicável, providenciar a revogação remota de acessos e credenciais, o bloqueio de contas corporativas e do acesso remoto (ZTNA), e a comunicação a fornecedores de serviços em nuvem envolvidos, conforme os controles previstos na POL.SI.06.",
+      "q": "Em caso de perda ou furto de dispositivo, que ações o Diretor de Operações deve avaliar?",
+      "a": "Revogação remota de acessos e credenciais, bloqueio de contas corporativas e do acesso remoto (ZTNA) e comunicação a fornecedores de nuvem envolvidos.",
+      "choices": [
+        "Apenas registrar boletim de ocorrência.",
+        "Descontar o valor do salário do colaborador.",
+        "Aguardar 30 dias pela recuperação do dispositivo."
+      ],
+      "tf": {
+        "s": "Em caso de furto de dispositivo, pode ser necessário bloquear o acesso remoto (ZTNA).",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-032",
+      "section": "4.4. Incidentes no Ciclo de Desenvolvimento de Software (SDLC)",
+      "page": 6,
+      "quote": "Exposição de credenciais, chaves de API, tokens ou segredos em repositórios de código, incluindo repositórios privados;",
+      "q": "A exposição de um token em um repositório privado é considerada incidente de SDLC?",
+      "a": "Sim, inclusive em repositórios privados.",
+      "choices": [
+        "Não, só em repositórios públicos.",
+        "Não, se o repositório tiver MFA.",
+        "Somente se o token for de produção."
+      ],
+      "tf": {
+        "s": "Expor segredos em repositório privado não é incidente, pois o repositório é restrito.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-033",
+      "section": "4.4. Incidentes no Ciclo de Desenvolvimento de Software (SDLC)",
+      "page": 6,
+      "quote": "Vulnerabilidades relevantes identificadas em bibliotecas, frameworks ou componentes de terceiros utilizados nos projetos (cadeia de suprimentos de software); Falhas de configuração em serviços de nuvem (IaaS/PaaS/SaaS) que exponham dados ou sistemas de clientes.",
+      "q": "Cite exemplos de incidentes relacionados ao SDLC no PRC.SI.03.",
+      "a": "Exposição de segredos em repositórios, vazamento de código de clientes, vulnerabilidades críticas em testes/CI/CD, comprometimento de ambientes, vulnerabilidades em componentes de terceiros e falhas de configuração em nuvem.",
+      "choices": [
+        "Somente atraso em entregas de sprint.",
+        "Apenas bugs funcionais reportados pelo cliente.",
+        "Somente falhas de build."
+      ],
+      "tf": {
+        "s": "Vulnerabilidades relevantes em bibliotecas de terceiros usadas nos projetos são incidentes ou eventos de SDLC.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-034",
+      "section": "4.4. Incidentes no Ciclo de Desenvolvimento de Software (SDLC)",
+      "page": 6,
+      "quote": "Incidentes relacionados ao SDLC devem ser reportados imediatamente pelo canal oficial de registro e comunicados ao CTO ou ao responsável técnico pelo projeto afetado.",
+      "q": "Além do canal oficial, a quem incidentes de SDLC devem ser comunicados?",
+      "a": "Ao CTO ou ao responsável técnico pelo projeto afetado.",
+      "choices": [
+        "Ao Encarregado (DPO).",
+        "À Diretoria Executiva.",
+        "Ao RH."
+      ],
+      "tf": {
+        "s": "Incidentes de SDLC devem ser comunicados ao Encarregado (DPO) em vez do canal oficial.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-035",
+      "section": "4.4. Incidentes no Ciclo de Desenvolvimento de Software (SDLC)",
+      "page": 6,
+      "quote": "O tratamento deve considerar, quando aplicável, a rotação imediata de credenciais e segredos expostos, a revogação de tokens de acesso, a análise da extensão da exposição em repositórios (incluindo histórico de commits) e a avaliação da necessidade de notificação ao cliente titular do código-fonte ou dos dados afetados",
+      "q": "Ao analisar a extensão de uma exposição de segredos em repositório, o que deve ser incluído?",
+      "a": "O histórico de commits.",
+      "choices": [
+        "Apenas o último commit.",
+        "Somente a branch principal.",
+        "Apenas os arquivos .env atuais."
+      ],
+      "tf": {
+        "s": "O tratamento de segredos expostos inclui rotação imediata de credenciais e revogação de tokens.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-036",
+      "section": "4.5. Incidentes Relacionados a Dados Pessoais",
+      "page": 7,
+      "quote": "Todo incidente que envolva, ou tenha potencial de envolver, dados pessoais deve ser classificado automaticamente como Incidente de Alto Impacto, independentemente da quantidade de titulares afetados, e comunicado imediatamente ao Encarregado pelo Tratamento de Dados Pessoais (DPO) da AvantSoft.",
+      "q": "Como deve ser classificado um incidente que envolva (ou possa envolver) dados pessoais?",
+      "a": "Automaticamente como Incidente de Alto Impacto, independentemente da quantidade de titulares.",
+      "choices": [
+        "Baixo Impacto, se afetar poucos titulares.",
+        "Fragilidade, até confirmação.",
+        "Depende do volume de registros afetados."
+      ],
+      "tf": {
+        "s": "Um incidente com dados pessoais de apenas um titular pode ser classificado como Baixo Impacto.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-037",
+      "section": "4.5. Incidentes Relacionados a Dados Pessoais",
+      "page": 7,
+      "quote": "comunicado imediatamente ao Encarregado pelo Tratamento de Dados Pessoais (DPO) da AvantSoft.",
+      "q": "A quem deve ser comunicado imediatamente um incidente com dados pessoais?",
+      "a": "Ao Encarregado pelo Tratamento de Dados Pessoais (DPO).",
+      "choices": [
+        "Ao CTO.",
+        "À ANPD diretamente, pelo colaborador.",
+        "Ao cliente, pelo desenvolvedor."
+      ],
+      "cloze": {
+        "text": "Incidente com dados pessoais deve ser comunicado imediatamente ao ___.",
+        "a": "Encarregado (DPO)"
+      }
+    },
+    {
+      "id": "PRC.SI.03-038",
+      "section": "4.5. Incidentes Relacionados a Dados Pessoais",
+      "page": 7,
+      "quote": "O Encarregado deve avaliar o incidente sob a perspectiva de privacidade, considerando a natureza dos dados envolvidos, o volume de registros afetados, a facilidade de identificação dos titulares e o risco de dano aos seus direitos e liberdades, decidindo quanto à necessidade de comunicação aos titulares, a controladores e à Agência Nacional de Proteção de Dados (ANPD)",
+      "q": "Quem decide sobre a necessidade de comunicar um incidente aos titulares, controladores e à ANPD?",
+      "a": "O Encarregado (DPO).",
+      "choices": [
+        "O Diretor de Operações.",
+        "O CTO.",
+        "A Diretoria Executiva."
+      ],
+      "tf": {
+        "s": "O Diretor de Operações decide sobre a comunicação de incidentes à ANPD.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-039",
+      "section": "4.6. Tratamento de Incidentes",
+      "page": 7,
+      "quote": "O tratamento do incidente deve ser proporcional à sua classificação, conforme descrito a seguir. Todas as ações adotadas devem ser registradas na ferramenta de registro de incidentes, garantindo rastreabilidade do processo.",
+      "q": "Por que todas as ações de tratamento devem ser registradas na ferramenta de registro de incidentes?",
+      "a": "Para garantir a rastreabilidade do processo.",
+      "choices": [
+        "Para calcular bônus da equipe.",
+        "Para cumprir prazo de 4 horas.",
+        "Para dispensar a análise semestral."
+      ],
+      "tf": {
+        "s": "O tratamento do incidente deve ser proporcional à sua classificação.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-040",
+      "section": "4.6. Tratamento de Incidentes",
+      "page": 7,
+      "quote": "Fragilidade ou Evento de Segurança – análise técnica da ocorrência, verificação da existência de impacto e adoção de ajustes preventivos, quando aplicável, com encerramento do registro após validação de que não houve materialização de incidente.",
+      "q": "Quando o registro de uma Fragilidade ou Evento de Segurança pode ser encerrado?",
+      "a": "Após validação de que não houve materialização de incidente.",
+      "choices": [
+        "Imediatamente após o registro.",
+        "Somente após aprovação da Diretoria Executiva.",
+        "Após 30 dias."
+      ]
+    },
+    {
+      "id": "PRC.SI.03-041",
+      "section": "4.6. Tratamento de Incidentes",
+      "page": 7,
+      "quote": "Incidente de Baixo Impacto – análise da causa, correção da falha identificada e registro das ações executadas, com encerramento pelo responsável que recebeu a informação.",
+      "q": "Quem encerra um Incidente de Baixo Impacto?",
+      "a": "O responsável que recebeu a informação.",
+      "choices": [
+        "Somente o Diretor de Operações, após aprovação.",
+        "O CTO.",
+        "O Encarregado (DPO)."
+      ],
+      "tf": {
+        "s": "O Incidente de Baixo Impacto é encerrado pelo responsável que recebeu a informação.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-042",
+      "section": "4.6. Tratamento de Incidentes",
+      "page": 7,
+      "quote": "Incidente de Alto Impacto – contenção imediata, análise obrigatória de causa raiz, definição e implementação de ações corretivas, avaliação de riscos residuais e comunicação às partes internas e externas quando aplicável. O Diretor de Operações deve ser informado e o chamado somente pode ser encerrado após sua avaliação e aprovação.",
+      "q": "Quem deve aprovar o encerramento de um chamado de Incidente de Alto Impacto?",
+      "a": "O Diretor de Operações, após sua avaliação e aprovação.",
+      "choices": [
+        "O responsável que recebeu a informação.",
+        "O CTO.",
+        "O próprio colaborador que reportou."
+      ],
+      "tf": {
+        "s": "No Incidente de Alto Impacto, a análise de causa raiz é opcional.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-043",
+      "section": "5. Aprendendo com Incidentes",
+      "page": 7,
+      "quote": "o Diretor de Operações deve realizar, pelo menos a cada seis meses, uma análise consolidada dos incidentes registrados no período, independentemente da sua classificação",
+      "q": "Com que frequência mínima o Diretor de Operações deve fazer a análise consolidada dos incidentes?",
+      "a": "Pelo menos a cada seis meses.",
+      "choices": [
+        "Anualmente.",
+        "Mensalmente.",
+        "A cada três meses."
+      ],
+      "tf": {
+        "s": "A análise consolidada dos incidentes deve ser feita pelo menos uma vez por ano.",
+        "v": false
+      },
+      "cloze": {
+        "text": "O Diretor de Operações deve realizar, pelo menos a cada ___ meses, uma análise consolidada dos incidentes.",
+        "a": "seis"
+      }
+    },
+    {
+      "id": "PRC.SI.03-044",
+      "section": "5. Aprendendo com Incidentes",
+      "page": 7,
+      "quote": "Os resultados relevantes dessa análise devem ser apresentados durante a Reunião de Análise Crítica do SGSI, servindo de insumo para decisões estratégicas, priorização de investimentos e fortalecimento dos controles de segurança da informação e privacidade.",
+      "q": "Onde devem ser apresentados os resultados relevantes da análise consolidada de incidentes?",
+      "a": "Na Reunião de Análise Crítica do SGSI.",
+      "choices": [
+        "No treinamento da Wizer.",
+        "Na reunião mensal de vendas.",
+        "Somente no relatório de auditoria externa."
+      ],
+      "tf": {
+        "s": "Os resultados da análise de incidentes são apresentados apenas na plataforma Wizer.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-045",
+      "section": "6. Coleta de Evidências",
+      "page": 8,
+      "quote": "Nos casos em que um incidente possa envolver implicações legais, regulatórias, contratuais ou disciplinares, o Diretor de Operações deve avaliar a necessidade de coleta, preservação e tratamento formal de evidências relacionadas ao ocorrido, assegurando a integridade, a rastreabilidade e a confidencialidade das informações coletadas.",
+      "q": "Quando o Diretor de Operações deve avaliar a coleta e preservação formal de evidências?",
+      "a": "Quando o incidente puder envolver implicações legais, regulatórias, contratuais ou disciplinares.",
+      "choices": [
+        "Em todo incidente, sem exceção.",
+        "Somente em incidentes de baixo impacto.",
+        "Apenas quando solicitado pelo cliente."
+      ],
+      "tf": {
+        "s": "A coleta formal de evidências deve assegurar integridade, rastreabilidade e confidencialidade.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-046",
+      "section": "6. Coleta de Evidências",
+      "page": 8,
+      "quote": "Quando a complexidade técnica, a criticidade do incidente ou o potencial impacto jurídico assim exigirem, o Diretor de Operações pode avaliar a contratação de apoio externo especializado, incluindo perícia técnica, forense digital ou assessoria jurídica.",
+      "q": "Que tipo de apoio externo o Diretor de Operações pode contratar em incidentes complexos?",
+      "a": "Perícia técnica, forense digital ou assessoria jurídica.",
+      "choices": [
+        "Consultoria de marketing.",
+        "Auditoria contábil.",
+        "Agência de recrutamento."
+      ],
+      "tf": {
+        "s": "O PRC.SI.03 proíbe a contratação de apoio externo especializado em incidentes.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-047",
+      "section": "7. Ações Disciplinares",
+      "page": 8,
+      "quote": "Caso a análise de um incidente identifique indícios de violação intencional, negligência, imprudência ou descumprimento de políticas internas, o Diretor de Operações deve comunicar formalmente a Diretoria Executiva para avaliação das medidas cabíveis",
+      "q": "A quem o Diretor de Operações comunica indícios de violação intencional ou negligência identificados em um incidente?",
+      "a": "À Diretoria Executiva, formalmente.",
+      "choices": [
+        "Ao CTO.",
+        "Ao Encarregado (DPO).",
+        "Diretamente à ANPD."
+      ],
+      "tf": {
+        "s": "Indícios de negligência em um incidente devem ser comunicados formalmente à Diretoria Executiva.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-048",
+      "section": "7. Ações Disciplinares",
+      "page": 8,
+      "quote": "observando os princípios de proporcionalidade e razoabilidade e as sanções previstas no item 4.7 da POL.SI.01 – Política de Segurança da Informação e, quando houver dados pessoais, no item 13 da POL.SI.02 – Política de Privacidade.",
+      "q": "Quando houver dados pessoais, qual item da POL.SI.02 prevê as sanções aplicáveis?",
+      "a": "Item 13 da POL.SI.02.",
+      "choices": [
+        "Item 4.7 da POL.SI.02.",
+        "Item 10 da POL.SI.02.",
+        "Item 6 da POL.SI.02."
+      ],
+      "tf": {
+        "s": "As sanções gerais estão no item 4.7 da POL.SI.01.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-049",
+      "section": "7. Ações Disciplinares",
+      "page": 8,
+      "quote": "Apuração: o Diretor de Operações reúne os fatos e as evidências do registro do incidente (item 6); Manifestação: a pessoa envolvida é ouvida e pode apresentar a sua versão antes de qualquer decisão; Decisão: ... Registro: ...",
+      "q": "Quais são as etapas da apuração e decisão disciplinar, em ordem?",
+      "a": "Apuração, Manifestação, Decisão e Registro.",
+      "choices": [
+        "Decisão, Apuração, Registro e Manifestação.",
+        "Registro, Decisão, Manifestação e Apuração.",
+        "Manifestação, Registro, Apuração e Decisão."
+      ],
+      "tf": {
+        "s": "A pessoa envolvida é ouvida e pode apresentar sua versão antes de qualquer decisão.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-050",
+      "section": "7. Ações Disciplinares",
+      "page": 8,
+      "quote": "Decisão: a Diretoria Executiva decide a medida, com a participação da Responsável de RH e, quando necessário, de assessoria jurídica;",
+      "q": "Quem decide a medida disciplinar?",
+      "a": "A Diretoria Executiva, com participação da Responsável de RH e, quando necessário, de assessoria jurídica.",
+      "choices": [
+        "O Diretor de Operações sozinho.",
+        "O CTO.",
+        "O gestor imediato do colaborador."
+      ],
+      "tf": {
+        "s": "O Diretor de Operações decide sozinho a medida disciplinar.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-051",
+      "section": "7. Ações Disciplinares",
+      "page": 8,
+      "quote": "Registro: a decisão e a sua justificativa são registradas pela Responsável de RH na pasta do colaborador, com acesso restrito. O chamado do incidente recebe apenas a indicação de que o caso foi encaminhado.",
+      "q": "Onde é registrada a decisão disciplinar e o que fica no chamado do incidente?",
+      "a": "Na pasta do colaborador, pela Responsável de RH, com acesso restrito; o chamado recebe apenas a indicação de que o caso foi encaminhado.",
+      "choices": [
+        "No chamado do incidente, com todos os detalhes.",
+        "No canal do Slack da equipe.",
+        "Na plataforma Wizer."
+      ],
+      "tf": {
+        "s": "A decisão disciplinar e sua justificativa são registradas no chamado do incidente.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-052",
+      "section": "8. Controle de Registros",
+      "page": 8,
+      "quote": "Registro de Incidentes de Segurança | Diretor de Operações | Sistema de chamados (GLPI), categoria “SGSI > Incidente de segurança” | Controle de acesso por usuário e senha; backup periódico | 3 anos",
+      "q": "Qual o tempo de retenção do Registro de Incidentes de Segurança?",
+      "a": "3 anos.",
+      "choices": [
+        "1 ano.",
+        "5 anos.",
+        "6 meses."
+      ],
+      "tf": {
+        "s": "O Registro de Incidentes de Segurança é retido por 3 anos, sob responsabilidade do Diretor de Operações.",
+        "v": true
+      },
+      "cloze": {
+        "text": "O Registro de Incidentes de Segurança tem tempo de retenção de ___.",
+        "a": "3 anos"
+      }
+    },
+    {
+      "id": "PRC.SI.03-053",
+      "section": "8. Controle de Registros",
+      "page": 8,
+      "quote": "Controle de acesso por usuário e senha; backup periódico",
+      "q": "Quais controles de segurança protegem o Registro de Incidentes de Segurança?",
+      "a": "Controle de acesso por usuário e senha; backup periódico.",
+      "choices": [
+        "Criptografia AES-256 e MFA.",
+        "Somente backup anual.",
+        "Acesso público para todos os colaboradores."
+      ]
+    },
+    {
+      "id": "PRC.SI.03-054",
+      "section": "9. Validade e Gestão",
+      "page": 9,
+      "quote": "Este documento entra em vigor na data de sua aprovação e deve ser revisado anualmente. O responsável pela sua gestão e atualização é o Diretor de Operações da AvantSoft.",
+      "q": "Com que frequência o PRC.SI.03 deve ser revisado e quem é o responsável?",
+      "a": "Anualmente, pelo Diretor de Operações.",
+      "choices": [
+        "A cada seis meses, pelo CTO.",
+        "A cada dois anos, pelo DPO.",
+        "Anualmente, pela Diretoria Executiva."
+      ],
+      "tf": {
+        "s": "O PRC.SI.03 deve ser revisado a cada seis meses.",
+        "v": false
+      }
+    },
+    {
+      "id": "PRC.SI.03-055",
+      "section": "10. Histórico de Alterações",
+      "page": 9,
+      "quote": "Nome da ANPD atualizado conforme a Lei nº 15.352/2026.",
+      "q": "Conforme qual lei o nome da ANPD foi atualizado na versão 1.0 do PRC.SI.03?",
+      "a": "Lei nº 15.352/2026.",
+      "choices": [
+        "Lei nº 13.709/2018.",
+        "Lei nº 14.063/2020.",
+        "Lei nº 13.853/2019."
+      ],
+      "tf": {
+        "s": "Na versão 1.0, o nome da ANPD foi atualizado conforme a Lei nº 15.352/2026.",
+        "v": true
+      }
+    },
+    {
+      "id": "PRC.SI.03-056",
+      "section": "10. Histórico de Alterações",
+      "page": 9,
+      "quote": "02/09/2026 | 0.1 | ... | Versão inicial, aprovada em 14/09/2026",
+      "q": "Quando foi aprovada a versão inicial (0.1) do PRC.SI.03?",
+      "a": "Em 14/09/2026.",
+      "choices": [
+        "Em 02/09/2026.",
+        "Em 16/12/2026.",
+        "Em 10/09/2026."
+      ],
+      "tf": {
+        "s": "A versão 1.0 do PRC.SI.03 é de 02/09/2026.",
+        "v": false
+      }
+    }
+  ]
+}

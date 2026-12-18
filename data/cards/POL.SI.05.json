@@ -1,0 +1,651 @@
+{
+  "doc": "POL.SI.05",
+  "title": "Política de Uso Aceitável de Ativos de Informação",
+  "file": "POL.SI.05 - Política de Uso Aceitável de Ativos.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações",
+  "cards": [
+    {
+      "id": "POL.SI.05-001",
+      "section": "Histórico de Alterações",
+      "page": 1,
+      "quote": "30/03/2026 0.1 ... Versão inicial, aprovada em 12/08/2026.",
+      "q": "Em que data foi aprovada a versão inicial (0.1) da POL.SI.05?",
+      "a": "12/08/2026.",
+      "choices": ["30/03/2026.", "16/12/2026.", "14/05/2026."],
+      "tf": { "s": "A versão 1.0 da POL.SI.05 é de 16/12/2026.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-002",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "O objetivo desta Política é definir regras claras e objetivas para o uso aceitável dos ativos de informação da AvantSoft Soluções de Tecnologia Ltda.",
+      "q": "Qual é o objetivo da POL.SI.05?",
+      "a": "Definir regras claras e objetivas para o uso aceitável dos ativos de informação da AvantSoft.",
+      "choices": ["Definir os controles de segurança do ciclo de desenvolvimento de software.", "Definir as regras de complexidade de senhas.", "Definir o processo de gestão de incidentes."],
+      "tf": { "s": "A POL.SI.05 define regras para o uso aceitável dos ativos de informação.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-003",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "e demais recursos tecnológicos utilizados no contexto do trabalho remoto, que é o modelo operacional exclusivo da empresa.",
+      "q": "Segundo a POL.SI.05, qual é o modelo operacional exclusivo da AvantSoft?",
+      "a": "O trabalho remoto.",
+      "choices": ["O trabalho híbrido.", "O trabalho presencial.", "O trabalho presencial com home office opcional."],
+      "tf": { "s": "A AvantSoft adota o modelo híbrido, com dias presenciais obrigatórios.", "v": false },
+      "cloze": { "text": "O trabalho ___ é o modelo operacional exclusivo da AvantSoft.", "a": "remoto" }
+    },
+    {
+      "id": "POL.SI.05-004",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "Os usuários deste documento são todos os colaboradores, estagiários, prestadores de serviço e terceiros que utilizem ativos de informação da AvantSoft ou que atuem em atividades relacionadas ao escopo do SGSI, independentemente do vínculo contratual.",
+      "q": "Quem são os usuários da POL.SI.05?",
+      "a": "Todos os colaboradores, estagiários, prestadores de serviço e terceiros que utilizem ativos da AvantSoft, independentemente do vínculo contratual.",
+      "choices": ["Apenas colaboradores CLT.", "Apenas a equipe de desenvolvimento.", "Apenas gestores e Alta Direção."],
+      "tf": { "s": "A POL.SI.05 se aplica independentemente do vínculo contratual.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-005",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "Norma ISO/IEC 27001:2022, cláusulas A.5.9, A.5.10, A.5.11, A.5.14, A.5.17, A.5.32, A.6.7, A.7.7, A.7.9, A.7.10, A.8.1, A.8.7 e A.8.13",
+      "q": "Qual destes controles da ISO/IEC 27001:2022 é referenciado pela POL.SI.05?",
+      "a": "A.5.10.",
+      "choices": ["A.8.25.", "A.8.28.", "A.6.8."],
+      "tf": { "s": "A POL.SI.05 referencia o controle A.7.7 da ISO/IEC 27001:2022.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-006",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "PRC.RH.02 – Procedimento de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos",
+      "q": "Qual procedimento trata de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos?",
+      "a": "PRC.RH.02.",
+      "choices": ["PRC.SI.03.", "FOR.SI.03.", "POL.SI.10."],
+      "tf": { "s": "O PRC.SI.03 é o Procedimento de Gestão de Incidentes de Segurança.", "v": true },
+      "cloze": { "text": "O procedimento de desligamento e devolução de equipamentos é o ___.", "a": "PRC.RH.02" }
+    },
+    {
+      "id": "POL.SI.05-007",
+      "section": "3.1. Definições",
+      "page": 4,
+      "quote": "Proprietário do ativo: pessoa ou unidade organizacional responsável pela correta classificação, uso e proteção de um ativo, conforme registrado no FOR.SI.03 – Inventário de Ativos de Informação.",
+      "q": "Como a POL.SI.05 define 'Proprietário do ativo'?",
+      "a": "Pessoa ou unidade organizacional responsável pela correta classificação, uso e proteção de um ativo, conforme o FOR.SI.03.",
+      "choices": ["Quem comprou o equipamento.", "O colaborador que usa o ativo no dia a dia.", "Sempre o Diretor de Operações."],
+      "tf": { "s": "O proprietário do ativo é registrado no FOR.SI.03 – Inventário de Ativos de Informação.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-008",
+      "section": "3.1. Definições",
+      "page": 4,
+      "quote": "incluindo dispositivos pessoais autorizados para uso profissional (BYOD).",
+      "q": "Dispositivos pessoais autorizados para uso profissional (BYOD) são considerados ativos de informação?",
+      "a": "Sim.",
+      "choices": ["Não, apenas dispositivos corporativos.", "Somente se forem notebooks.", "Somente durante o horário de trabalho."],
+      "tf": { "s": "Pela definição da POL.SI.05, dispositivos BYOD autorizados não são ativos de informação.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-009",
+      "section": "3.1. Definições",
+      "page": 4,
+      "quote": "Sistema de informações: conjunto de aplicações, serviços, infraestrutura lógica, pipelines, ambientes de desenvolvimento, bancos de dados e demais componentes tecnológicos utilizados para processar, armazenar ou transmitir informações da AvantSoft ou de seus clientes.",
+      "q": "Pipelines e ambientes de desenvolvimento fazem parte da definição de 'Sistema de informações'?",
+      "a": "Sim.",
+      "choices": ["Não, apenas aplicações em produção.", "Não, apenas bancos de dados.", "Somente se pertencerem a clientes."],
+      "tf": { "s": "A definição de sistema de informações inclui pipelines e ambientes de desenvolvimento.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-010",
+      "section": "3.2. Uso Aceitável",
+      "page": 4,
+      "quote": "O uso pessoal ocasional e não prejudicial aos negócios pode ser tolerado, desde que não comprometa a segurança da informação, o desempenho dos sistemas ou a produtividade do colaborador.",
+      "q": "O uso pessoal dos ativos da AvantSoft é permitido?",
+      "a": "O uso pessoal ocasional e não prejudicial pode ser tolerado, desde que não comprometa a segurança, o desempenho ou a produtividade.",
+      "choices": ["É totalmente proibido em qualquer situação.", "É livre fora do horário de trabalho.", "É permitido mediante autorização do RH."],
+      "tf": { "s": "O uso pessoal ocasional e não prejudicial dos ativos pode ser tolerado.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-011",
+      "section": "3.3. Responsabilidade pelos Ativos",
+      "page": 4,
+      "quote": "O proprietário do ativo é responsável pela sua correta classificação, pela definição dos usuários autorizados e pela garantia de que os controles de segurança aplicáveis estejam implementados e funcionando adequadamente.",
+      "q": "Quem define os usuários autorizados de um ativo?",
+      "a": "O proprietário do ativo.",
+      "choices": ["O Responsável de RH.", "O próprio usuário.", "O CTO, para todos os ativos."],
+      "tf": { "s": "O proprietário do ativo é responsável pela definição dos usuários autorizados.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-012",
+      "section": "3.3. Responsabilidade pelos Ativos",
+      "page": 5,
+      "quote": "Em caso de dúvida sobre a propriedade ou a classificação de um ativo, o colaborador deve acionar o Diretor de Operações (Gestor do SGSI).",
+      "q": "Quem o colaborador deve acionar em caso de dúvida sobre a propriedade ou a classificação de um ativo?",
+      "a": "O Diretor de Operações (Gestor do SGSI).",
+      "choices": ["O CTO.", "O Responsável de RH.", "O Líder Técnico."],
+      "tf": { "s": "Em dúvidas sobre a classificação de um ativo, o colaborador deve acionar o CTO.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-013",
+      "section": "3.4. Atividades Proibidas",
+      "page": 5,
+      "quote": "Nos dispositivos corporativos, softwares que exijam compra de licença ou privilégio de administrador são solicitados pelo sistema de chamados e aprovados pelo Diretor de Operações;",
+      "q": "Nos dispositivos corporativos, como é solicitado e quem aprova software que exija licença paga ou privilégio de administrador?",
+      "a": "Solicitado pelo sistema de chamados e aprovado pelo Diretor de Operações.",
+      "choices": ["Solicitado por e-mail e aprovado pelo CTO.", "Instalado livremente pelo colaborador.", "Solicitado ao RH e aprovado pela Alta Direção."],
+      "tf": { "s": "Softwares que exigem privilégio de administrador em dispositivos corporativos são aprovados pelo Diretor de Operações.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-014",
+      "section": "3.4. Atividades Proibidas",
+      "page": 5,
+      "quote": "Armazenar informações Restritas ou Confidenciais em dispositivos de armazenamento externo (pen drives, HDs externos, cartões de memória) sem autorização do Diretor de Operações",
+      "q": "Quem pode autorizar o armazenamento de informações Restritas ou Confidenciais em pen drives ou HDs externos?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O proprietário do dispositivo.", "O Responsável de RH."],
+      "tf": { "s": "Armazenar informações Confidenciais em pen drive é proibido sem autorização do Diretor de Operações.", "v": true },
+      "cloze": { "text": "Armazenar informações Restritas ou Confidenciais em mídia externa exige autorização do ___.", "a": "Diretor de Operações" }
+    },
+    {
+      "id": "POL.SI.05-015",
+      "section": "3.4. Atividades Proibidas",
+      "page": 5,
+      "quote": "Utilizar os recursos da empresa para mineração de criptomoedas ou qualquer outra atividade não relacionada às funções profissionais.",
+      "q": "É permitido usar os recursos da empresa para mineração de criptomoedas?",
+      "a": "Não, é expressamente vedado.",
+      "choices": ["Sim, fora do horário de trabalho.", "Sim, com autorização do CTO.", "Sim, em dispositivos BYOD."],
+      "tf": { "s": "A mineração de criptomoedas com recursos da empresa é expressamente vedada.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-016",
+      "section": "3.4. Atividades Proibidas",
+      "page": 5,
+      "quote": "Utilizar ferramentas de criptografia não autorizadas ou não homologadas pela AvantSoft;",
+      "q": "É permitido utilizar ferramentas de criptografia não homologadas pela AvantSoft?",
+      "a": "Não.",
+      "choices": ["Sim, se forem de código aberto.", "Sim, para arquivos pessoais.", "Sim, se forem gratuitas."],
+      "tf": { "s": "Utilizar ferramentas de criptografia não homologadas pela AvantSoft é proibido.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-017",
+      "section": "3.4. Atividades Proibidas",
+      "page": 5,
+      "quote": "Realizar atividades que configurem uso pessoal extensivo dos recursos corporativos, como streaming de conteúdo não relacionado ao trabalho ou envio de correntes;",
+      "q": "Cite exemplos de uso pessoal extensivo proibido dos recursos corporativos.",
+      "a": "Streaming de conteúdo não relacionado ao trabalho ou envio de correntes.",
+      "choices": ["Consultar o e-mail corporativo.", "Participar de videoconferências de trabalho.", "Acessar a documentação técnica de bibliotecas."],
+      "tf": { "s": "Streaming de conteúdo não relacionado ao trabalho é exemplo de uso pessoal extensivo proibido.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-018",
+      "section": "3.4. Atividades Proibidas",
+      "page": 5,
+      "quote": "As autorizações e exceções previstas neste item são concedidas pelo Diretor de Operações e registradas no sistema de chamados.",
+      "q": "Onde são registradas as autorizações e exceções às atividades proibidas?",
+      "a": "No sistema de chamados.",
+      "choices": ["No Google Drive corporativo.", "No FOR.SI.03.", "Na plataforma de repositório."],
+      "tf": { "s": "As exceções às atividades proibidas são registradas no Google Drive corporativo.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-019",
+      "section": "3.5. Retirada de Ativos do Local",
+      "page": 6,
+      "quote": "Qualquer alteração significativa no ambiente de trabalho remoto — como mudança de país, uso de redes públicas de forma prolongada ou alteração no dispositivo utilizado — deve ser comunicada ao RH;",
+      "q": "A quem deve ser comunicada uma alteração significativa no ambiente de trabalho remoto, como mudança de país?",
+      "a": "Ao RH.",
+      "choices": ["Ao CTO.", "Ao Diretor de Operações.", "Ao Líder Técnico."],
+      "tf": { "s": "Mudança de país no trabalho remoto deve ser comunicada ao CTO.", "v": false },
+      "cloze": { "text": "Alterações significativas no ambiente de trabalho remoto devem ser comunicadas ao ___.", "a": "RH" }
+    },
+    {
+      "id": "POL.SI.05-020",
+      "section": "3.5. Retirada de Ativos do Local",
+      "page": 6,
+      "quote": "O transporte ou uso de ativos corporativos em locais públicos deve seguir os requisitos mínimos de segurança física, como o bloqueio automático da tela e, quando disponível, o filtro de privacidade.",
+      "q": "Quais requisitos mínimos de segurança física são citados para uso de ativos corporativos em locais públicos?",
+      "a": "Bloqueio automático da tela e, quando disponível, filtro de privacidade.",
+      "choices": ["Uso de cadeado físico e alarme.", "Desligar o Wi-Fi e o Bluetooth.", "Uso obrigatório de cabo de rede."],
+      "tf": { "s": "Em locais públicos, deve-se usar o filtro de privacidade quando disponível.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-021",
+      "section": "3.6. Devolução de Ativos no Encerramento do Contrato",
+      "page": 6,
+      "quote": "Devolver todos os dispositivos corporativos fornecidos pela AvantSoft ao RH ou ao Diretor de Operações, com registro formal da devolução;",
+      "q": "No encerramento do contrato, a quem devem ser devolvidos os dispositivos corporativos?",
+      "a": "Ao RH ou ao Diretor de Operações, com registro formal.",
+      "choices": ["Ao CTO.", "Ao Líder Técnico do projeto.", "A qualquer colega de equipe."],
+      "tf": { "s": "Os dispositivos corporativos devem ser devolvidos ao RH ou ao Diretor de Operações com registro formal.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-022",
+      "section": "3.6. Devolução de Ativos no Encerramento do Contrato",
+      "page": 6,
+      "quote": "Confirmar por escrito que não retém cópias de informações confidenciais ou de propriedade da AvantSoft ou de seus clientes;",
+      "q": "No encerramento do contrato, o que o usuário deve confirmar por escrito?",
+      "a": "Que não retém cópias de informações confidenciais ou de propriedade da AvantSoft ou de seus clientes.",
+      "choices": ["Que leu todas as políticas do SGSI.", "Que concluiu todos os treinamentos.", "Que não possui dívidas com a empresa."],
+      "tf": { "s": "No desligamento, o usuário confirma verbalmente que não retém cópias de informações confidenciais.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-023",
+      "section": "3.6. Devolução de Ativos no Encerramento do Contrato",
+      "page": 6,
+      "quote": "Ter todos os acessos a sistemas, plataformas e repositórios revogados até o momento do desligamento, conforme o PRC.RH.02.",
+      "q": "Até quando os acessos do usuário desligado devem ser revogados?",
+      "a": "Até o momento do desligamento.",
+      "choices": ["Em até 30 dias após o desligamento.", "Na próxima revisão periódica de acessos.", "Em até 5 dias úteis após o desligamento."],
+      "tf": { "s": "Os acessos devem ser revogados até o momento do desligamento.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-024",
+      "section": "3.6. Devolução de Ativos no Encerramento do Contrato",
+      "page": 6,
+      "quote": "A Responsável de RH inicia e coordena o processo de devolução de ativos e de revogação de acessos",
+      "q": "Quem inicia e coordena o processo de devolução de ativos e revogação de acessos?",
+      "a": "A Responsável de RH.",
+      "choices": ["O CTO.", "O Diretor de Operações.", "O Líder Técnico."],
+      "tf": { "s": "O CTO inicia e coordena o processo de devolução de ativos.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-025",
+      "section": "3.6. Devolução de Ativos no Encerramento do Contrato",
+      "page": 6,
+      "quote": "Remover do dispositivo pessoal (BYOD) todos os dados, aplicativos e acessos relacionados à AvantSoft, conforme o PRC.RH.02",
+      "q": "O que o usuário deve fazer com o dispositivo pessoal (BYOD) no encerramento do contrato?",
+      "a": "Remover todos os dados, aplicativos e acessos relacionados à AvantSoft.",
+      "choices": ["Entregá-lo ao RH.", "Formatar e entregar ao CTO.", "Mantê-lo como está até a auditoria."],
+      "tf": { "s": "No encerramento do contrato, o BYOD deve ser entregue à empresa.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-026",
+      "section": "3.7. Procedimento para Cópias de Segurança",
+      "page": 6,
+      "quote": "O backup de dados de trabalho não deve depender exclusivamente do dispositivo local.",
+      "q": "O backup de dados de trabalho pode depender exclusivamente do dispositivo local?",
+      "a": "Não. Os arquivos devem estar sincronizados com o armazenamento em nuvem aprovado.",
+      "choices": ["Sim, se o disco estiver criptografado.", "Sim, se houver HD externo.", "Sim, para dispositivos corporativos."],
+      "tf": { "s": "O backup de dados de trabalho não deve depender exclusivamente do dispositivo local.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-027",
+      "section": "3.7. Procedimento para Cópias de Segurança",
+      "page": 7,
+      "quote": "Os sistemas de armazenamento aprovados são os registrados no FOR.SI.03 – Inventário de Ativos de Informação.",
+      "q": "Onde estão registrados os sistemas de armazenamento aprovados?",
+      "a": "No FOR.SI.03 – Inventário de Ativos de Informação.",
+      "choices": ["No FOR.SI.04 – SOA.", "Na POL.SI.07 – Política de BYOD.", "No PRC.RH.02."],
+      "tf": { "s": "Os sistemas de armazenamento aprovados são os registrados no FOR.SI.03.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-028",
+      "section": "3.8. Proteção por Antivírus e Segurança do Endpoint",
+      "page": 7,
+      "quote": "Todos os dispositivos utilizados para acessar sistemas, dados ou ambientes da AvantSoft — corporativos ou BYOD autorizados — devem possuir solução de proteção de endpoint ativa e atualizada",
+      "q": "Quais dispositivos devem possuir solução de proteção de endpoint ativa e atualizada?",
+      "a": "Todos os usados para acessar sistemas, dados ou ambientes da AvantSoft, corporativos ou BYOD autorizados.",
+      "choices": ["Apenas os dispositivos corporativos.", "Apenas os dispositivos BYOD.", "Apenas os servidores de produção."],
+      "tf": { "s": "Dispositivos BYOD autorizados estão dispensados de proteção de endpoint.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-029",
+      "section": "3.8. Proteção por Antivírus e Segurança do Endpoint",
+      "page": 7,
+      "quote": "A AvantSoft pode exigir a instalação de agentes de gerenciamento de dispositivos (MDM) ou outras ferramentas de segurança nos dispositivos utilizados para fins profissionais, como condição para concessão ou manutenção do acesso aos sistemas da empresa.",
+      "q": "A AvantSoft pode exigir a instalação de MDM como condição para acesso aos sistemas?",
+      "a": "Sim.",
+      "choices": ["Não, nunca.", "Somente em servidores.", "Somente com autorização do colaborador por escrito."],
+      "tf": { "s": "A AvantSoft pode exigir agentes MDM como condição para concessão ou manutenção do acesso.", "v": true },
+      "cloze": { "text": "A AvantSoft pode exigir a instalação de agentes ___ como condição de acesso aos sistemas.", "a": "MDM" }
+    },
+    {
+      "id": "POL.SI.05-030",
+      "section": "3.9. Autorizações para Uso do Sistema de Informações",
+      "page": 7,
+      "quote": "O acesso a qualquer sistema, plataforma, repositório ou recurso de informação da AvantSoft é condicionado à concessão formal de autorização pelo proprietário do ativo ou pelo Diretor de Operações, conforme a POL.SI.10 – Política de Controle de Acesso.",
+      "q": "Quem concede formalmente a autorização de acesso a sistemas da AvantSoft?",
+      "a": "O proprietário do ativo ou o Diretor de Operações.",
+      "choices": ["O Responsável de RH.", "O próprio usuário.", "Qualquer gestor."],
+      "tf": { "s": "O acesso a sistemas é condicionado à autorização formal do proprietário do ativo ou do Diretor de Operações.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-031",
+      "section": "3.9. Autorizações para Uso do Sistema de Informações",
+      "page": 7,
+      "quote": "O acesso de usuários é revisado periodicamente, conforme a POL.SI.10, com revogação imediata em caso de mudança de função, desligamento ou suspeita de uso indevido.",
+      "q": "Em quais casos o acesso de usuários deve ser revogado imediatamente?",
+      "a": "Mudança de função, desligamento ou suspeita de uso indevido.",
+      "choices": ["Apenas em desligamento.", "Apenas após auditoria externa.", "Apenas em férias prolongadas."],
+      "tf": { "s": "A suspeita de uso indevido é motivo de revogação imediata do acesso.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-032",
+      "section": "3.9. Autorizações para Uso do Sistema de Informações",
+      "page": 7,
+      "quote": "As solicitações de acesso são registradas no sistema de chamados e aprovadas antes da concessão;",
+      "q": "Onde são registradas as solicitações de acesso a sistemas?",
+      "a": "No sistema de chamados.",
+      "choices": ["No Slack.", "No Google Drive corporativo.", "Na plataforma de repositório."],
+      "tf": { "s": "As solicitações de acesso são aprovadas depois da concessão.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-033",
+      "section": "3.10. Responsabilidades da Conta dos Usuários e Senhas",
+      "page": 8,
+      "quote": "Contas de acesso compartilhado (genéricas) são proibidas, salvo em situações técnicas devidamente justificadas e autorizadas pelo Diretor de Operações, com registro no sistema de chamados;",
+      "q": "Contas de acesso compartilhado (genéricas) são permitidas?",
+      "a": "Não, salvo em situações técnicas justificadas e autorizadas pelo Diretor de Operações, com registro no sistema de chamados.",
+      "choices": ["Sim, para equipes do mesmo projeto.", "Sim, com autorização do CTO.", "Sim, para prestadores PJ."],
+      "tf": { "s": "Contas genéricas podem ser autorizadas pelo CTO sem registro.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-034",
+      "section": "3.10. Responsabilidades da Conta dos Usuários e Senhas",
+      "page": 7,
+      "quote": "Cada usuário é o responsável exclusivo pela segurança e pelo uso da sua conta de acesso.",
+      "q": "Quem é o responsável pela segurança e pelo uso da conta de acesso de um usuário?",
+      "a": "O próprio usuário, de forma exclusiva.",
+      "choices": ["O Diretor de Operações.", "O CTO.", "O proprietário do ativo."],
+      "tf": { "s": "Cada usuário é o responsável exclusivo pela segurança e pelo uso da sua conta.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-035",
+      "section": "3.10. Responsabilidades da Conta dos Usuários e Senhas",
+      "page": 8,
+      "quote": "As regras específicas para criação, complexidade, rotação e proteção de senhas estão definidas na POL.SI.08 – Política de Senhas.",
+      "q": "Em qual documento estão as regras de criação, complexidade, rotação e proteção de senhas?",
+      "a": "POL.SI.08 – Política de Senhas.",
+      "choices": ["POL.SI.10 – Política de Controle de Acesso.", "POL.SI.07 – Política de BYOD.", "POL.SI.03 – Política de Classificação e Transferência de Informações."],
+      "tf": { "s": "As regras de complexidade de senhas estão na POL.SI.10.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-036",
+      "section": "3.11.1. Política de Mesa Limpa",
+      "page": 8,
+      "quote": "Após o uso, esses documentos devem ser armazenados de forma segura ou destruídos conforme os critérios de descarte definidos pelo SGSI;",
+      "q": "O que deve ser feito com documentos físicos classificados após o uso?",
+      "a": "Armazená-los de forma segura ou destruí-los conforme os critérios de descarte do SGSI.",
+      "choices": ["Deixá-los na mesa de trabalho.", "Jogá-los no lixo comum.", "Entregá-los a um familiar para guarda."],
+      "tf": { "s": "Documentos físicos classificados devem ser armazenados com segurança ou destruídos após o uso.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-037",
+      "section": "3.11.1. Política de Mesa Limpa",
+      "page": 8,
+      "quote": "O colaborador é responsável por garantir que visitantes ou moradores do domicílio não tenham acesso a informações confidenciais relacionadas à AvantSoft ou a seus clientes.",
+      "q": "Pela política de mesa limpa, quem deve ser impedido de acessar informações confidenciais no ambiente doméstico?",
+      "a": "Visitantes ou moradores do domicílio.",
+      "choices": ["Apenas visitantes.", "Ninguém, pois o ambiente é privado.", "Apenas prestadores de serviço domésticos."],
+      "tf": { "s": "Moradores do domicílio podem ter acesso a informações confidenciais da AvantSoft.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-038",
+      "section": "3.11.2. Política de Tela Limpa",
+      "page": 8,
+      "quote": "O bloqueio automático de tela deve ser ativado em no máximo 5 minutos de inatividade.",
+      "q": "Em quanto tempo máximo de inatividade o bloqueio automático de tela deve ser ativado?",
+      "a": "5 minutos.",
+      "choices": ["10 minutos.", "15 minutos.", "2 minutos."],
+      "tf": { "s": "O bloqueio automático de tela deve ser ativado em no máximo 10 minutos de inatividade.", "v": false },
+      "cloze": { "text": "O bloqueio automático de tela deve ser ativado em no máximo ___ minutos de inatividade.", "a": "5" }
+    },
+    {
+      "id": "POL.SI.05-039",
+      "section": "3.11.2. Política de Tela Limpa",
+      "page": 8,
+      "quote": "Nos dispositivos corporativos, essa configuração é aplicada pelo MDM; nos dispositivos pessoais, é responsabilidade do colaborador;",
+      "q": "Nos dispositivos pessoais, de quem é a responsabilidade de configurar o bloqueio automático de tela?",
+      "a": "Do colaborador.",
+      "choices": ["Do MDM.", "Do CTO.", "Do Responsável de RH."],
+      "tf": { "s": "Nos dispositivos corporativos, o bloqueio automático de tela é aplicado pelo MDM.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-040",
+      "section": "3.11.2. Política de Tela Limpa",
+      "page": 8,
+      "quote": "O dispositivo deve ser bloqueado sempre que o usuário se afastar, ainda que brevemente;",
+      "q": "Quando o dispositivo deve ser bloqueado manualmente?",
+      "a": "Sempre que o usuário se afastar, ainda que brevemente.",
+      "choices": ["Apenas ao final do expediente.", "Apenas em locais públicos.", "Apenas quando se ausentar por mais de 5 minutos."],
+      "tf": { "s": "O dispositivo só precisa ser bloqueado quando o usuário se afastar por longos períodos.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-041",
+      "section": "3.11.2. Política de Tela Limpa",
+      "page": 8,
+      "quote": "Sessões de videoconferência com informações sensíveis não devem ser realizadas em locais onde terceiros possam ouvir ou visualizar o conteúdo.",
+      "q": "Onde não devem ser realizadas videoconferências com informações sensíveis?",
+      "a": "Em locais onde terceiros possam ouvir ou visualizar o conteúdo.",
+      "choices": ["Em qualquer local fora de casa, sem exceção.", "Apenas em ambientes de coworking pagos.", "Em redes com senha WPA3."],
+      "tf": { "s": "Videoconferências com informações sensíveis não devem ocorrer onde terceiros possam ouvir o conteúdo.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-042",
+      "section": "3.12. Uso da Internet",
+      "page": 9,
+      "quote": "O download de arquivos de fontes não confiáveis é proibido, especialmente executáveis, scripts ou conteúdos que possam representar risco à segurança dos dispositivos.",
+      "q": "É permitido baixar arquivos de fontes não confiáveis?",
+      "a": "Não, especialmente executáveis, scripts ou conteúdos de risco.",
+      "choices": ["Sim, se o antivírus estiver ativo.", "Sim, em dispositivos BYOD.", "Sim, se forem documentos PDF."],
+      "tf": { "s": "O download de executáveis de fontes não confiáveis é proibido.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-043",
+      "section": "3.12. Uso da Internet",
+      "page": 9,
+      "quote": "Informações obtidas por meio de sites não confiáveis devem ser verificadas antes de seu uso em contexto profissional;",
+      "q": "O que deve ser feito com informações obtidas de sites não confiáveis antes do uso profissional?",
+      "a": "Devem ser verificadas.",
+      "choices": ["Devem ser descartadas sempre.", "Podem ser usadas livremente.", "Devem ser aprovadas pelo CTO."],
+      "tf": { "s": "Informações de sites não confiáveis devem ser verificadas antes do uso profissional.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-044",
+      "section": "3.13. Uso da Internet em Home Office",
+      "page": 9,
+      "quote": "É recomendado o uso de redes domésticas com senha forte (WPA2 ou WPA3) e com o firmware do roteador atualizado;",
+      "q": "Quais padrões de senha de rede doméstica são recomendados pela POL.SI.05?",
+      "a": "WPA2 ou WPA3.",
+      "choices": ["WEP ou WPA.", "Rede aberta com VPN.", "WPA ou WEP2."],
+      "tf": { "s": "A POL.SI.05 recomenda redes domésticas com padrão WEP.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-045",
+      "section": "3.13. Uso da Internet em Home Office",
+      "page": 9,
+      "quote": "Em redes Wi-Fi públicas ou abertas, o acesso aos sistemas da AvantSoft deve ocorrer apenas por conexão criptografada (HTTPS) e, no caso de ambientes internos protegidos, pela solução de ZTNA (Zero Trust Network Access) designada pela empresa;",
+      "q": "Em redes Wi-Fi públicas, como deve ocorrer o acesso a ambientes internos protegidos da AvantSoft?",
+      "a": "Pela solução de ZTNA designada pela empresa.",
+      "choices": ["Por conexão HTTP comum.", "Por compartilhamento de rede do celular, sem outros controles.", "Por acesso remoto via RDP aberto."],
+      "tf": { "s": "Em Wi-Fi pública, o acesso aos sistemas deve ocorrer apenas por conexão criptografada (HTTPS).", "v": true },
+      "cloze": { "text": "Ambientes internos protegidos devem ser acessados pela solução de ___ designada pela empresa.", "a": "ZTNA" }
+    },
+    {
+      "id": "POL.SI.05-046",
+      "section": "3.13. Uso da Internet em Home Office",
+      "page": 9,
+      "quote": "Dúvidas sobre os requisitos de segurança da rede devem ser esclarecidas com o Diretor de Operações.",
+      "q": "Com quem devem ser esclarecidas dúvidas sobre os requisitos de segurança da rede em home office?",
+      "a": "Com o Diretor de Operações.",
+      "choices": ["Com o provedor de internet.", "Com o Responsável de RH.", "Com o Líder Técnico."],
+      "tf": { "s": "Dúvidas sobre segurança da rede em home office devem ser esclarecidas com o Responsável de RH.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-047",
+      "section": "3.14. E-mail e Outros Métodos de Troca de Mensagens",
+      "page": 10,
+      "quote": "Ao postar mensagens em canais públicos (redes sociais, fóruns, grupos externos), o colaborador deve deixar claro que as opiniões expressas são pessoais e não representam a posição institucional da AvantSoft.",
+      "q": "Ao postar em canais públicos, o que o colaborador deve deixar claro?",
+      "a": "Que as opiniões expressas são pessoais e não representam a posição institucional da AvantSoft.",
+      "choices": ["Que fala em nome da AvantSoft.", "Seu cargo e salário.", "O nome dos clientes atendidos."],
+      "tf": { "s": "Em canais públicos, o colaborador deve deixar claro que suas opiniões são pessoais.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-048",
+      "section": "3.14. E-mail e Outros Métodos de Troca de Mensagens",
+      "page": 10,
+      "quote": "Informações classificadas como Restrito ou Confidencial não devem ser transmitidas por canais não homologados ou sem a proteção adequada;",
+      "q": "Informações Restritas ou Confidenciais podem ser transmitidas por canais não homologados?",
+      "a": "Não.",
+      "choices": ["Sim, se o destinatário for interno.", "Sim, se forem compactadas.", "Sim, em situações urgentes."],
+      "tf": { "s": "Informações Confidenciais podem ser enviadas por canais não homologados se forem urgentes.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-049",
+      "section": "3.14. E-mail e Outros Métodos de Troca de Mensagens",
+      "page": 10,
+      "quote": "O encaminhamento de correntes, spam ou mensagens não solicitadas é proibido;",
+      "q": "O encaminhamento de correntes ou spam pelos canais corporativos é permitido?",
+      "a": "Não, é proibido.",
+      "choices": ["Sim, entre colegas.", "Sim, fora do horário de trabalho.", "Sim, se não contiver anexos."],
+      "tf": { "s": "O encaminhamento de correntes pelos canais corporativos é proibido.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-050",
+      "section": "3.15. Dispositivos Móveis, Trabalho Remoto e BYOD",
+      "page": 10,
+      "quote": "Os requisitos técnicos mínimos para uso de dispositivos pessoais estão definidos na POL.SI.07 – Política de BYOD;",
+      "q": "Em qual política estão os requisitos técnicos mínimos para uso de dispositivos pessoais?",
+      "a": "POL.SI.07 – Política de BYOD.",
+      "choices": ["POL.SI.06 – Política de Dispositivo Móvel e Trabalho Remoto.", "POL.SI.08 – Política de Senhas.", "POL.SI.10 – Política de Controle de Acesso."],
+      "tf": { "s": "Os requisitos técnicos mínimos para dispositivos pessoais estão na POL.SI.07.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-051",
+      "section": "3.15. Dispositivos Móveis, Trabalho Remoto e BYOD",
+      "page": 10,
+      "quote": "As regras desta Política de Uso Aceitável de Ativos aplicam-se integralmente a dispositivos pessoais utilizados para fins profissionais;",
+      "q": "As regras da POL.SI.05 se aplicam a dispositivos pessoais usados para fins profissionais?",
+      "a": "Sim, integralmente.",
+      "choices": ["Não, apenas a POL.SI.07 se aplica.", "Parcialmente, apenas as regras de senha.", "Somente durante o horário de trabalho."],
+      "tf": { "s": "A POL.SI.05 se aplica integralmente a dispositivos pessoais usados para fins profissionais.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-052",
+      "section": "3.16. Direitos Autorais e Propriedade Intelectual",
+      "page": 10,
+      "quote": "O código-fonte desenvolvido pela AvantSoft para seus clientes é de propriedade intelectual do cliente, conforme definido contratualmente, e não deve ser reutilizado ou compartilhado sem autorização expressa;",
+      "q": "De quem é a propriedade intelectual do código-fonte desenvolvido pela AvantSoft para seus clientes?",
+      "a": "Do cliente, conforme definido contratualmente.",
+      "choices": ["Da AvantSoft.", "Do desenvolvedor que escreveu o código.", "Compartilhada igualmente entre AvantSoft e cliente."],
+      "tf": { "s": "O código-fonte desenvolvido para clientes é propriedade intelectual da AvantSoft.", "v": false },
+      "cloze": { "text": "O código-fonte desenvolvido pela AvantSoft para seus clientes é de propriedade intelectual do ___.", "a": "cliente" }
+    },
+    {
+      "id": "POL.SI.05-053",
+      "section": "3.16. Direitos Autorais e Propriedade Intelectual",
+      "page": 10,
+      "quote": "Softwares livres e de código aberto podem ser utilizados, desde que respeitadas as licenças aplicáveis e conforme a POL.SI.04 – Política de Desenvolvimento Seguro, quando houver impacto em produtos entregues a clientes.",
+      "q": "Softwares livres e de código aberto podem ser utilizados?",
+      "a": "Sim, desde que respeitadas as licenças e conforme a POL.SI.04 quando houver impacto em produtos de clientes.",
+      "choices": ["Não, são proibidos.", "Sim, sem nenhuma restrição.", "Somente com aprovação do cliente em todos os casos."],
+      "tf": { "s": "Software de código aberto pode ser usado desde que respeitadas as licenças aplicáveis.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-054",
+      "section": "3.17. Monitoramento do Uso dos Sistemas de Informação",
+      "page": 11,
+      "quote": "A AvantSoft reserva-se o direito de monitorar o uso dos sistemas de informação, plataformas, repositórios e demais recursos tecnológicos de sua propriedade ou sob sua gestão, com a finalidade exclusiva de garantir a segurança da informação e a conformidade com as políticas internas.",
+      "q": "Com qual finalidade a AvantSoft pode monitorar o uso dos sistemas de informação?",
+      "a": "Exclusivamente para garantir a segurança da informação e a conformidade com as políticas internas.",
+      "choices": ["Para avaliar a produtividade individual.", "Para fins de marketing.", "Para compartilhar dados com parceiros."],
+      "tf": { "s": "A AvantSoft se reserva o direito de monitorar o uso dos sistemas de informação.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-055",
+      "section": "3.17. Monitoramento do Uso dos Sistemas de Informação",
+      "page": 11,
+      "quote": "Dados criados, armazenados, enviados ou recebidos por meio dos sistemas de informação da AvantSoft são considerados ativos da empresa.",
+      "q": "Como são considerados os dados criados, armazenados, enviados ou recebidos pelos sistemas da AvantSoft?",
+      "a": "Como ativos da empresa.",
+      "choices": ["Como propriedade pessoal do usuário.", "Como dados públicos.", "Como propriedade do provedor de nuvem."],
+      "tf": { "s": "Dados trafegados pelos sistemas da AvantSoft são considerados propriedade pessoal do usuário.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-056",
+      "section": "3.18. Incidentes de Segurança",
+      "page": 11,
+      "quote": "deve reportar imediatamente pelo e-mail seguranca@avantsoft.com.br, canal oficial definido no PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança.",
+      "q": "Qual é o canal oficial para reportar incidentes de segurança?",
+      "a": "O e-mail seguranca@avantsoft.com.br.",
+      "choices": ["deploy-monitoring@avantsoft.com.br", "O sistema de chamados do RH.", "Um canal público do Slack."],
+      "tf": { "s": "O canal oficial para reportar incidentes é o e-mail seguranca@avantsoft.com.br.", "v": true },
+      "cloze": { "text": "Incidentes de segurança devem ser reportados pelo e-mail ___.", "a": "seguranca@avantsoft.com.br" }
+    },
+    {
+      "id": "POL.SI.05-057",
+      "section": "3.18. Incidentes de Segurança",
+      "page": 11,
+      "quote": "Em situação urgente, ou quando não for possível usar o e-mail, a comunicação pode ser feita diretamente ao Diretor de Operações por telefone, WhatsApp ou Slack.",
+      "q": "Em situação urgente, ou sem acesso ao e-mail, como reportar um incidente?",
+      "a": "Diretamente ao Diretor de Operações por telefone, WhatsApp ou Slack.",
+      "choices": ["Ao CTO por SMS.", "Ao RH por formulário.", "Aguardar até ter acesso ao e-mail."],
+      "tf": { "s": "Em situação urgente, o incidente pode ser comunicado ao Diretor de Operações por WhatsApp.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-058",
+      "section": "3.18. Incidentes de Segurança",
+      "page": 11,
+      "quote": "Nenhum incidente deve ser omitido ou tratado de forma isolada pelo colaborador.",
+      "q": "O colaborador pode tratar um incidente de forma isolada, sem reportá-lo?",
+      "a": "Não. Nenhum incidente deve ser omitido ou tratado de forma isolada.",
+      "choices": ["Sim, se for de baixo impacto.", "Sim, se resolvido em até 24 horas.", "Sim, se envolver apenas seu próprio dispositivo."],
+      "tf": { "s": "Incidentes de baixo impacto podem ser tratados de forma isolada pelo colaborador.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-059",
+      "section": "4. Gestão de Registros",
+      "page": 12,
+      "quote": "Registros de autorização de acesso aos sistemas (concessão/revogação) | Sistema de chamados | Diretor de Operações | Controle de acesso por usuário e senha; backup. | 3 anos",
+      "q": "Qual é o tempo de retenção dos registros de autorização de acesso aos sistemas (concessão/revogação)?",
+      "a": "3 anos.",
+      "choices": ["1 ano.", "5 anos.", "6 meses."],
+      "tf": { "s": "Os registros de autorização de acesso aos sistemas são mantidos no sistema de chamados.", "v": true }
+    },
+    {
+      "id": "POL.SI.05-060",
+      "section": "4. Gestão de Registros",
+      "page": 12,
+      "quote": "Registros de autorização para instalação de software ou uso de privilégio elevado | Sistema de chamados | Diretor de Operações | Controle de acesso por usuário e senha; backup. | 3 anos",
+      "q": "Qual é o tempo de retenção dos registros de autorização para instalação de software ou uso de privilégio elevado?",
+      "a": "3 anos.",
+      "choices": ["1 ano.", "5 anos.", "2 anos."],
+      "tf": { "s": "Os registros de autorização para instalação de software são retidos por 5 anos.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-061",
+      "section": "4. Gestão de Registros",
+      "page": 12,
+      "quote": "Registro de entrega e devolução de ativos (encerramento de contrato) | Google Drive corporativo | Responsável de RH | Controle de acesso por usuário e senha; backup. | 5 anos",
+      "q": "Qual é o tempo de retenção do registro de entrega e devolução de ativos (encerramento de contrato)?",
+      "a": "5 anos.",
+      "choices": ["3 anos.", "1 ano.", "10 anos."],
+      "tf": { "s": "O registro de entrega e devolução de ativos é retido por 5 anos.", "v": true },
+      "cloze": { "text": "O registro de entrega e devolução de ativos é retido por ___ anos.", "a": "5" }
+    },
+    {
+      "id": "POL.SI.05-062",
+      "section": "4. Gestão de Registros",
+      "page": 12,
+      "quote": "Registro de entrega e devolução de ativos (encerramento de contrato) | Google Drive corporativo | Responsável de RH",
+      "q": "Quem é o responsável pelo registro de entrega e devolução de ativos?",
+      "a": "Responsável de RH.",
+      "choices": ["Diretor de Operações.", "CTO.", "Líder Técnico."],
+      "tf": { "s": "O registro de entrega e devolução de ativos fica no sistema de chamados.", "v": false }
+    },
+    {
+      "id": "POL.SI.05-063",
+      "section": "5. Validade e Gestão de Documentos",
+      "page": 12,
+      "quote": "O proprietário do documento é o Diretor de Operações da AvantSoft, que deve verificar e, se necessário, atualizar o documento pelo menos uma vez a cada 12 meses",
+      "q": "Quem é o proprietário da POL.SI.05 e com que frequência deve revisá-la?",
+      "a": "O Diretor de Operações; pelo menos uma vez a cada 12 meses.",
+      "choices": ["O CTO; a cada 6 meses.", "O Responsável de RH; a cada 12 meses.", "O CEO; a cada 24 meses."],
+      "tf": { "s": "A POL.SI.05 deve ser revisada pelo menos uma vez a cada 12 meses.", "v": true },
+      "cloze": { "text": "O proprietário da POL.SI.05 é o ___.", "a": "Diretor de Operações" }
+    }
+  ]
+}

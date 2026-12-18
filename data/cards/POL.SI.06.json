@@ -1,0 +1,592 @@
+{
+  "doc": "POL.SI.06",
+  "title": "Política de Dispositivo Móvel e Trabalho Remoto",
+  "file": "POL.SI.06 - Política de Dispositivo Móvel e Trabalho Remoto.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações",
+  "cards": [
+    {
+      "id": "POL.SI.06-001",
+      "section": "Histórico de Alterações",
+      "page": 1,
+      "quote": "14/05/2026 0.1 ... Versão inicial, aprovada em 12/08/2026.",
+      "q": "Em que data foi criada a versão inicial (0.1) da POL.SI.06?",
+      "a": "14/05/2026.",
+      "choices": ["12/08/2026.", "16/12/2026.", "30/03/2026."],
+      "tf": { "s": "A versão inicial da POL.SI.06 foi aprovada em 12/08/2026.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-002",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "assegurando a proteção da Confidencialidade, Integridade, Disponibilidade e Privacidade (CIDP) das informações tratadas pela organização.",
+      "q": "O que significa a sigla CIDP na POL.SI.06?",
+      "a": "Confidencialidade, Integridade, Disponibilidade e Privacidade.",
+      "choices": ["Controle, Inventário, Dados e Proteção.", "Confidencialidade, Identidade, Disponibilidade e Proteção.", "Conformidade, Integridade, Documentação e Privacidade."],
+      "tf": { "s": "Na POL.SI.06, o 'P' de CIDP significa Privacidade.", "v": true },
+      "cloze": { "text": "A POL.SI.06 assegura a proteção da Confidencialidade, Integridade, Disponibilidade e ___ (CIDP).", "a": "Privacidade" }
+    },
+    {
+      "id": "POL.SI.06-003",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "abrangendo todos os dispositivos móveis — sejam de propriedade da empresa ou pessoais (BYOD) — utilizados para acessar sistemas, informações ou ambientes corporativos, bem como todas as atividades realizadas em regime de trabalho remoto.",
+      "q": "Quais dispositivos estão abrangidos pela POL.SI.06?",
+      "a": "Todos os dispositivos móveis, da empresa ou pessoais (BYOD), usados para acessar sistemas, informações ou ambientes corporativos.",
+      "choices": ["Apenas dispositivos corporativos.", "Apenas smartphones.", "Apenas dispositivos BYOD."],
+      "tf": { "s": "A POL.SI.06 abrange apenas os dispositivos de propriedade da empresa.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-004",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "Este documento também serve como referência para auditores internos e externos.",
+      "q": "Além dos usuários internos, para quem a POL.SI.06 também serve como referência?",
+      "a": "Para auditores internos e externos.",
+      "choices": ["Para clientes.", "Para fornecedores de hardware.", "Para órgãos de imprensa."],
+      "tf": { "s": "A POL.SI.06 serve como referência para auditores internos e externos.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-005",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "Norma ABNT NBR ISO/IEC 27001:2022 – Cláusulas A.6.7 (Trabalho remoto), A.6.8 (Relato de eventos de segurança da informação) e A.8.1 (Dispositivos de usuário final).",
+      "q": "Qual controle da ISO/IEC 27001:2022 trata de Trabalho remoto, segundo a POL.SI.06?",
+      "a": "A.6.7.",
+      "choices": ["A.6.8.", "A.8.1.", "A.5.10."],
+      "tf": { "s": "Segundo a POL.SI.06, o controle A.8.1 trata de Dispositivos de usuário final.", "v": true },
+      "cloze": { "text": "O controle A.6.8 da ISO/IEC 27001:2022 trata de ___ de eventos de segurança da informação.", "a": "Relato" }
+    },
+    {
+      "id": "POL.SI.06-006",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "Dispositivo móvel: qualquer equipamento portátil utilizado para acessar informações ou sistemas corporativos, incluindo notebooks, laptops, desktops pessoais, smartphones e tablets.",
+      "q": "Desktops pessoais estão incluídos na definição de dispositivo móvel da POL.SI.06?",
+      "a": "Sim.",
+      "choices": ["Não, apenas notebooks.", "Não, apenas smartphones e tablets.", "Somente se tiverem Wi-Fi."],
+      "tf": { "s": "A definição de dispositivo móvel da POL.SI.06 inclui desktops pessoais.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-007",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "BYOD (Bring Your Own Device): dispositivo de propriedade pessoal do colaborador utilizado para fins de trabalho, mediante autorização formal da AvantSoft.",
+      "q": "O que é BYOD segundo a POL.SI.06?",
+      "a": "Dispositivo de propriedade pessoal do colaborador usado para fins de trabalho, mediante autorização formal da AvantSoft.",
+      "choices": ["Equipamento da AvantSoft fornecido ao colaborador.", "Solução de gerenciamento de dispositivos móveis.", "Modelo de acesso seguro à rede baseado em confiança zero."],
+      "tf": { "s": "O uso de BYOD não requer autorização formal da AvantSoft.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-008",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "MDM (Mobile Device Management): solução de gerenciamento de dispositivos móveis adotada pela AvantSoft para aplicação remota de políticas de segurança, monitoramento e configuração de equipamentos.",
+      "q": "O que é MDM?",
+      "a": "Mobile Device Management: solução de gerenciamento de dispositivos para aplicação remota de políticas de segurança, monitoramento e configuração.",
+      "choices": ["Um modelo de acesso à rede baseado em confiança zero.", "Um mecanismo de criptografia de disco.", "Um antivírus para dispositivos pessoais."],
+      "tf": { "s": "O MDM é usado para aplicação remota de políticas de segurança nos equipamentos.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-009",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "ZTNA (Zero Trust Network Access): modelo de acesso seguro à rede baseado no princípio de “confiança zero”, que verifica continuamente a identidade e o contexto do dispositivo antes de conceder acesso a recursos corporativos.",
+      "q": "O que o ZTNA verifica continuamente antes de conceder acesso a recursos corporativos?",
+      "a": "A identidade e o contexto do dispositivo.",
+      "choices": ["Apenas a senha do usuário.", "Apenas o endereço IP.", "Apenas o horário de acesso."],
+      "tf": { "s": "O ZTNA verifica continuamente a identidade e o contexto do dispositivo.", "v": true },
+      "cloze": { "text": "ZTNA significa Zero Trust Network ___.", "a": "Access" }
+    },
+    {
+      "id": "POL.SI.06-010",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "Criptografia de disco: mecanismo de proteção que garante que todos os dados armazenados no dispositivo permaneçam ilegíveis em caso de perda, furto ou acesso físico não autorizado.",
+      "q": "Qual é a finalidade da criptografia de disco, segundo a POL.SI.06?",
+      "a": "Garantir que os dados do dispositivo permaneçam ilegíveis em caso de perda, furto ou acesso físico não autorizado.",
+      "choices": ["Acelerar o desempenho do dispositivo.", "Permitir o acesso remoto ao dispositivo.", "Bloquear sites maliciosos."],
+      "tf": { "s": "A criptografia de disco torna os dados ilegíveis em caso de perda ou furto.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-011",
+      "section": "4.1. Dispositivos no Escopo",
+      "page": 4,
+      "quote": "Todos os dispositivos utilizados para fins de trabalho — sejam corporativos ou BYOD — devem estar registrados na ferramenta de controle do inventário de ativos.",
+      "q": "Quais dispositivos devem estar registrados na ferramenta de controle do inventário de ativos?",
+      "a": "Todos os usados para fins de trabalho, corporativos ou BYOD.",
+      "choices": ["Apenas os corporativos.", "Apenas os BYOD.", "Apenas notebooks."],
+      "tf": { "s": "Dispositivos BYOD não precisam ser registrados no inventário de ativos.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-012",
+      "section": "4.2. Regras de Proteção para Dispositivos",
+      "page": 4,
+      "quote": "Dispositivos corporativos: possuir a solução de MDM (Mobile Device Management) da AvantSoft instalada e ativa, configurada e gerenciada pelo CTO ou pelo responsável de TI designado.",
+      "q": "Quem configura e gerencia o MDM nos dispositivos corporativos?",
+      "a": "O CTO ou o responsável de TI designado.",
+      "choices": ["O Responsável de RH.", "O próprio colaborador.", "O Diretor de Operações."],
+      "tf": { "s": "O MDM dos dispositivos corporativos é configurado e gerenciado pelo Responsável de RH.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-013",
+      "section": "4.2. Regras de Proteção para Dispositivos",
+      "page": 5,
+      "quote": "Quando o MDM não for compatível com o equipamento, aplicam-se os requisitos dos dispositivos pessoais.",
+      "q": "O que se aplica quando o MDM não é compatível com um dispositivo corporativo?",
+      "a": "Os requisitos dos dispositivos pessoais.",
+      "choices": ["O dispositivo fica dispensado de controles.", "O dispositivo deve ser descartado.", "Os requisitos de servidores de produção."],
+      "tf": { "s": "Quando o MDM não for compatível, aplicam-se os requisitos dos dispositivos pessoais.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-014",
+      "section": "4.2. Regras de Proteção para Dispositivos",
+      "page": 5,
+      "quote": "Dispositivos pessoais (BYOD): possuir o antivírus corporativo fornecido pela AvantSoft instalado, ativo e atualizado, conforme a POL.SI.07 – Política de BYOD.",
+      "q": "Qual proteção os dispositivos pessoais (BYOD) devem possuir?",
+      "a": "O antivírus corporativo fornecido pela AvantSoft, instalado, ativo e atualizado.",
+      "choices": ["Qualquer antivírus gratuito.", "Apenas o firewall do sistema operacional.", "O MDM corporativo obrigatoriamente."],
+      "tf": { "s": "Dispositivos BYOD devem ter o antivírus corporativo fornecido pela AvantSoft.", "v": true },
+      "cloze": { "text": "Dispositivos BYOD devem possuir o ___ corporativo fornecido pela AvantSoft.", "a": "antivírus" }
+    },
+    {
+      "id": "POL.SI.06-015",
+      "section": "4.2. Regras de Proteção para Dispositivos",
+      "page": 5,
+      "quote": "Possuir criptografia de disco completa habilitada (FileVault para macOS, BitLocker para Windows ou equivalente para Linux).",
+      "q": "Qual ferramenta de criptografia de disco é citada para Windows?",
+      "a": "BitLocker.",
+      "choices": ["FileVault.", "LUKS.", "VeraCrypt."],
+      "tf": { "s": "O FileVault é a ferramenta de criptografia de disco citada para Windows.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-016",
+      "section": "4.2. Regras de Proteção para Dispositivos",
+      "page": 5,
+      "quote": "Possuir criptografia de disco completa habilitada (FileVault para macOS, BitLocker para Windows ou equivalente para Linux).",
+      "q": "Qual ferramenta de criptografia de disco é citada para macOS?",
+      "a": "FileVault.",
+      "choices": ["BitLocker.", "Gatekeeper.", "Time Machine."],
+      "tf": { "s": "O FileVault é citado como criptografia de disco para macOS.", "v": true },
+      "cloze": { "text": "Para macOS, a criptografia de disco citada é o ___.", "a": "FileVault" }
+    },
+    {
+      "id": "POL.SI.06-017",
+      "section": "4.2. Regras de Proteção para Dispositivos",
+      "page": 5,
+      "quote": "Nos dispositivos pessoais, a criptografia é comprovada pelo colaborador, conforme a POL.SI.07.",
+      "q": "Nos dispositivos pessoais, quem comprova a criptografia de disco?",
+      "a": "O colaborador.",
+      "choices": ["O MDM automaticamente.", "O CTO.", "Um auditor externo."],
+      "tf": { "s": "Nos dispositivos pessoais, a criptografia de disco é comprovada pelo próprio colaborador.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-018",
+      "section": "4.2. Regras de Proteção para Dispositivos",
+      "page": 5,
+      "quote": "Possuir proteção por senha, PIN, biometria ou outro mecanismo de bloqueio de tela, com bloqueio automático após período máximo de 5 minutos de inatividade.",
+      "q": "Após quanto tempo máximo de inatividade o dispositivo deve bloquear automaticamente?",
+      "a": "5 minutos.",
+      "choices": ["10 minutos.", "15 minutos.", "1 minuto."],
+      "tf": { "s": "O bloqueio automático deve ocorrer após no máximo 15 minutos de inatividade.", "v": false },
+      "cloze": { "text": "O bloqueio automático deve ocorrer após período máximo de ___ minutos de inatividade.", "a": "5" }
+    },
+    {
+      "id": "POL.SI.06-019",
+      "section": "4.2. Regras de Proteção para Dispositivos",
+      "page": 5,
+      "quote": "Manter o sistema operacional atualizado com os patches de segurança mais recentes disponíveis.",
+      "q": "Qual requisito se aplica ao sistema operacional dos dispositivos?",
+      "a": "Mantê-lo atualizado com os patches de segurança mais recentes disponíveis.",
+      "choices": ["Atualizá-lo apenas uma vez por ano.", "Usar sempre a versão beta mais recente.", "Desativar atualizações automáticas."],
+      "tf": { "s": "O sistema operacional deve ser mantido atualizado com os patches de segurança mais recentes.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-020",
+      "section": "4.2. Regras de Proteção para Dispositivos",
+      "page": 5,
+      "quote": "Não possuir softwares piratas, não licenciados ou de origem desconhecida instalados.",
+      "q": "Quais softwares não podem estar instalados nos dispositivos de trabalho?",
+      "a": "Softwares piratas, não licenciados ou de origem desconhecida.",
+      "choices": ["Softwares de código aberto.", "Navegadores de internet.", "Clientes de videoconferência."],
+      "tf": { "s": "Softwares de origem desconhecida podem ser instalados se o antivírus estiver ativo.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-021",
+      "section": "4.3. Responsabilidades sobre Dispositivos Corporativos",
+      "page": 5,
+      "quote": "Comunicar imediatamente, pelo e-mail seguranca@avantsoft.com.br, qualquer perda, furto, dano, mau funcionamento ou suspeita de comprometimento do equipamento.",
+      "q": "Como comunicar a perda ou furto de um dispositivo corporativo?",
+      "a": "Imediatamente, pelo e-mail seguranca@avantsoft.com.br.",
+      "choices": ["Ao RH em até 5 dias úteis.", "Ao CTO na próxima reunião.", "Por formulário no Google Drive."],
+      "tf": { "s": "A perda de um dispositivo corporativo deve ser comunicada imediatamente pelo e-mail seguranca@avantsoft.com.br.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-022",
+      "section": "4.3. Responsabilidades sobre Dispositivos Corporativos",
+      "page": 5,
+      "quote": "Não compartilhar o dispositivo com terceiros, familiares ou pessoas não autorizadas.",
+      "q": "O colaborador pode compartilhar o dispositivo corporativo com familiares?",
+      "a": "Não.",
+      "choices": ["Sim, fora do horário de trabalho.", "Sim, com uma conta separada.", "Sim, se o MDM estiver ativo."],
+      "tf": { "s": "O dispositivo corporativo pode ser usado por familiares com conta separada.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-023",
+      "section": "4.3. Responsabilidades sobre Dispositivos Corporativos",
+      "page": 5,
+      "quote": "Devolver o equipamento à empresa em caso de desligamento, término de contrato ou quando solicitado pela Direção.",
+      "q": "Em que situações o colaborador deve devolver o equipamento corporativo?",
+      "a": "Em caso de desligamento, término de contrato ou quando solicitado pela Direção.",
+      "choices": ["Apenas no desligamento.", "Apenas a cada 2 anos para troca.", "Apenas se o equipamento quebrar."],
+      "tf": { "s": "O equipamento corporativo deve ser devolvido quando solicitado pela Direção.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-024",
+      "section": "4.3. Responsabilidades sobre Dispositivos Corporativos",
+      "page": 5,
+      "quote": "Os dispositivos fornecidos pela AvantSoft são de propriedade exclusiva da empresa e devem ser utilizados prioritariamente para atividades profissionais.",
+      "q": "De quem é a propriedade dos dispositivos fornecidos pela AvantSoft?",
+      "a": "Exclusivamente da empresa.",
+      "choices": ["Do colaborador após 1 ano.", "Compartilhada entre empresa e colaborador.", "Do fornecedor do equipamento."],
+      "tf": { "s": "Os dispositivos fornecidos pela AvantSoft são de propriedade exclusiva da empresa.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-025",
+      "section": "4.4. Dispositivos Pessoais (BYOD)",
+      "page": 5,
+      "quote": "Autorização do Diretor de Operações, conforme o processo da POL.SI.07 – Política de BYOD.",
+      "q": "Quem autoriza o uso de dispositivos pessoais (BYOD)?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O Responsável de RH.", "O Líder Técnico."],
+      "tf": { "s": "O uso de BYOD é autorizado pelo CTO.", "v": false },
+      "cloze": { "text": "O uso de BYOD requer autorização do ___.", "a": "Diretor de Operações" }
+    },
+    {
+      "id": "POL.SI.06-026",
+      "section": "4.4. Dispositivos Pessoais (BYOD)",
+      "page": 6,
+      "quote": "Registro do equipamento no FOR.SI.03 – Inventário de Ativos.",
+      "q": "Em qual formulário o equipamento BYOD deve ser registrado?",
+      "a": "FOR.SI.03 – Inventário de Ativos.",
+      "choices": ["FOR.SI.05 – Checklist de Segurança para Início de Projeto.", "FOR.SI.04 – SOA.", "FOR.SI.02 – Tabela de Avaliação e Tratamento de Riscos."],
+      "tf": { "s": "O BYOD deve ser registrado no FOR.SI.03 – Inventário de Ativos.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-027",
+      "section": "5.1. Modelo Operacional",
+      "page": 6,
+      "quote": "A AvantSoft opera integralmente no modelo 100% remoto (home office), sem dependência operacional de sede física",
+      "q": "Qual é o modelo operacional da AvantSoft segundo a POL.SI.06?",
+      "a": "100% remoto (home office), sem dependência de sede física.",
+      "choices": ["Híbrido, com 2 dias presenciais.", "Presencial com home office eventual.", "Remoto apenas para desenvolvedores."],
+      "tf": { "s": "A AvantSoft opera 100% remoto, sem dependência operacional de sede física.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-028",
+      "section": "5.1. Modelo Operacional",
+      "page": 6,
+      "quote": "O trabalho remoto é autorizado para todos os colaboradores e prestadores de serviço da AvantSoft, sem exceção, conforme o modelo operacional da empresa.",
+      "q": "Para quem o trabalho remoto é autorizado?",
+      "a": "Para todos os colaboradores e prestadores de serviço, sem exceção.",
+      "choices": ["Apenas para colaboradores CLT.", "Apenas mediante aprovação individual do Diretor de Operações.", "Apenas para a equipe de desenvolvimento."],
+      "tf": { "s": "O trabalho remoto depende de aprovação individual de cada colaborador.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-029",
+      "section": "5.2.1. Ambiente Físico de Trabalho",
+      "page": 6,
+      "quote": "Não imprimir documentos confidenciais ou restritos no ambiente doméstico, salvo autorização formal do Diretor de Operações.",
+      "q": "É permitido imprimir documentos confidenciais ou restritos no ambiente doméstico?",
+      "a": "Não, salvo autorização formal do Diretor de Operações.",
+      "choices": ["Sim, livremente.", "Sim, com autorização do CTO.", "Sim, se destruídos no mesmo dia."],
+      "tf": { "s": "A impressão de documentos confidenciais em casa requer autorização formal do Diretor de Operações.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-030",
+      "section": "5.2.1. Ambiente Físico de Trabalho",
+      "page": 6,
+      "quote": "Garantir que a tela do dispositivo não fique exposta a áreas de circulação ou a câmeras de terceiros durante reuniões ou atividades sensíveis.",
+      "q": "A que a tela do dispositivo não deve ficar exposta durante reuniões ou atividades sensíveis?",
+      "a": "A áreas de circulação ou a câmeras de terceiros.",
+      "choices": ["À luz solar direta.", "A outros monitores do colaborador.", "À webcam do próprio dispositivo."],
+      "tf": { "s": "A tela não deve ficar exposta a câmeras de terceiros durante atividades sensíveis.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-031",
+      "section": "5.2.1. Ambiente Físico de Trabalho",
+      "page": 6,
+      "quote": "Utilizar um ambiente reservado, que minimize o risco de visualização de informações confidenciais por terceiros ou familiares.",
+      "q": "Que tipo de ambiente deve ser usado para o trabalho remoto?",
+      "a": "Um ambiente reservado, que minimize o risco de visualização de informações por terceiros ou familiares.",
+      "choices": ["Qualquer cômodo da casa.", "Preferencialmente cafeterias.", "Áreas comuns do condomínio."],
+      "tf": { "s": "O trabalho remoto deve ocorrer em ambiente reservado.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-032",
+      "section": "5.2.2. Conectividade e Acesso à Rede",
+      "page": 6,
+      "quote": "Os serviços em nuvem usados no trabalho são acessados por conexão criptografada (HTTPS).",
+      "q": "Como são acessados os serviços em nuvem usados no trabalho?",
+      "a": "Por conexão criptografada (HTTPS).",
+      "choices": ["Por HTTP.", "Por FTP.", "Por Telnet."],
+      "tf": { "s": "Os serviços em nuvem usados no trabalho são acessados por HTTPS.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-033",
+      "section": "5.2.2. Conectividade e Acesso à Rede",
+      "page": 7,
+      "quote": "Garantir que a rede Wi-Fi doméstica esteja protegida por senha forte (WPA2 ou superior) e com firmware do roteador atualizado.",
+      "q": "Qual é o padrão mínimo de proteção exigido para a rede Wi-Fi doméstica?",
+      "a": "WPA2 ou superior, com senha forte.",
+      "choices": ["WEP.", "WPA.", "Rede aberta com HTTPS."],
+      "tf": { "s": "A rede Wi-Fi doméstica deve usar no mínimo WPA, com senha forte.", "v": false },
+      "cloze": { "text": "A rede Wi-Fi doméstica deve ser protegida por senha forte (___ ou superior).", "a": "WPA2" }
+    },
+    {
+      "id": "POL.SI.06-034",
+      "section": "5.2.2. Conectividade e Acesso à Rede",
+      "page": 7,
+      "quote": "Não compartilhar credenciais de acesso, tokens, certificados ou chaves com terceiros ou outros colaboradores.",
+      "q": "É permitido compartilhar tokens ou certificados com outros colaboradores?",
+      "a": "Não.",
+      "choices": ["Sim, se forem do mesmo projeto.", "Sim, com autorização do Líder Técnico.", "Sim, em situações urgentes."],
+      "tf": { "s": "Tokens e certificados podem ser compartilhados com colaboradores do mesmo projeto.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-035",
+      "section": "5.2.3. Proteção de Informações",
+      "page": 7,
+      "quote": "Não armazenar informações confidenciais ou restritas em serviços de armazenamento em nuvem pessoais (Google Drive pessoal, Dropbox pessoal, OneDrive pessoal ou similares).",
+      "q": "Informações confidenciais podem ser armazenadas em um Dropbox pessoal?",
+      "a": "Não.",
+      "choices": ["Sim, se a pasta for privada.", "Sim, se criptografadas.", "Sim, temporariamente."],
+      "tf": { "s": "É proibido armazenar informações confidenciais em Google Drive pessoal.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-036",
+      "section": "5.2.3. Proteção de Informações",
+      "page": 7,
+      "quote": "Utilizar exclusivamente os repositórios, ferramentas e ambientes autorizados pela AvantSoft para armazenamento e compartilhamento de informações corporativas (GitHub, Google Workspace corporativo, Jira, Slack corporativo).",
+      "q": "Quais ferramentas são citadas como autorizadas para armazenamento e compartilhamento de informações corporativas?",
+      "a": "GitHub, Google Workspace corporativo, Jira e Slack corporativo.",
+      "choices": ["Dropbox pessoal, WhatsApp e Gmail pessoal.", "OneDrive pessoal, Trello e Telegram.", "Pen drives, HDs externos e e-mail pessoal."],
+      "tf": { "s": "O Jira está entre as ferramentas autorizadas citadas na POL.SI.06.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-037",
+      "section": "5.2.3. Proteção de Informações",
+      "page": 7,
+      "quote": "Não transferir dados corporativos ou de clientes para dispositivos não autorizados, mídias externas (pen drives, HDs externos) ou contas pessoais de e-mail.",
+      "q": "Para onde é proibido transferir dados corporativos ou de clientes?",
+      "a": "Para dispositivos não autorizados, mídias externas (pen drives, HDs externos) ou contas pessoais de e-mail.",
+      "choices": ["Para o Google Workspace corporativo.", "Para o GitHub da empresa.", "Para o Slack corporativo."],
+      "tf": { "s": "É permitido enviar dados de clientes para o e-mail pessoal do colaborador.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-038",
+      "section": "5.2.3. Proteção de Informações",
+      "page": 7,
+      "quote": "Cumprir as obrigações de sigilo e confidencialidade estabelecidas no Acordo de Não Divulgação (NDA) e nos contratos de trabalho ou prestação de serviço.",
+      "q": "Em quais instrumentos estão as obrigações de sigilo e confidencialidade que o colaborador remoto deve cumprir?",
+      "a": "No Acordo de Não Divulgação (NDA) e nos contratos de trabalho ou prestação de serviço.",
+      "choices": ["Apenas no código de conduta.", "Apenas na POL.SI.06.", "No FOR.SI.03."],
+      "tf": { "s": "O colaborador remoto deve cumprir as obrigações do NDA.", "v": true },
+      "cloze": { "text": "As obrigações de sigilo estão no Acordo de Não Divulgação (___).", "a": "NDA" }
+    },
+    {
+      "id": "POL.SI.06-039",
+      "section": "5.3. Políticas Complementares ao Trabalho Remoto",
+      "page": 7,
+      "quote": "POL.SI.07 – Política de BYOD (quando aplicável ao dispositivo utilizado).",
+      "q": "Quando a POL.SI.07 – Política de BYOD é complementar ao trabalho remoto?",
+      "a": "Quando aplicável ao dispositivo utilizado.",
+      "choices": ["Sempre, para todos os colaboradores.", "Nunca, ela é independente.", "Apenas para prestadores PJ."],
+      "tf": { "s": "A POL.SI.05 é uma das políticas complementares ao trabalho remoto.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-040",
+      "section": "6.1. Exemplos de Incidentes que Devem Ser Reportados",
+      "page": 8,
+      "quote": "Falha, mau funcionamento ou desativação involuntária do MDM, antivírus, ZTNA ou criptografia de disco.",
+      "q": "A desativação involuntária do antivírus ou do MDM deve ser reportada como incidente?",
+      "a": "Sim.",
+      "choices": ["Não, basta reativar.", "Somente se durar mais de 24 horas.", "Somente em dispositivos corporativos."],
+      "tf": { "s": "A falha ou desativação involuntária do ZTNA é um exemplo de incidente a reportar.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-041",
+      "section": "6.1. Exemplos de Incidentes que Devem Ser Reportados",
+      "page": 8,
+      "quote": "Queda prolongada de energia elétrica ou de conectividade de internet que impeça a continuidade de atividades críticas.",
+      "q": "Uma queda prolongada de energia ou internet deve ser reportada como incidente?",
+      "a": "Sim, quando impedir a continuidade de atividades críticas.",
+      "choices": ["Não, nunca.", "Somente se durar mais de uma semana.", "Somente ao provedor de internet."],
+      "tf": { "s": "Queda prolongada de internet que impeça atividades críticas deve ser reportada.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-042",
+      "section": "6.1. Exemplos de Incidentes que Devem Ser Reportados",
+      "page": 8,
+      "quote": "Recebimento de e-mails, mensagens ou links suspeitos de phishing ou engenharia social.",
+      "q": "O recebimento de um e-mail suspeito de phishing deve ser reportado?",
+      "a": "Sim.",
+      "choices": ["Não, basta apagar.", "Somente se o link for clicado.", "Somente se vier de um cliente."],
+      "tf": { "s": "Basta apagar e-mails suspeitos de phishing, sem necessidade de reportá-los.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-043",
+      "section": "6.1. Exemplos de Incidentes que Devem Ser Reportados",
+      "page": 8,
+      "quote": "Tentativa de acesso não autorizado à rede doméstica ou ao dispositivo por terceiros.",
+      "q": "Uma tentativa de acesso não autorizado à rede doméstica do colaborador deve ser reportada?",
+      "a": "Sim.",
+      "choices": ["Não, a rede doméstica é responsabilidade pessoal.", "Somente se a invasão for concluída.", "Somente ao provedor de internet."],
+      "tf": { "s": "Tentativas de acesso não autorizado à rede doméstica devem ser reportadas.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-044",
+      "section": "6.2. Como Reportar Incidentes",
+      "page": 8,
+      "quote": "Enviar o relato o mais rápido possível após a identificação do evento, com descrição, data, hora e evidências disponíveis.",
+      "q": "Quais informações o relato de incidente deve conter?",
+      "a": "Descrição, data, hora e evidências disponíveis.",
+      "choices": ["Apenas o nome do colaborador.", "Apenas a data.", "O número de série do dispositivo e a senha."],
+      "tf": { "s": "O relato de incidente deve conter descrição, data, hora e evidências disponíveis.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-045",
+      "section": "6.2. Como Reportar Incidentes",
+      "page": 8,
+      "quote": "Em situação urgente, ou quando não for possível usar o e-mail, comunicar diretamente o Diretor de Operações por telefone, WhatsApp ou Slack.",
+      "q": "Em situação urgente, quem deve ser comunicado diretamente por telefone, WhatsApp ou Slack?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O Responsável de RH.", "O Líder Técnico."],
+      "tf": { "s": "Em situação urgente, o colaborador deve comunicar diretamente o CTO por telefone.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-046",
+      "section": "6.2. Como Reportar Incidentes",
+      "page": 8,
+      "quote": "Não tentar resolver incidentes de segurança por conta própria sem orientação do Diretor de Operações ou do CTO.",
+      "q": "O colaborador deve tentar resolver incidentes de segurança por conta própria?",
+      "a": "Não, sem orientação do Diretor de Operações ou do CTO.",
+      "choices": ["Sim, sempre que souber como.", "Sim, se for um incidente simples.", "Sim, antes de reportar."],
+      "tf": { "s": "O colaborador não deve tentar resolver incidentes por conta própria sem orientação.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-047",
+      "section": "6.2. Como Reportar Incidentes",
+      "page": 8,
+      "quote": "O Diretor de Operações registra cada relato no sistema de chamados e é responsável por garantir que todos os incidentes reportados sejam avaliados, tratados e documentados",
+      "q": "Quem registra cada relato de incidente no sistema de chamados?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O próprio colaborador.", "O CTO.", "O Responsável de RH."],
+      "tf": { "s": "O Diretor de Operações registra cada relato de incidente no sistema de chamados.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-048",
+      "section": "7. Papéis e Responsabilidades",
+      "page": 9,
+      "quote": "CTO / Responsável de TI | Administrar a solução de MDM (Mosyle); configurar e monitorar a solução de ZTNA",
+      "q": "Qual é a solução de MDM citada na POL.SI.06?",
+      "a": "Mosyle.",
+      "choices": ["Intune.", "Jamf.", "Kandji."],
+      "tf": { "s": "A solução de MDM administrada pelo CTO é o Mosyle.", "v": true },
+      "cloze": { "text": "A solução de MDM administrada pelo CTO / Responsável de TI é o ___.", "a": "Mosyle" }
+    },
+    {
+      "id": "POL.SI.06-049",
+      "section": "7. Papéis e Responsabilidades",
+      "page": 9,
+      "quote": "CTO / Responsável de TI | Administrar a solução de MDM (Mosyle); configurar e monitorar a solução de ZTNA",
+      "q": "Quem configura e monitora a solução de ZTNA?",
+      "a": "CTO / Responsável de TI.",
+      "choices": ["Diretor de Operações.", "Responsável de RH.", "Colaboradores e Prestadores de Serviço."],
+      "tf": { "s": "O Responsável de RH configura e monitora a solução de ZTNA.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-050",
+      "section": "7. Papéis e Responsabilidades",
+      "page": 9,
+      "quote": "Responsável de RH | Registrar os dispositivos no inventário de ativos; acompanhar mensalmente a atualização dos dispositivos corporativos no MDM; administrar o console do antivírus corporativo dos dispositivos pessoais e conferir a comprovação da criptografia de disco.",
+      "q": "Com que frequência o Responsável de RH acompanha a atualização dos dispositivos corporativos no MDM?",
+      "a": "Mensalmente.",
+      "choices": ["Semanalmente.", "Trimestralmente.", "Anualmente."],
+      "tf": { "s": "O Responsável de RH acompanha mensalmente a atualização dos dispositivos corporativos no MDM.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-051",
+      "section": "7. Papéis e Responsabilidades",
+      "page": 9,
+      "quote": "Responsável de RH | ... administrar o console do antivírus corporativo dos dispositivos pessoais e conferir a comprovação da criptografia de disco.",
+      "q": "Quem administra o console do antivírus corporativo dos dispositivos pessoais?",
+      "a": "O Responsável de RH.",
+      "choices": ["O CTO / Responsável de TI.", "O Diretor de Operações.", "O próprio colaborador."],
+      "tf": { "s": "O CTO administra o console do antivírus corporativo dos dispositivos pessoais.", "v": false }
+    },
+    {
+      "id": "POL.SI.06-052",
+      "section": "7. Papéis e Responsabilidades",
+      "page": 9,
+      "quote": "Responsável de RH | Registrar os dispositivos no inventário de ativos",
+      "q": "Quem registra os dispositivos no inventário de ativos?",
+      "a": "O Responsável de RH.",
+      "choices": ["O CTO.", "O próprio colaborador.", "O Líder Técnico."],
+      "tf": { "s": "O Responsável de RH registra os dispositivos no inventário de ativos.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-053",
+      "section": "7. Papéis e Responsabilidades",
+      "page": 9,
+      "quote": "Diretor de Operações (Gestor do SGSI) | Coordenar a implementação e o cumprimento desta política; monitorar a conformidade dos dispositivos; gerenciar incidentes de segurança; manter o inventário de ativos atualizado; conduzir ações de conscientização; revisar esta política periodicamente.",
+      "q": "Qual papel gerencia os incidentes de segurança segundo a POL.SI.06?",
+      "a": "Diretor de Operações (Gestor do SGSI).",
+      "choices": ["CTO / Responsável de TI.", "Responsável de RH.", "Alta Direção (CEO)."],
+      "tf": { "s": "O Diretor de Operações é responsável por manter o inventário de ativos atualizado.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-054",
+      "section": "7. Papéis e Responsabilidades",
+      "page": 9,
+      "quote": "Alta Direção (CEO) | Aprovar esta política; garantir recursos adequados para implementação dos controles de segurança em dispositivos e trabalho remoto; apoiar ações de conscientização.",
+      "q": "Quem aprova a POL.SI.06?",
+      "a": "A Alta Direção (CEO).",
+      "choices": ["O Diretor de Operações.", "O CTO.", "O Responsável de RH."],
+      "tf": { "s": "A Alta Direção (CEO) aprova a POL.SI.06.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-055",
+      "section": "8. Gestão de Registros",
+      "page": 9,
+      "quote": "Registros de incidentes de segurança (sistema de chamados) | Sistema de gestão de chamados | Diretor de Operações | Controle de acesso; logs de auditoria; backup | 3 anos",
+      "q": "Qual é o tempo de retenção dos registros de incidentes de segurança?",
+      "a": "3 anos.",
+      "choices": ["1 ano.", "5 anos.", "6 meses."],
+      "tf": { "s": "Os registros de incidentes de segurança são retidos por 1 ano.", "v": false },
+      "cloze": { "text": "Os registros de incidentes de segurança são retidos por ___ anos.", "a": "3" }
+    },
+    {
+      "id": "POL.SI.06-056",
+      "section": "8. Gestão de Registros",
+      "page": 9,
+      "quote": "Anexo Contratual de Segurança assinado | Google Drive corporativo | Responsável de RH | Controle de acesso por usuário e senha; backup periódico | 3 anos após término do contrato",
+      "q": "Qual é o tempo de retenção do Anexo Contratual de Segurança assinado?",
+      "a": "3 anos após o término do contrato.",
+      "choices": ["3 anos a partir da assinatura.", "5 anos após o término do contrato.", "1 ano após o término do contrato."],
+      "tf": { "s": "O Anexo Contratual de Segurança assinado fica sob responsabilidade do Responsável de RH.", "v": true }
+    },
+    {
+      "id": "POL.SI.06-057",
+      "section": "9. Validade e Gestão de Documentos",
+      "page": 10,
+      "quote": "O proprietário do documento é o Diretor de Operações da AvantSoft, que deve verificar e, se necessário, atualizar o documento pelo menos uma vez a cada 12 meses",
+      "q": "Quem é o proprietário da POL.SI.06 e com que frequência deve revisá-la?",
+      "a": "O Diretor de Operações; pelo menos uma vez a cada 12 meses.",
+      "choices": ["O CTO; a cada 6 meses.", "O Responsável de RH; a cada 12 meses.", "A Alta Direção; a cada 24 meses."],
+      "tf": { "s": "O proprietário da POL.SI.06 é o CTO.", "v": false },
+      "cloze": { "text": "A POL.SI.06 deve ser revisada pelo menos uma vez a cada ___ meses.", "a": "12" }
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "doc": "POL.SI.16",
+  "title": "Política para Uso de Controles Criptográficos",
+  "file": "POL.SI.16 - Politica para Uso de Controles Criptograficos - AvantSoft.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Gestor do SGSI",
+  "cards": [
+    {
+      "id": "POL.SI.16-001",
+      "section": "1.1. Finalidade",
+      "page": 2,
+      "quote": "O objetivo desta Política é estabelecer as diretrizes e os requisitos para o uso de controles e chaves criptográficas na AvantSoft, assegurando a proteção da confidencialidade, da integridade, da autenticidade e, quando aplicável, do não repúdio das informações tratadas pela organização.",
+      "q": "Quais propriedades da informação a Política de Controles Criptográficos visa proteger?",
+      "a": "Confidencialidade, integridade, autenticidade e, quando aplicável, não repúdio.",
+      "choices": [
+        "Apenas disponibilidade.",
+        "Disponibilidade, rastreabilidade e privacidade.",
+        "Somente confidencialidade."
+      ],
+      "tf": {
+        "s": "A POL.SI.16 visa proteger, quando aplicável, o não repúdio das informações.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-002",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Esta Política aplica-se ao SGSI da AvantSoft, no escopo definido no DOC.SI.01 – Manual de Gestão do SGSI, e abrange todos os sistemas, ambientes, dispositivos e ferramentas em nuvem utilizados nos processos de desenvolvimento, manutenção e entrega de software, considerando que a operação da AvantSoft é 100% remota e integralmente baseada em serviços de nuvem (IaaS, PaaS e SaaS).",
+      "q": "Qual documento define o escopo do SGSI ao qual a POL.SI.16 se aplica?",
+      "a": "DOC.SI.01 – Manual de Gestão do SGSI.",
+      "choices": [
+        "DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos.",
+        "POL.SI.01 – Política de Segurança da Informação.",
+        "PRC.SI.01 – Procedimento de Documentação e Controle de Registros."
+      ],
+      "tf": {
+        "s": "A POL.SI.16 considera que a operação da AvantSoft é 100% remota e baseada em serviços de nuvem.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-003",
+      "section": "1.3. Usuários",
+      "page": 2,
+      "quote": "Esta Política é de cumprimento obrigatório pelo Gestor do SGSI e por todos os colaboradores, estagiários e prestadores de serviço da AvantSoft que utilizem, configurem ou administrem sistemas, dispositivos ou ferramentas sujeitos a controles criptográficos, assim como pelos fornecedores e parceiros, no que lhes for aplicável, conforme a POL.SI.11 – Política de Segurança com Fornecedores.",
+      "q": "Fornecedores e parceiros devem cumprir a POL.SI.16?",
+      "a": "Sim, no que lhes for aplicável, conforme a POL.SI.11.",
+      "choices": [
+        "Não, apenas colaboradores.",
+        "Sim, integralmente, sem ressalvas.",
+        "Somente se tiverem acesso a produção."
+      ],
+      "tf": {
+        "s": "Fornecedores e parceiros estão fora do escopo de usuários da POL.SI.16.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-004",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "Norma ISO/IEC 27001:2022, Anexo A, controle A.8.24",
+      "q": "Qual controle do Anexo A da ISO/IEC 27001:2022 é referenciado pela Política de Controles Criptográficos?",
+      "a": "A.8.24.",
+      "choices": [
+        "A.5.24.",
+        "A.8.12.",
+        "A.6.8."
+      ],
+      "tf": {
+        "s": "A POL.SI.16 referencia o controle A.8.24 do Anexo A da ISO/IEC 27001:2022.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Norma ISO/IEC 27001:2022, Anexo A, controle ___.",
+        "a": "A.8.24"
+      }
+    },
+    {
+      "id": "POL.SI.16-005",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Criptografia – Técnica utilizada para converter informações em um formato ilegível a partes não autorizadas, garantindo a confidencialidade, a integridade e, quando aplicável, a autenticidade dos dados.",
+      "q": "Como a POL.SI.16 define Criptografia?",
+      "a": "Técnica para converter informações em formato ilegível a partes não autorizadas, garantindo confidencialidade, integridade e, quando aplicável, autenticidade.",
+      "choices": [
+        "Técnica para comprimir dados armazenados em nuvem.",
+        "Procedimento de backup de chaves.",
+        "Documento que associa uma chave pública a uma identidade."
+      ]
+    },
+    {
+      "id": "POL.SI.16-006",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Chave Pública – Chave criptográfica que pode ser livremente compartilhada e é utilizada para cifrar informações ou verificar assinaturas digitais.",
+      "q": "Para que serve a Chave Pública, segundo a POL.SI.16?",
+      "a": "Para cifrar informações ou verificar assinaturas digitais; pode ser livremente compartilhada.",
+      "choices": [
+        "Para decifrar informações e gerar assinaturas digitais.",
+        "Para autenticar no cofre de senhas.",
+        "Para criptografar o disco do notebook."
+      ],
+      "tf": {
+        "s": "A chave pública é utilizada para gerar assinaturas digitais e deve ser mantida em sigilo.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-007",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Chave Privada – Chave criptográfica de uso exclusivo do seu proprietário, utilizada para decifrar informações ou gerar assinaturas digitais, e que deve ser mantida em sigilo.",
+      "q": "Para que serve a Chave Privada, segundo a POL.SI.16?",
+      "a": "Para decifrar informações ou gerar assinaturas digitais; é de uso exclusivo do proprietário e deve ser mantida em sigilo.",
+      "choices": [
+        "Para cifrar informações e verificar assinaturas.",
+        "Para ser compartilhada com a equipe do projeto.",
+        "Para emitir certificados digitais."
+      ],
+      "tf": {
+        "s": "A chave privada é utilizada para decifrar informações ou gerar assinaturas digitais.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-008",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Certificado Digital – Documento eletrônico que associa uma chave pública à identidade de uma pessoa, organização ou serviço, emitido por uma Autoridade Certificadora.",
+      "q": "Quem emite um Certificado Digital, segundo a POL.SI.16?",
+      "a": "Uma Autoridade Certificadora.",
+      "choices": [
+        "O Gestor do SGSI.",
+        "O CTO.",
+        "O próprio proprietário da chave privada."
+      ],
+      "cloze": {
+        "text": "Certificado Digital – documento eletrônico que associa uma chave ___ à identidade de uma pessoa, organização ou serviço.",
+        "a": "pública"
+      }
+    },
+    {
+      "id": "POL.SI.16-009",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Criptografia em Trânsito – Proteção aplicada às informações enquanto transmitidas entre sistemas, dispositivos ou redes (ex.: TLS/HTTPS). Criptografia em Repouso – Proteção aplicada às informações armazenadas em dispositivos, bancos de dados ou serviços de nuvem.",
+      "q": "Qual exemplo a POL.SI.16 dá de Criptografia em Trânsito?",
+      "a": "TLS/HTTPS.",
+      "choices": [
+        "BitLocker.",
+        "FileVault.",
+        "LUKS."
+      ],
+      "tf": {
+        "s": "Criptografia em Repouso é a proteção aplicada às informações armazenadas em dispositivos, bancos de dados ou serviços de nuvem.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-010",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Secret – Credencial sensível (senha, token, chave de API, certificado) utilizada por sistemas e aplicações para autenticação ou criptografia, cujo gerenciamento requer controles específicos de proteção.",
+      "q": "O que é um Secret, segundo a POL.SI.16?",
+      "a": "Credencial sensível (senha, token, chave de API, certificado) usada por sistemas e aplicações para autenticação ou criptografia.",
+      "choices": [
+        "Qualquer informação classificada como Interno.",
+        "Chave pública compartilhada por e-mail.",
+        "Documento confidencial de cliente."
+      ],
+      "tf": {
+        "s": "Um certificado pode ser considerado um secret pela POL.SI.16.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-011",
+      "section": "4.1. Controles Criptográficos",
+      "page": 3,
+      "quote": "Acesso a sistemas web e plataformas em nuvem (SaaS/PaaS/IaaS) | Conexões via protocolo TLS (HTTPS) | RSA/ECDSA e SHA | RSA-2048 ou ECDSA P-256; SHA-256",
+      "q": "Qual o tamanho mínimo de chave exigido para acesso a sistemas web e plataformas em nuvem via TLS (HTTPS)?",
+      "a": "RSA-2048 ou ECDSA P-256; SHA-256.",
+      "choices": [
+        "RSA-1024 ou ECDSA P-192; SHA-1.",
+        "AES-128.",
+        "RSA-4096; SHA-512."
+      ],
+      "tf": {
+        "s": "Para acesso a sistemas web via HTTPS, o mínimo é RSA-1024.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-012",
+      "section": "4.1. Controles Criptográficos",
+      "page": 3,
+      "quote": "E-mail corporativo | Conexões via protocolo TLS (Google Workspace ou equivalente) | RSA/ECDSA e SHA | RSA-2048 ou ECDSA P-256; SHA-256",
+      "q": "Qual mecanismo criptográfico protege o e-mail corporativo segundo a POL.SI.16?",
+      "a": "Conexões via protocolo TLS (Google Workspace ou equivalente).",
+      "choices": [
+        "Criptografia AES-256 no disco.",
+        "Conexões via SSH.",
+        "Solução de ZTNA."
+      ],
+      "tf": {
+        "s": "O e-mail corporativo usa conexões TLS com mínimo RSA-2048 ou ECDSA P-256; SHA-256.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-013",
+      "section": "4.1. Controles Criptográficos",
+      "page": 3,
+      "quote": "Acesso remoto a servidores e ambientes de nuvem (SSH) | Conexões via protocolo SSH | RSA ou Ed25519 | RSA-2048 ou Ed25519",
+      "q": "Quais algoritmos/tamanhos mínimos são exigidos para acesso remoto via SSH?",
+      "a": "RSA-2048 ou Ed25519.",
+      "choices": [
+        "AES-256.",
+        "ECDSA P-256; SHA-256.",
+        "RSA-1024 ou DSA."
+      ],
+      "cloze": {
+        "text": "Acesso remoto via SSH: tamanho mínimo de chave RSA-2048 ou ___.",
+        "a": "Ed25519"
+      }
+    },
+    {
+      "id": "POL.SI.16-014",
+      "section": "4.1. Controles Criptográficos",
+      "page": 3,
+      "quote": "Acesso a ambientes internos da AvantSoft | Solução de ZTNA homologada pela AvantSoft, ou VPN quando aplicável, conforme POL.SI.06 | AES | AES-256",
+      "q": "Qual mecanismo e tamanho de chave são exigidos para acesso a ambientes internos da AvantSoft?",
+      "a": "Solução de ZTNA homologada (ou VPN quando aplicável), com AES-256.",
+      "choices": [
+        "SSH com RSA-2048.",
+        "TLS com ECDSA P-256.",
+        "ZTNA com AES-128."
+      ],
+      "tf": {
+        "s": "O acesso a ambientes internos usa ZTNA homologada ou VPN, com AES-128.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-015",
+      "section": "4.1. Controles Criptográficos",
+      "page": 3,
+      "quote": "Criptografia de disco em dispositivos corporativos e BYOD | BitLocker ou Criptografia do Dispositivo (Windows), FileVault (macOS) ou LUKS (Linux), conforme POL.SI.06 e POL.SI.07 | AES | AES-256 ou AES-XTS 128",
+      "q": "Qual ferramenta de criptografia de disco a POL.SI.16 indica para macOS?",
+      "a": "FileVault.",
+      "choices": [
+        "BitLocker.",
+        "LUKS.",
+        "GnuPG."
+      ],
+      "tf": {
+        "s": "A criptografia de disco exige no mínimo AES-256 ou AES-XTS 128, inclusive em dispositivos BYOD.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-016",
+      "section": "4.1. Controles Criptográficos",
+      "page": 3,
+      "quote": "BitLocker ou Criptografia do Dispositivo (Windows), FileVault (macOS) ou LUKS (Linux)",
+      "q": "Qual ferramenta de criptografia de disco é indicada para Linux?",
+      "a": "LUKS.",
+      "choices": [
+        "FileVault.",
+        "BitLocker.",
+        "GPGTools."
+      ],
+      "cloze": {
+        "text": "Criptografia de disco: BitLocker (Windows), FileVault (macOS) ou ___ (Linux).",
+        "a": "LUKS"
+      }
+    },
+    {
+      "id": "POL.SI.16-017",
+      "section": "4.1. Controles Criptográficos",
+      "page": 4,
+      "quote": "Repositórios de código-fonte e pipelines de integração contínua | Conexões via HTTPS/SSH nas plataformas homologadas (ex.: GitHub) | RSA ou Ed25519 | RSA-2048 ou Ed25519",
+      "q": "Qual o tamanho mínimo de chave para conexões com repositórios de código-fonte e pipelines de CI?",
+      "a": "RSA-2048 ou Ed25519.",
+      "choices": [
+        "AES-256.",
+        "RSA-1024.",
+        "ECDSA P-192."
+      ],
+      "tf": {
+        "s": "Repositórios de código e pipelines de CI usam conexões HTTPS/SSH nas plataformas homologadas, como o GitHub.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-018",
+      "section": "4.1. Controles Criptográficos",
+      "page": 4,
+      "quote": "Gerenciador de senhas e cofre de credenciais | Ferramenta homologada pelo Gestor do SGSI, conforme POL.SI.08 | AES | AES-256",
+      "q": "Quem homologa o gerenciador de senhas e cofre de credenciais, e qual criptografia mínima é exigida?",
+      "a": "O Gestor do SGSI, conforme POL.SI.08; AES-256.",
+      "choices": [
+        "O CTO; AES-128.",
+        "Cada colaborador; RSA-2048.",
+        "O DPO; SHA-256."
+      ],
+      "tf": {
+        "s": "O gerenciador de senhas deve usar no mínimo AES-128.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-019",
+      "section": "4.1. Controles Criptográficos",
+      "page": 4,
+      "quote": "O Gestor do SGSI é responsável por avaliar e atualizar, quando necessário, os controles criptográficos mínimos exigidos, em função da evolução tecnológica e de novas ameaças.",
+      "q": "Quem é responsável por avaliar e atualizar os controles criptográficos mínimos exigidos?",
+      "a": "O Gestor do SGSI.",
+      "choices": [
+        "O CTO.",
+        "Os proprietários dos ativos.",
+        "O Encarregado (DPO)."
+      ],
+      "tf": {
+        "s": "O CTO é o responsável por atualizar os controles criptográficos mínimos.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-020",
+      "section": "4.1. Controles Criptográficos",
+      "page": 4,
+      "quote": "Os proprietários dos ativos aos quais os controles criptográficos se aplicam são responsáveis pela correta configuração e manutenção desses controles, com apoio do CTO quando envolver sistemas e ambientes de desenvolvimento.",
+      "q": "Quem é responsável pela correta configuração e manutenção dos controles criptográficos?",
+      "a": "Os proprietários dos ativos, com apoio do CTO quando envolver sistemas e ambientes de desenvolvimento.",
+      "choices": [
+        "Somente o Gestor do SGSI.",
+        "O fornecedor de nuvem.",
+        "O Encarregado (DPO)."
+      ],
+      "cloze": {
+        "text": "Os ___ dos ativos são responsáveis pela correta configuração e manutenção dos controles criptográficos.",
+        "a": "proprietários"
+      }
+    },
+    {
+      "id": "POL.SI.16-021",
+      "section": "4.2. Chaves Criptográficas e Gestão de Secrets",
+      "page": 4,
+      "quote": "O Gestor do SGSI, com apoio do CTO, decide quais colaboradores precisam utilizar chaves de criptografia e em quais situações seu uso é exigido.",
+      "q": "Quem decide quais colaboradores precisam utilizar chaves de criptografia?",
+      "a": "O Gestor do SGSI, com apoio do CTO.",
+      "choices": [
+        "O CTO sozinho.",
+        "O próprio colaborador.",
+        "O cliente do projeto."
+      ],
+      "tf": {
+        "s": "O CTO decide sozinho quais colaboradores precisam usar chaves de criptografia.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-022",
+      "section": "4.2. Chaves Criptográficas e Gestão de Secrets",
+      "page": 4,
+      "quote": "As chaves públicas/privadas devem ser geradas com tamanho mínimo de 2048 bits, utilizando o padrão OpenPGP e ferramentas como GnuPG ou GPGTools;",
+      "q": "Qual o tamanho mínimo e o padrão para geração de chaves públicas/privadas?",
+      "a": "2048 bits, padrão OpenPGP (ferramentas como GnuPG ou GPGTools).",
+      "choices": [
+        "1024 bits, padrão X.509.",
+        "4096 bits, padrão PKCS#12.",
+        "256 bits, padrão AES."
+      ],
+      "tf": {
+        "s": "As chaves públicas/privadas devem ter no mínimo 1024 bits.",
+        "v": false
+      },
+      "cloze": {
+        "text": "As chaves públicas/privadas devem ser geradas com tamanho mínimo de ___ bits, utilizando o padrão OpenPGP.",
+        "a": "2048"
+      }
+    },
+    {
+      "id": "POL.SI.16-023",
+      "section": "4.2. Chaves Criptográficas e Gestão de Secrets",
+      "page": 4,
+      "quote": "As chaves têm validade de até 36 (trinta e seis) meses, devendo ser renovadas ao término desse período;",
+      "q": "Qual a validade máxima das chaves criptográficas?",
+      "a": "Até 36 (trinta e seis) meses.",
+      "choices": [
+        "12 meses.",
+        "24 meses.",
+        "60 meses."
+      ],
+      "tf": {
+        "s": "As chaves criptográficas têm validade de até 24 meses.",
+        "v": false
+      },
+      "cloze": {
+        "text": "As chaves têm validade de até ___ meses, devendo ser renovadas ao término desse período.",
+        "a": "36"
+      }
+    },
+    {
+      "id": "POL.SI.16-024",
+      "section": "4.2. Chaves Criptográficas e Gestão de Secrets",
+      "page": 4,
+      "quote": "A chave privada não deve ser armazenada em mídia removível nem enviada por e-mail ou outro canal não seguro;",
+      "q": "Pode-se armazenar a chave privada em um pendrive ou enviá-la por e-mail?",
+      "a": "Não. Não deve ser armazenada em mídia removível nem enviada por e-mail ou outro canal não seguro.",
+      "choices": [
+        "Sim, se o pendrive for criptografado.",
+        "Sim, por e-mail corporativo.",
+        "Sim, com aprovação do Gestor do SGSI."
+      ],
+      "tf": {
+        "s": "A chave privada pode ser enviada pelo e-mail corporativo, pois ele usa TLS.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-025",
+      "section": "4.2. Chaves Criptográficas e Gestão de Secrets",
+      "page": 4,
+      "quote": "A chave privada deve ser armazenada em ambiente seguro, sob responsabilidade exclusiva de seu proprietário;",
+      "q": "Sob responsabilidade de quem fica a chave privada?",
+      "a": "Exclusivamente de seu proprietário, em ambiente seguro.",
+      "choices": [
+        "Do Gestor do SGSI.",
+        "Do CTO.",
+        "Do time do projeto."
+      ],
+      "tf": {
+        "s": "A chave privada fica sob responsabilidade exclusiva de seu proprietário.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-026",
+      "section": "4.2. Chaves Criptográficas e Gestão de Secrets",
+      "page": 4,
+      "quote": "As chaves públicas podem ser compartilhadas livremente, inclusive por e-mail ou na assinatura de mensagens.",
+      "q": "As chaves públicas podem ser compartilhadas por e-mail?",
+      "a": "Sim, podem ser compartilhadas livremente, inclusive por e-mail ou na assinatura de mensagens.",
+      "choices": [
+        "Não, nunca.",
+        "Somente via cofre de credenciais.",
+        "Somente com aprovação do Gestor do SGSI."
+      ],
+      "tf": {
+        "s": "As chaves públicas podem ser compartilhadas livremente, inclusive por e-mail.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-027",
+      "section": "4.2. Chaves Criptográficas e Gestão de Secrets",
+      "page": 4,
+      "quote": "As credenciais, tokens, chaves de API e demais secrets utilizados em sistemas, aplicações e pipelines de desenvolvimento devem ser gerenciados exclusivamente por meio de cofres de credenciais homologados ou de mecanismos de gerenciamento de secrets nativos das plataformas de nuvem contratadas, sendo proibido o armazenamento de secrets diretamente em código-fonte",
+      "q": "Como devem ser gerenciados os secrets usados em sistemas, aplicações e pipelines?",
+      "a": "Exclusivamente por cofres de credenciais homologados ou gerenciadores de secrets nativos das plataformas de nuvem contratadas; proibido armazenar em código-fonte.",
+      "choices": [
+        "Em arquivos .env versionados no repositório.",
+        "Em planilhas compartilhadas com o time.",
+        "Diretamente no código-fonte, se o repositório for privado."
+      ],
+      "tf": {
+        "s": "É permitido armazenar secrets em código-fonte se o repositório for privado.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-028",
+      "section": "4.2. Chaves Criptográficas e Gestão de Secrets",
+      "page": 4,
+      "quote": "Em caso de perda, corrupção, comprometimento ou destruição de uma chave criptográfica ou de um secret, o colaborador responsável deve comunicar imediatamente pelo e-mail seguranca@avantsoft.com.br.",
+      "q": "O que fazer em caso de perda ou comprometimento de uma chave criptográfica ou secret?",
+      "a": "Comunicar imediatamente pelo e-mail seguranca@avantsoft.com.br.",
+      "choices": [
+        "Gerar uma nova chave e não comunicar.",
+        "Avisar o cliente por WhatsApp.",
+        "Aguardar a próxima revisão anual."
+      ],
+      "tf": {
+        "s": "A perda de uma chave criptográfica deve ser comunicada imediatamente pelo e-mail seguranca@avantsoft.com.br.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-029",
+      "section": "4.2. Chaves Criptográficas e Gestão de Secrets",
+      "page": 4,
+      "quote": "O Gestor do SGSI avalia a necessidade de revogação e substituição, e o incidente é registrado e tratado conforme o PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança.",
+      "q": "Quem avalia a necessidade de revogação e substituição de uma chave comprometida?",
+      "a": "O Gestor do SGSI.",
+      "choices": [
+        "O CTO.",
+        "O colaborador responsável pela chave.",
+        "O Encarregado (DPO)."
+      ],
+      "tf": {
+        "s": "O incidente de chave comprometida é tratado conforme a POL.SI.04.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-030",
+      "section": "4.3. Privacidade de Dados Pessoais Utilizando Criptografia",
+      "page": 4,
+      "quote": "Sempre que o uso de criptografia for necessário para a proteção de dados pessoais, em atendimento a requisito legal, regulatório ou contratual, o Encarregado (DPO) deve ser consultado para orientar o procedimento mais adequado",
+      "q": "Quem deve ser consultado quando a criptografia for necessária para proteger dados pessoais?",
+      "a": "O Encarregado (DPO).",
+      "choices": [
+        "O CTO.",
+        "O Gestor do SGSI.",
+        "O Diretor de Operações."
+      ],
+      "tf": {
+        "s": "Para criptografia de dados pessoais, o CTO deve ser consultado para orientar o procedimento.",
+        "v": false
+      },
+      "cloze": {
+        "text": "Quando a criptografia for necessária para proteger dados pessoais, o ___ deve ser consultado.",
+        "a": "Encarregado (DPO)"
+      }
+    },
+    {
+      "id": "POL.SI.16-031",
+      "section": "4.3. Privacidade de Dados Pessoais Utilizando Criptografia",
+      "page": 5,
+      "quote": "considerando o tipo de dado pessoal envolvido, a finalidade do tratamento e os riscos identificados, conforme a POL.SI.02 – Política de Privacidade e o DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos.",
+      "q": "O que o Encarregado (DPO) considera ao orientar o uso de criptografia em dados pessoais?",
+      "a": "O tipo de dado pessoal, a finalidade do tratamento e os riscos identificados (conforme POL.SI.02 e DOC.SI.03).",
+      "choices": [
+        "Apenas o custo da ferramenta.",
+        "Somente o volume de dados.",
+        "A preferência do cliente."
+      ]
+    },
+    {
+      "id": "POL.SI.16-032",
+      "section": "5. Controle de Registros",
+      "page": 5,
+      "quote": "Chaves, certificados e secrets sob gestão da AvantSoft | Gestor do SGSI | Cofre de credenciais homologado ou gerenciador de secrets da plataforma | Controle de acesso por usuário e senha; backup. | 3 anos",
+      "q": "Qual o tempo de retenção dos registros de chaves, certificados e secrets sob gestão da AvantSoft?",
+      "a": "3 anos.",
+      "choices": [
+        "1 ano.",
+        "5 anos.",
+        "36 meses após a revogação."
+      ],
+      "tf": {
+        "s": "Chaves, certificados e secrets sob gestão da AvantSoft são registrados no cofre de credenciais homologado ou gerenciador de secrets da plataforma.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-033",
+      "section": "5. Controle de Registros",
+      "page": 5,
+      "quote": "Registros de incidentes envolvendo chaves criptográficas ou secrets | Gestor do SGSI | Sistema de chamados | Controle de acesso por usuário e senha; backup. | 3 anos",
+      "q": "Onde são armazenados os registros de incidentes envolvendo chaves criptográficas ou secrets?",
+      "a": "No sistema de chamados.",
+      "choices": [
+        "No cofre de credenciais.",
+        "No GitHub.",
+        "Na plataforma Wizer."
+      ],
+      "tf": {
+        "s": "Os registros de incidentes com chaves ou secrets ficam no cofre de credenciais.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-034",
+      "section": "6. Validade e Gestão",
+      "page": 5,
+      "quote": "Este documento entra em vigor na data de sua aprovação e deve ser revisado anualmente, ou sempre que ocorrerem mudanças relevantes nas ferramentas, algoritmos ou requisitos criptográficos utilizados pela AvantSoft. O responsável pela sua gestão e atualização é o Gestor do SGSI da AvantSoft.",
+      "q": "Com que frequência a POL.SI.16 deve ser revisada e quem é o responsável?",
+      "a": "Anualmente (ou em mudanças relevantes de ferramentas, algoritmos ou requisitos), pelo Gestor do SGSI.",
+      "choices": [
+        "A cada dois anos, pelo CTO.",
+        "Semestralmente, pelo DPO.",
+        "A cada 36 meses, pelo Gestor do SGSI."
+      ],
+      "tf": {
+        "s": "A POL.SI.16 deve ser revisada a cada 36 meses.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.16-035",
+      "section": "7. Histórico de Alterações",
+      "page": 5,
+      "quote": "Versão aprovada. Código do documento corrigido no cabeçalho (constava POL.SI.11)",
+      "q": "Qual código constava erroneamente no cabeçalho da POL.SI.16 antes da versão 1.0?",
+      "a": "POL.SI.11.",
+      "choices": [
+        "POL.SI.12.",
+        "POL.SI.06.",
+        "POL.SI.15."
+      ],
+      "tf": {
+        "s": "A versão 1.0 corrigiu o código do documento no cabeçalho, que constava POL.SI.11.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.16-036",
+      "section": "7. Histórico de Alterações",
+      "page": 5,
+      "quote": "09/09/2026 | 0.1 | ... | Versão inicial, aprovada em 10/09/2026.",
+      "q": "Quando foi aprovada a versão inicial (0.1) da POL.SI.16?",
+      "a": "Em 10/09/2026.",
+      "choices": [
+        "Em 09/09/2026.",
+        "Em 16/12/2026.",
+        "Em 23/10/2026."
+      ],
+      "tf": {
+        "s": "A versão 1.0 da POL.SI.16 é de 16/12/2026.",
+        "v": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "doc": "POL.SI.14",
+  "title": "Política de Backup",
+  "file": "POL.SI.14 - Política de Backup - v1.0 - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Gestor do SGSI",
+  "cards": [
+    {
+      "id": "POL.SI.14-001",
+      "section": "1.1. Finalidade",
+      "page": 2,
+      "quote": "assegurando a disponibilidade, a integridade e a capacidade de recuperação das informações em caso de perda, corrupção, incidente de segurança ou desastre, em conformidade com o controle A.8.13 da Norma ISO/IEC 27001:2022.",
+      "q": "Com qual controle da ISO/IEC 27001:2022 a POL.SI.14 declara conformidade?",
+      "a": "A.8.13.",
+      "choices": [
+        "A.8.8.",
+        "A.5.23.",
+        "A.8.1."
+      ],
+      "tf": {
+        "s": "A POL.SI.14 busca assegurar disponibilidade, integridade e capacidade de recuperação das informações.",
+        "v": true
+      },
+      "cloze": {
+        "text": "A POL.SI.14 está em conformidade com o controle ___ da ISO/IEC 27001:2022.",
+        "a": "A.8.13"
+      }
+    },
+    {
+      "id": "POL.SI.14-002",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "abrange todos os sistemas, plataformas e ativos de informação envolvidos nos processos de design, desenvolvimento e manutenção de software, hospedados em infraestrutura de nuvem contratada (IaaS/PaaS) ou operados por meio de plataformas SaaS, conforme identificados no Inventário de Ativos.",
+      "q": "Quais sistemas estão no escopo da POL.SI.14?",
+      "a": "Todos os sistemas, plataformas e ativos de informação dos processos de design, desenvolvimento e manutenção de software, em nuvem IaaS/PaaS ou SaaS, conforme o Inventário de Ativos.",
+      "choices": [
+        "Apenas os servidores físicos próprios da AvantSoft.",
+        "Somente os notebooks dos colaboradores.",
+        "Apenas os ambientes geridos pelos clientes."
+      ],
+      "tf": {
+        "s": "Plataformas SaaS identificadas no Inventário de Ativos podem estar no escopo da POL.SI.14.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-003",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "Ficam fora do escopo desta Política os ambientes tecnológicos geridos diretamente pelo cliente, conforme exclusão prevista no DOC.SI.01 – Manual de Gestão do SGSI, bem como os dispositivos individuais dos colaboradores, corporativos ou pessoais (BYOD).",
+      "q": "O que fica fora do escopo da POL.SI.14?",
+      "a": "Ambientes tecnológicos geridos diretamente pelo cliente e dispositivos individuais dos colaboradores (corporativos ou BYOD).",
+      "choices": [
+        "O GitHub e o Jira.",
+        "O Google Workspace.",
+        "As VMs hospedadas pela Trygon."
+      ],
+      "tf": {
+        "s": "Os notebooks corporativos dos colaboradores estão incluídos no processo formal de backup.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-004",
+      "section": "1.3. Usuários",
+      "page": 2,
+      "quote": "Esta Política é de cumprimento obrigatório pelo Gestor do SGSI e pelos colaboradores envolvidos na operação, no monitoramento ou na execução de rotinas de backup, assim como pelos fornecedores que, por delegação contratual, executam backup de sistemas ou infraestrutura da AvantSoft, no que lhes for aplicável.",
+      "q": "Para quem a POL.SI.14 é de cumprimento obrigatório?",
+      "a": "Gestor do SGSI, colaboradores envolvidos em rotinas de backup e fornecedores que executam backup por delegação contratual.",
+      "choices": [
+        "Somente para o CEO.",
+        "Apenas para os clientes da AvantSoft.",
+        "Somente para a equipe de RH."
+      ],
+      "tf": {
+        "s": "Fornecedores que executam backup por delegação contratual também devem cumprir a POL.SI.14, no que lhes for aplicável.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-005",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Backup – cópia de segurança de informações ou sistemas, mantida separadamente do ambiente original, destinada a permitir a recuperação de dados em caso de perda, corrupção, incidente de segurança ou desastre.",
+      "q": "Segundo a POL.SI.14, onde a cópia de backup deve ser mantida em relação ao ambiente original?",
+      "a": "Separadamente do ambiente original.",
+      "choices": [
+        "No mesmo servidor do ambiente original.",
+        "Apenas no notebook do responsável.",
+        "Na mesma conta do sistema de origem."
+      ],
+      "cloze": {
+        "text": "Backup é a cópia de segurança de informações ou sistemas, mantida ___ do ambiente original.",
+        "a": "separadamente"
+      }
+    },
+    {
+      "id": "POL.SI.14-006",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "RPO (Objetivo de Ponto de Recuperação) – período máximo de dados que a organização aceita perder em caso de incidente, medido em relação ao momento do último backup válido.",
+      "q": "O que é RPO (Objetivo de Ponto de Recuperação)?",
+      "a": "Período máximo de dados que a organização aceita perder em caso de incidente, medido em relação ao último backup válido.",
+      "choices": [
+        "Tempo máximo aceitável até a restauração completa do sistema.",
+        "Período mínimo de guarda de uma cópia de backup.",
+        "Verificação prática da capacidade de recuperar dados."
+      ],
+      "tf": {
+        "s": "RPO é o tempo máximo aceitável entre o incidente e a restauração completa do sistema.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-007",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "RTO (Objetivo de Tempo de Recuperação) – tempo máximo aceitável entre a ocorrência de um incidente e a restauração completa do sistema ou serviço afetado.",
+      "q": "O que é RTO (Objetivo de Tempo de Recuperação)?",
+      "a": "Tempo máximo aceitável entre a ocorrência de um incidente e a restauração completa do sistema ou serviço afetado.",
+      "choices": [
+        "Período máximo de dados que a organização aceita perder.",
+        "Período mínimo de retenção do backup.",
+        "Frequência dos testes de restauração."
+      ],
+      "tf": {
+        "s": "RTO é o tempo máximo aceitável entre a ocorrência de um incidente e a restauração completa do sistema.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-008",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Retenção – período mínimo durante o qual uma cópia de backup deve ser mantida antes de poder ser descartada ou sobrescrita.",
+      "q": "Como a POL.SI.14 define Retenção?",
+      "a": "Período mínimo durante o qual uma cópia de backup deve ser mantida antes de poder ser descartada ou sobrescrita.",
+      "choices": [
+        "Período máximo de dados que se aceita perder.",
+        "Tempo máximo para restaurar um sistema.",
+        "Processo de verificação prática da recuperação de dados."
+      ],
+      "tf": {
+        "s": "Retenção é o período máximo que uma cópia de backup pode ser mantida.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-009",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Teste de Restauração – processo de verificação prática da capacidade de recuperar dados a partir de uma cópia de backup, confirmando sua integridade e utilidade.",
+      "q": "Qual processo verifica na prática a capacidade de recuperar dados a partir de uma cópia de backup?",
+      "a": "Teste de Restauração.",
+      "choices": [
+        "Scan de vulnerabilidades.",
+        "RPO.",
+        "Retenção."
+      ],
+      "cloze": {
+        "text": "O ___ de Restauração confirma a integridade e a utilidade de uma cópia de backup.",
+        "a": "Teste"
+      }
+    },
+    {
+      "id": "POL.SI.14-010",
+      "section": "4. Diretrizes de Backup",
+      "page": 3,
+      "quote": "o processo de backup da AvantSoft distingue os sistemas cujo backup é executado diretamente pela organização daqueles cuja execução é delegada contratualmente a fornecedores de infraestrutura, sempre sob a supervisão do Gestor do SGSI",
+      "q": "Quais duas categorias de sistemas o processo de backup da AvantSoft distingue?",
+      "a": "Sistemas com backup executado diretamente pela AvantSoft e sistemas com backup delegado contratualmente a fornecedores de infraestrutura.",
+      "choices": [
+        "Sistemas críticos e não críticos apenas.",
+        "Sistemas internos e sistemas de clientes.",
+        "Sistemas pagos e gratuitos."
+      ],
+      "tf": {
+        "s": "Mesmo quando delegado a fornecedores, o backup fica sob a supervisão do Gestor do SGSI.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-011",
+      "section": "4.1. Responsabilidades",
+      "page": 3,
+      "quote": "O Gestor do SGSI é o responsável formal pela definição, pelo monitoramento e pela gestão do processo de backup da AvantSoft, incluindo a classificação de cada sistema como de responsabilidade direta ou delegada, conforme a seção 4.2.",
+      "q": "Quem é o responsável formal pela definição, monitoramento e gestão do processo de backup?",
+      "a": "O Gestor do SGSI.",
+      "choices": [
+        "O CEO.",
+        "O CTO.",
+        "O fornecedor de infraestrutura."
+      ],
+      "tf": {
+        "s": "O CTO é o responsável formal pelo processo de backup da AvantSoft.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-012",
+      "section": "4.1. Responsabilidades",
+      "page": 4,
+      "quote": "Na ausência do Gestor do SGSI, o CEO atua como responsável substituto, possuindo conhecimento técnico suficiente para acompanhar ou conduzir a restauração dos backups quando necessário.",
+      "q": "Quem atua como responsável substituto pelo backup na ausência do Gestor do SGSI?",
+      "a": "O CEO.",
+      "choices": [
+        "O CTO.",
+        "A Responsável de RH.",
+        "A Trygon."
+      ],
+      "tf": {
+        "s": "Na ausência do Gestor do SGSI, o CEO atua como responsável substituto pelo backup.",
+        "v": true
+      },
+      "cloze": {
+        "text": "Na ausência do Gestor do SGSI, o ___ atua como responsável substituto.",
+        "a": "CEO"
+      }
+    },
+    {
+      "id": "POL.SI.14-013",
+      "section": "4.1. Responsabilidades",
+      "page": 4,
+      "quote": "As rotinas automatizadas de backup dos sistemas sob responsabilidade direta da AvantSoft são mantidas pelo CEO.",
+      "q": "Quem mantém as rotinas automatizadas de backup dos sistemas sob responsabilidade direta da AvantSoft?",
+      "a": "O CEO.",
+      "choices": [
+        "O Gestor do SGSI.",
+        "A Trygon.",
+        "O COO."
+      ],
+      "tf": {
+        "s": "As rotinas automatizadas de backup dos sistemas sob responsabilidade direta são mantidas pela Trygon.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-014",
+      "section": "4.1. Responsabilidades",
+      "page": 4,
+      "quote": "Para os sistemas com backup delegado a fornecedores, a responsabilidade pela execução operacional é do fornecedor, sem prejuízo da responsabilidade do Gestor do SGSI de monitorar o cumprimento dos requisitos desta Política",
+      "q": "Nos sistemas com backup delegado, de quem é a execução operacional e quem monitora o cumprimento da política?",
+      "a": "Execução: fornecedor; monitoramento: Gestor do SGSI.",
+      "choices": [
+        "Execução: CEO; monitoramento: fornecedor.",
+        "Execução e monitoramento: fornecedor.",
+        "Execução: Gestor do SGSI; monitoramento: CTO."
+      ],
+      "tf": {
+        "s": "Nos sistemas com backup delegado, a execução operacional é responsabilidade do fornecedor.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-015",
+      "section": "4.2. Ativos, Sistemas e Objetivos de Backup",
+      "page": 4,
+      "quote": "Para cada sistema são definidos o objetivo de ponto de recuperação (RPO), o objetivo de tempo de recuperação (RTO), o tempo de retenção e a criticidade, com base na avaliação de riscos conduzida conforme o DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos.",
+      "q": "Com base em quê são definidos RPO, RTO, retenção e criticidade de cada sistema?",
+      "a": "Na avaliação de riscos conduzida conforme o DOC.SI.03 – Metodologia de Avaliação e Tratamento de Riscos.",
+      "choices": [
+        "No preço do plano contratado.",
+        "Na preferência de cada colaborador.",
+        "No FOR.SI.09 – Controle de Indicadores."
+      ],
+      "tf": {
+        "s": "RPO, RTO, retenção e criticidade de cada sistema são definidos com base na avaliação de riscos do DOC.SI.03.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-016",
+      "section": "4.2. Ativos, Sistemas e Objetivos de Backup",
+      "page": 4,
+      "quote": "As tabelas abaixo devem ser revisadas pelo Gestor do SGSI sempre que houver inclusão, alteração ou descontinuação de sistemas no Inventário de Ativos.",
+      "q": "Quando as tabelas de sistemas e objetivos de backup devem ser revisadas?",
+      "a": "Sempre que houver inclusão, alteração ou descontinuação de sistemas no Inventário de Ativos (revisão pelo Gestor do SGSI).",
+      "choices": [
+        "Apenas a cada 3 anos.",
+        "Somente após um incidente.",
+        "Apenas na auditoria de certificação."
+      ],
+      "tf": {
+        "s": "As tabelas de backup são revisadas pelo CEO apenas uma vez por ano.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-017",
+      "section": "4.2.1. Sistemas sob Responsabilidade Direta da AvantSoft",
+      "page": 4,
+      "quote": "GitHub | SaaS – Microsoft/GitHub | 1 semana | 48 horas | 90 dias | Baixa",
+      "q": "Quais são o RPO e o RTO do GitHub na Política de Backup?",
+      "a": "RPO de 1 semana e RTO de 48 horas.",
+      "choices": [
+        "RPO de 1 semana e RTO de 72 horas.",
+        "RPO de 3 meses e RTO de 24 horas.",
+        "RPO de 1 mês e RTO de 1 semana."
+      ],
+      "tf": {
+        "s": "O GitHub tem criticidade Baixa e retenção de 90 dias.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-018",
+      "section": "4.2.1. Sistemas sob Responsabilidade Direta da AvantSoft",
+      "page": 4,
+      "quote": "Jira / Figma | SaaS – Atlassian / Figma | 1 semana | 1 semana | 90 dias | Baixa",
+      "q": "Qual é o RTO definido para Jira / Figma?",
+      "a": "1 semana.",
+      "choices": [
+        "48 horas.",
+        "24 horas.",
+        "72 horas."
+      ],
+      "tf": {
+        "s": "Jira / Figma têm criticidade Média.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-019",
+      "section": "4.2.1. Sistemas sob Responsabilidade Direta da AvantSoft",
+      "page": 4,
+      "quote": "AWS Route 53 (configuração de DNS) | SaaS – AWS | 3 meses | 24 horas | 90 dias | Médio",
+      "q": "Quais são o RPO e o RTO do AWS Route 53 (configuração de DNS)?",
+      "a": "RPO de 3 meses e RTO de 24 horas.",
+      "choices": [
+        "RPO de 1 semana e RTO de 48 horas.",
+        "RPO de 1 mês e RTO de 1 semana.",
+        "RPO de 3 meses e RTO de 72 horas."
+      ],
+      "tf": {
+        "s": "O AWS Route 53 tem criticidade Médio na tabela de sistemas sob responsabilidade direta.",
+        "v": true
+      },
+      "cloze": {
+        "text": "O AWS Route 53 (configuração de DNS) tem RPO de ___ e RTO de 24 horas.",
+        "a": "3 meses"
+      }
+    },
+    {
+      "id": "POL.SI.14-020",
+      "section": "4.2.1. Sistemas sob Responsabilidade Direta da AvantSoft",
+      "page": 4,
+      "quote": "Google Workspace (Shared Drives ISO27001, HR, Sales e Projects) | SaaS – Google | 1 semana | 72 horas | 90 dias | Médio",
+      "q": "Quais Shared Drives do Google Workspace entram no backup sob responsabilidade direta da AvantSoft?",
+      "a": "ISO27001, HR, Sales e Projects.",
+      "choices": [
+        "Finance, Legal e Marketing.",
+        "Todos os drives pessoais dos colaboradores.",
+        "Somente o drive ISO27001."
+      ],
+      "tf": {
+        "s": "O Google Workspace tem RTO de 72 horas.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-021",
+      "section": "4.2.1. Sistemas sob Responsabilidade Direta da AvantSoft",
+      "page": 4,
+      "quote": "Nestes sistemas, a execução do backup é conduzida pela própria AvantSoft, sem delegação a um fornecedor de infraestrutura.",
+      "q": "Nos sistemas sob responsabilidade direta (seção 4.2.1), quem conduz a execução do backup?",
+      "a": "A própria AvantSoft, sem delegação a um fornecedor de infraestrutura.",
+      "choices": [
+        "A Trygon.",
+        "O próprio cliente.",
+        "O provedor SaaS de cada sistema."
+      ],
+      "tf": {
+        "s": "Nos sistemas da seção 4.2.1, a execução do backup é delegada à Trygon.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-022",
+      "section": "4.2.2. Sistemas com Backup Delegado a Fornecedores de Infraestrutura",
+      "page": 4,
+      "quote": "Nestes sistemas, hospedados em infraestrutura fornecida por terceiros, a execução do backup é de responsabilidade do fornecedor, devendo os requisitos desta Política constar formalmente em contrato ou SLA, conforme a seção 4.8.",
+      "q": "Nos sistemas com backup delegado, onde devem constar formalmente os requisitos da Política de Backup?",
+      "a": "Em contrato ou SLA com o fornecedor.",
+      "choices": [
+        "Apenas em e-mail informal.",
+        "No FOR.SI.03 somente.",
+        "No manual do usuário do fornecedor."
+      ],
+      "cloze": {
+        "text": "Nos sistemas com backup delegado, os requisitos devem constar formalmente em contrato ou ___.",
+        "a": "SLA"
+      }
+    },
+    {
+      "id": "POL.SI.14-023",
+      "section": "4.2.2. Sistemas com Backup Delegado a Fornecedores de Infraestrutura",
+      "page": 5,
+      "quote": "Coolify (PaaS interno) | VM própria | Trygon | 1 semana | 72 horas | 7 dias | Baixa",
+      "q": "Qual fornecedor executa o backup dos sistemas delegados, como Coolify e Sentry?",
+      "a": "Trygon.",
+      "choices": [
+        "Google.",
+        "AWS.",
+        "Atlassian."
+      ],
+      "tf": {
+        "s": "O Coolify (PaaS interno) tem retenção de 7 dias e RTO de 72 horas.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-024",
+      "section": "4.2.2. Sistemas com Backup Delegado a Fornecedores de Infraestrutura",
+      "page": 5,
+      "quote": "Sentry (monitoramento de erros) | VM própria | Trygon | 1 semana | 24 horas | 30 dias | Médio",
+      "q": "Qual é a retenção do backup do Sentry (monitoramento de erros)?",
+      "a": "30 dias.",
+      "choices": [
+        "7 dias.",
+        "90 dias.",
+        "1 semana."
+      ],
+      "tf": {
+        "s": "O Sentry tem RTO de 48 horas.",
+        "v": false
+      },
+      "cloze": {
+        "text": "O Sentry tem RTO de 24 horas e retenção de ___ dias.",
+        "a": "30"
+      }
+    },
+    {
+      "id": "POL.SI.14-025",
+      "section": "4.2.2. Sistemas com Backup Delegado a Fornecedores de Infraestrutura",
+      "page": 5,
+      "quote": "Devcontainers de desenvolvimento (ambientes de clientes) | VM própria | Trygon e o próprio cliente | 1 semana | 48 horas | 7 dias | Baixa",
+      "q": "Quem é o fornecedor responsável pelo backup dos Devcontainers de desenvolvimento (ambientes de clientes)?",
+      "a": "A Trygon e o próprio cliente.",
+      "choices": [
+        "Somente a Trygon.",
+        "Somente a AvantSoft.",
+        "A AWS."
+      ],
+      "tf": {
+        "s": "Os Devcontainers de desenvolvimento têm RTO de 48 horas e retenção de 7 dias.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-026",
+      "section": "4.2.2. Sistemas com Backup Delegado a Fornecedores de Infraestrutura",
+      "page": 5,
+      "quote": "Sistema de recrutamento e seleção | PaaS (Coolify) | Trygon | 1 mês | 1 semana | 7 dias | Baixa",
+      "q": "Qual é o RPO do sistema de recrutamento e seleção e do sistema de estimativa de projetos?",
+      "a": "1 mês.",
+      "choices": [
+        "1 semana.",
+        "3 meses.",
+        "24 horas."
+      ],
+      "tf": {
+        "s": "O sistema de estimativa de projetos é hospedado em PaaS (Coolify), com RTO de 1 semana.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-027",
+      "section": "4.3. Periodicidade e Tipo de Backup",
+      "page": 5,
+      "quote": "o GitHub, o Jira e o Figma têm cópia completa realizada semanalmente pela AvantSoft, armazenada no Google Drive corporativo;",
+      "q": "Com que periodicidade e onde é armazenada a cópia completa do GitHub, Jira e Figma?",
+      "a": "Semanalmente, no Google Drive corporativo.",
+      "choices": [
+        "Diariamente, no bucket S3 da Trygon.",
+        "Mensalmente, no GitHub.",
+        "Semanalmente, no notebook do CEO."
+      ],
+      "tf": {
+        "s": "GitHub, Jira e Figma têm cópia completa mensal armazenada no Google Drive corporativo.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-028",
+      "section": "4.3. Periodicidade e Tipo de Backup",
+      "page": 5,
+      "quote": "o Google Workspace tem cópia semanal dos Shared Drives ISO27001, HR, Sales e Projects, armazenada em bucket de armazenamento de objetos (S3) da Trygon, fora do ambiente do Google;",
+      "q": "Onde é armazenada a cópia semanal dos Shared Drives do Google Workspace?",
+      "a": "Em bucket de armazenamento de objetos (S3) da Trygon, fora do ambiente do Google.",
+      "choices": [
+        "No próprio Google Drive corporativo.",
+        "No GitHub da AvantSoft.",
+        "No 1Password."
+      ],
+      "tf": {
+        "s": "A cópia dos Shared Drives do Google Workspace fica fora do ambiente do Google.",
+        "v": true
+      },
+      "cloze": {
+        "text": "A cópia semanal dos Shared Drives é armazenada em bucket ___ da Trygon, fora do ambiente do Google.",
+        "a": "S3"
+      }
+    },
+    {
+      "id": "POL.SI.14-029",
+      "section": "4.3. Periodicidade e Tipo de Backup",
+      "page": 5,
+      "quote": "a configuração de DNS (AWS Route 53) é copiada por rotina automática, com frequência superior à exigida pelo RPO;",
+      "q": "Como é feita a cópia da configuração de DNS (AWS Route 53)?",
+      "a": "Por rotina automática, com frequência superior à exigida pelo RPO.",
+      "choices": [
+        "Manualmente, uma vez por ano.",
+        "Pelo fornecedor Trygon, mensalmente.",
+        "Não há cópia; está excluída do backup."
+      ],
+      "tf": {
+        "s": "A configuração de DNS do Route 53 é copiada manualmente a cada 3 meses.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-030",
+      "section": "4.3. Periodicidade e Tipo de Backup",
+      "page": 5,
+      "quote": "o responsável pela rotina deve monitorar os prazos de validade dessas credenciais e renová-las antes do vencimento, de modo a evitar falhas silenciosas no processo de backup.",
+      "q": "Por que o responsável pela rotina de backup deve monitorar e renovar as credenciais de integração antes do vencimento?",
+      "a": "Para evitar falhas silenciosas no processo de backup.",
+      "choices": [
+        "Para reduzir custos de licença.",
+        "Para atender ao prazo de 30 dias da POL.SI.13.",
+        "Para permitir acesso de todos os colaboradores."
+      ],
+      "cloze": {
+        "text": "As credenciais de integração devem ser renovadas antes do vencimento para evitar falhas ___ no backup.",
+        "a": "silenciosas"
+      }
+    },
+    {
+      "id": "POL.SI.14-031",
+      "section": "4.3. Periodicidade e Tipo de Backup",
+      "page": 5,
+      "quote": "O Gestor do SGSI confere mensalmente as execuções, como atividade recorrente da FOR.SI.09, e registra no sistema de chamados (GLPI) as falhas, a causa e a correção.",
+      "q": "Com que frequência o Gestor do SGSI confere as execuções de backup e onde registra as falhas?",
+      "a": "Mensalmente; no sistema de chamados (GLPI).",
+      "choices": [
+        "Semanalmente; no Google Drive.",
+        "Trimestralmente; no FOR.SI.02.",
+        "Anualmente; na plataforma de automação."
+      ],
+      "tf": {
+        "s": "A conferência mensal das execuções de backup é atividade recorrente da FOR.SI.09.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-032",
+      "section": "4.3. Periodicidade e Tipo de Backup",
+      "page": 5,
+      "quote": "O resultado de cada execução fica registrado no histórico de execuções da plataforma de automação.",
+      "q": "Onde fica registrado o resultado de cada execução das rotinas de backup?",
+      "a": "No histórico de execuções da plataforma de automação.",
+      "choices": [
+        "No FOR.SI.03 – Inventário de Ativos.",
+        "No e-mail seguranca@avantsoft.com.br.",
+        "Na plataforma de assinatura eletrônica."
+      ],
+      "tf": {
+        "s": "O resultado de cada execução de backup fica registrado no histórico da plataforma de automação.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-033",
+      "section": "4.4. Retenção e Armazenamento",
+      "page": 5,
+      "quote": "Na ausência de valor específico definido para um sistema, aplica-se o piso mínimo de 90 dias corridos.",
+      "q": "Qual é o piso mínimo de retenção aplicado quando não há valor específico definido para um sistema?",
+      "a": "90 dias corridos.",
+      "choices": [
+        "30 dias corridos.",
+        "7 dias corridos.",
+        "180 dias corridos."
+      ],
+      "tf": {
+        "s": "Na ausência de valor específico, aplica-se retenção mínima de 30 dias corridos.",
+        "v": false
+      },
+      "cloze": {
+        "text": "Na ausência de valor específico, aplica-se o piso mínimo de ___ dias corridos de retenção.",
+        "a": "90"
+      }
+    },
+    {
+      "id": "POL.SI.14-034",
+      "section": "4.4. Retenção e Armazenamento",
+      "page": 6,
+      "quote": "As cópias de backup extraídas de sistemas sob responsabilidade direta da AvantSoft devem ser armazenadas em local distinto do ambiente de origem.",
+      "q": "Onde devem ser armazenadas as cópias de backup dos sistemas sob responsabilidade direta da AvantSoft?",
+      "a": "Em local distinto do ambiente de origem.",
+      "choices": [
+        "No mesmo ambiente de origem.",
+        "Nos notebooks dos colaboradores.",
+        "Em local definido pelo cliente."
+      ],
+      "tf": {
+        "s": "Os backups de sistemas delegados seguem a estratégia de armazenamento definida pelo respectivo fornecedor, observados os requisitos contratuais.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-035",
+      "section": "4.4. Retenção e Armazenamento",
+      "page": 6,
+      "quote": "Não há, até a data desta Política, exigência contratual ou legal de retenção superior à definida na seção 4.2. A tabela deve ser revisada sempre que novos contratos estabelecerem exigência específica de retenção ou quando a criticidade de um sistema for alterada.",
+      "q": "Quando a tabela de retenção deve ser revisada?",
+      "a": "Quando novos contratos estabelecerem exigência específica de retenção ou quando a criticidade de um sistema for alterada.",
+      "choices": [
+        "Apenas a cada 5 anos.",
+        "Somente após um teste de restauração com falha.",
+        "Apenas quando o fornecedor solicitar."
+      ],
+      "tf": {
+        "s": "Já existe exigência legal de retenção superior à definida na seção 4.2.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-036",
+      "section": "4.5. Segurança dos Dados no Backup",
+      "page": 6,
+      "quote": "Criptografia das cópias de backup em repouso, pelo serviço de armazenamento ou por criptografia do próprio arquivo;",
+      "q": "Quais regras de segurança as cópias de backup da AvantSoft devem observar?",
+      "a": "Controle de acesso restrito por usuário e senha e criptografia em repouso (pelo serviço de armazenamento ou do próprio arquivo).",
+      "choices": [
+        "Apenas armazenamento em mídia física.",
+        "Somente compressão dos arquivos.",
+        "Acesso público para facilitar a restauração."
+      ],
+      "tf": {
+        "s": "As cópias de backup devem ser criptografadas em repouso, pelo serviço de armazenamento ou por criptografia do próprio arquivo.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-037",
+      "section": "4.5. Segurança dos Dados no Backup",
+      "page": 6,
+      "quote": "Quando o backup for delegado a um fornecedor, sempre que possível a AvantSoft deve exigir contratualmente que o fornecedor mantenha, no mínimo, os mesmos níveis de controle de acesso e criptografia previstos nesta Política",
+      "q": "O que a AvantSoft deve exigir contratualmente, sempre que possível, de fornecedores com backup delegado?",
+      "a": "Que mantenham, no mínimo, os mesmos níveis de controle de acesso e criptografia previstos na política.",
+      "choices": [
+        "Que dispensem criptografia para agilizar a restauração.",
+        "Que entreguem as cópias em mídia física mensalmente.",
+        "Que usem o mesmo provedor de nuvem da AvantSoft."
+      ],
+      "tf": {
+        "s": "Fornecedores com backup delegado podem adotar controles de acesso inferiores aos da POL.SI.14.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-038",
+      "section": "4.6. Backup de Dados Pessoais",
+      "page": 6,
+      "quote": "O Encarregado (DPO) avalia, para cada sistema, os requisitos de proteção necessários de acordo com o tipo de dado pessoal envolvido e a finalidade do tratamento;",
+      "q": "Quem avalia os requisitos de proteção dos backups que contêm dados pessoais?",
+      "a": "O Encarregado (DPO).",
+      "choices": [
+        "O CEO.",
+        "A Trygon.",
+        "O CTO."
+      ],
+      "cloze": {
+        "text": "O ___ avalia, para cada sistema, os requisitos de proteção de backups com dados pessoais.",
+        "a": "Encarregado (DPO)"
+      }
+    },
+    {
+      "id": "POL.SI.14-039",
+      "section": "4.6. Backup de Dados Pessoais",
+      "page": 6,
+      "quote": "O tempo de retenção dos backups que contenham dados pessoais não pode exceder o prazo de guarda definido para os dados originais, conforme o Inventário de Ativos e a legislação aplicável (LGPD);",
+      "q": "Qual é o limite do tempo de retenção dos backups que contenham dados pessoais?",
+      "a": "Não pode exceder o prazo de guarda definido para os dados originais.",
+      "choices": [
+        "Deve ser sempre de pelo menos 5 anos.",
+        "Deve ser o dobro do prazo dos dados originais.",
+        "Não há limite."
+      ],
+      "tf": {
+        "s": "Backups com dados pessoais podem ser retidos por mais tempo que os dados originais.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-040",
+      "section": "4.6. Backup de Dados Pessoais",
+      "page": 6,
+      "quote": "Instruções contratuais de clientes sobre prazo de retenção ou eliminação de backups envolvendo dados pessoais tratados pela AvantSoft como Operadora prevalecem sobre esta Política.",
+      "q": "Quando a AvantSoft atua como Operadora, o que prevalece sobre a POL.SI.14 quanto à retenção/eliminação de backups com dados pessoais?",
+      "a": "As instruções contratuais dos clientes.",
+      "choices": [
+        "A decisão do fornecedor de infraestrutura.",
+        "O piso de 90 dias da política.",
+        "A preferência do Gestor do SGSI."
+      ],
+      "tf": {
+        "s": "Instruções contratuais de clientes sobre retenção de backups com dados pessoais prevalecem sobre a POL.SI.14 quando a AvantSoft é Operadora.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-041",
+      "section": "4.7. Testes de Restauração",
+      "page": 6,
+      "quote": "Criticidade Alta: teste trimestral; Criticidade Média: teste trimestral.",
+      "q": "Qual é a periodicidade mínima dos testes de restauração para sistemas de criticidade Alta e Média?",
+      "a": "Trimestral.",
+      "choices": [
+        "Mensal.",
+        "Semestral.",
+        "Anual."
+      ],
+      "tf": {
+        "s": "Sistemas de criticidade Média exigem teste de restauração semestral.",
+        "v": false
+      },
+      "cloze": {
+        "text": "Sistemas de criticidade Alta e Média exigem teste de restauração ___.",
+        "a": "trimestral"
+      }
+    },
+    {
+      "id": "POL.SI.14-042",
+      "section": "4.7. Testes de Restauração",
+      "page": 6,
+      "quote": "Sistemas de criticidade Baixa não exigem teste periódico formal, podendo ser verificados por amostragem a critério do Gestor do SGSI.",
+      "q": "Sistemas de criticidade Baixa exigem teste periódico formal de restauração?",
+      "a": "Não; podem ser verificados por amostragem a critério do Gestor do SGSI.",
+      "choices": [
+        "Sim, trimestral.",
+        "Sim, anual.",
+        "Sim, mensal."
+      ],
+      "tf": {
+        "s": "Sistemas de criticidade Baixa podem ser verificados por amostragem, a critério do Gestor do SGSI.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-043",
+      "section": "4.7. Testes de Restauração",
+      "page": 7,
+      "quote": "Para os sistemas sob responsabilidade direta da AvantSoft (seção 4.2.1), o COO conduz o teste de restauração, podendo delegar a execução técnica a outro colaborador ou a fornecedor contratado, mantendo a validação final sob sua responsabilidade.",
+      "q": "Quem conduz o teste de restauração dos sistemas sob responsabilidade direta da AvantSoft?",
+      "a": "O COO (mantendo a validação final, mesmo delegando a execução técnica).",
+      "choices": [
+        "O CEO.",
+        "A Trygon.",
+        "O CTO."
+      ],
+      "tf": {
+        "s": "O COO pode delegar a execução técnica do teste, mas mantém a validação final sob sua responsabilidade.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-044",
+      "section": "4.7. Testes de Restauração",
+      "page": 7,
+      "quote": "Para os sistemas com backup delegado a fornecedores (seção 4.2.2), a evidência do teste de restauração deve ser obtida do próprio fornecedor, com periodicidade definida em contrato ou SLA, conforme a seção 4.8, e revisada pelo Gestor do SGSI.",
+      "q": "Para sistemas com backup delegado, como é obtida a evidência do teste de restauração?",
+      "a": "Do próprio fornecedor, com periodicidade definida em contrato ou SLA, revisada pelo Gestor do SGSI.",
+      "choices": [
+        "Executada pelo COO trimestralmente.",
+        "Não é exigida evidência.",
+        "Pela auditoria externa anual."
+      ],
+      "tf": {
+        "s": "A evidência de teste de restauração de sistemas delegados é revisada pelo Gestor do SGSI.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-045",
+      "section": "4.7. Testes de Restauração",
+      "page": 7,
+      "quote": "Os resultados dos testes de restauração são registrados no sistema de chamados (GLPI), incluindo data, sistema testado e resultado obtido.",
+      "q": "Onde são registrados os resultados dos testes de restauração e que informações incluem?",
+      "a": "No sistema de chamados (GLPI), com data, sistema testado e resultado obtido.",
+      "choices": [
+        "No Google Drive, apenas com a data.",
+        "Na plataforma de automação, apenas com o resultado.",
+        "No FOR.SI.03, com o nome do fornecedor."
+      ],
+      "cloze": {
+        "text": "Os resultados dos testes de restauração são registrados no sistema de chamados (___).",
+        "a": "GLPI"
+      }
+    },
+    {
+      "id": "POL.SI.14-046",
+      "section": "4.8. Backup em Serviços de Nuvem e Fornecedores",
+      "page": 7,
+      "quote": "Para os sistemas listados na seção 4.2.2, os requisitos de periodicidade, retenção, RPO, RTO, criptografia e evidência de teste de restauração devem constar formalmente em contrato ou SLA com o fornecedor;",
+      "q": "Quais requisitos devem constar em contrato ou SLA para os sistemas com backup delegado?",
+      "a": "Periodicidade, retenção, RPO, RTO, criptografia e evidência de teste de restauração.",
+      "choices": [
+        "Apenas preço e prazo de vigência.",
+        "Somente RPO e RTO.",
+        "Apenas a localização do data center."
+      ],
+      "tf": {
+        "s": "A evidência de teste de restauração deve constar em contrato ou SLA com o fornecedor dos sistemas da seção 4.2.2.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-047",
+      "section": "4.8. Backup em Serviços de Nuvem e Fornecedores",
+      "page": 7,
+      "quote": "Para fornecedores SaaS que não disponibilizam recurso de backup no plano contratado, aplica-se a exclusão prevista na seção 4.9, cabendo ao Gestor do SGSI avaliar controles compensatórios quando necessário;",
+      "q": "O que se aplica a fornecedores SaaS que não disponibilizam recurso de backup no plano contratado?",
+      "a": "A exclusão prevista na seção 4.9, cabendo ao Gestor do SGSI avaliar controles compensatórios quando necessário.",
+      "choices": [
+        "O cancelamento obrigatório do serviço.",
+        "Backup manual diário pelo CEO.",
+        "Retenção mínima de 90 dias pelo fornecedor."
+      ],
+      "tf": {
+        "s": "Para SaaS sem recurso de backup, o CTO avalia controles compensatórios.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-048",
+      "section": "4.9. Exclusões do Backup",
+      "page": 7,
+      "quote": "O 1Password (cofre de senhas e credenciais): a AvantSoft optou, deliberadamente, por não realizar backup adicional desse sistema, por entender que a criação de uma cópia externa de credenciais representaria um vetor de ataque desproporcional ao risco que se pretende mitigar;",
+      "q": "Por que a AvantSoft não realiza backup adicional do 1Password?",
+      "a": "Porque uma cópia externa de credenciais representaria um vetor de ataque desproporcional ao risco que se pretende mitigar.",
+      "choices": [
+        "Porque o 1Password é gerido pelo cliente.",
+        "Porque o custo do backup seria muito alto.",
+        "Porque o 1Password já está no backup do Google Workspace."
+      ],
+      "tf": {
+        "s": "O 1Password é excluído do backup deliberadamente pela AvantSoft.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-049",
+      "section": "4.9. Exclusões do Backup",
+      "page": 7,
+      "quote": "O e-mail corporativo (Gmail): por conter informações sigilosas cujo acesso deve ficar restrito, a AvantSoft optou por não copiá-lo para fora do Google Workspace. O e-mail segue protegido pelos controles nativos do Google Workspace (lixeira e recuperação pelo administrador);",
+      "q": "Por que o e-mail corporativo (Gmail) não é copiado para fora do Google Workspace?",
+      "a": "Por conter informações sigilosas cujo acesso deve ficar restrito; segue protegido pelos controles nativos (lixeira e recuperação pelo administrador).",
+      "choices": [
+        "Porque é copiado diariamente para o bucket S3 da Trygon.",
+        "Porque o Gmail não contém dados relevantes.",
+        "Porque é gerido diretamente pelos clientes."
+      ],
+      "tf": {
+        "s": "O e-mail corporativo (Gmail) entra na cópia semanal armazenada no bucket S3 da Trygon.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-050",
+      "section": "4.9. Exclusões do Backup",
+      "page": 8,
+      "quote": "O ClickSign (assinatura eletrônica): não requer backup dedicado, uma vez que as cópias dos documentos assinados são salvas nos Shared Drives do Google Workspace, cobertos pelo backup previsto na seção 4.2.1, e permanecem disponíveis na própria plataforma;",
+      "q": "Por que o ClickSign não requer backup dedicado?",
+      "a": "Porque as cópias dos documentos assinados ficam nos Shared Drives do Google Workspace (cobertos pelo backup) e permanecem disponíveis na própria plataforma.",
+      "choices": [
+        "Porque é um cofre de credenciais.",
+        "Porque o fornecedor Trygon faz o backup.",
+        "Porque documentos assinados não precisam ser preservados."
+      ],
+      "tf": {
+        "s": "As cópias dos documentos assinados no ClickSign são salvas nos Shared Drives do Google Workspace.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-051",
+      "section": "5. Controle de Registros",
+      "page": 8,
+      "quote": "Registros de teste de restauração | Diretor de Operações (COO) | Sistema de chamados (GLPI) | Controle de acesso por usuário e senha; backup. | 3 anos",
+      "q": "Qual é o tempo de retenção dos registros de teste de restauração e quem é o responsável?",
+      "a": "3 anos; Diretor de Operações (COO).",
+      "choices": [
+        "1 ano; CEO.",
+        "90 dias; Gestor do SGSI.",
+        "5 anos; CTO."
+      ],
+      "tf": {
+        "s": "Os registros de teste de restauração ficam no sistema de chamados (GLPI) por 3 anos.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-052",
+      "section": "5. Controle de Registros",
+      "page": 8,
+      "quote": "Contratos e SLAs com fornecedores de infraestrutura contendo cláusulas de backup | Gestor do SGSI | Repositório documental do SGSI / plataforma de assinatura eletrônica | Controle de acesso por usuário e senha; backup. | 3 anos após o encerramento do contrato",
+      "q": "Por quanto tempo são retidos os contratos e SLAs com fornecedores de infraestrutura contendo cláusulas de backup?",
+      "a": "3 anos após o encerramento do contrato.",
+      "choices": [
+        "3 anos a partir da assinatura.",
+        "90 dias após o encerramento.",
+        "Somente durante a vigência do contrato."
+      ],
+      "tf": {
+        "s": "O responsável pelos contratos e SLAs com cláusulas de backup é o COO.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-053",
+      "section": "6. Validade e Gestão",
+      "page": 8,
+      "quote": "Este documento entra em vigor na data de sua aprovação e deve ser revisado anualmente, ou sempre que ocorrerem mudanças relevantes no ambiente tecnológico, nos fornecedores de infraestrutura ou nos requisitos legais e contratuais da AvantSoft. O responsável pela sua gestão e atualização é o Gestor do SGSI da AvantSoft.",
+      "q": "Com que frequência a POL.SI.14 deve ser revisada e quem é o responsável pela sua gestão?",
+      "a": "Anualmente (ou em mudanças relevantes); Gestor do SGSI.",
+      "choices": [
+        "Semestralmente; CEO.",
+        "A cada 2 anos; Gestor do SGSI.",
+        "Anualmente; CTO."
+      ],
+      "tf": {
+        "s": "A POL.SI.14 também deve ser revisada quando houver mudanças relevantes nos fornecedores de infraestrutura.",
+        "v": true
+      }
+    },
+    {
+      "id": "POL.SI.14-054",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "Código: POL.SI.14 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é a classificação da POL.SI.14?",
+      "a": "Interno.",
+      "choices": [
+        "Público.",
+        "Confidencial.",
+        "Restrito."
+      ],
+      "tf": {
+        "s": "A POL.SI.14 é classificada como Pública.",
+        "v": false
+      }
+    },
+    {
+      "id": "POL.SI.14-055",
+      "section": "Histórico de Alterações",
+      "page": 8,
+      "quote": "Reestruturação da tabela de ativos em responsabilidade direta e delegada, inclusão de coluna de retenção, revisão dos itens 4.3, 4.4, 4.7, 4.8 e 4.9, e adequação ao layout padrão da POL.SI.01. Versão aprovada em 10/09/2026.",
+      "q": "Em que data foi aprovada a versão 0.2 da POL.SI.14?",
+      "a": "Em 10/09/2026.",
+      "choices": [
+        "Em 09/09/2026.",
+        "Em 16/12/2026.",
+        "Em 02/09/2026."
+      ],
+      "tf": {
+        "s": "A versão 0.2 da POL.SI.14 incluiu a coluna de retenção na tabela de ativos.",
+        "v": true
+      }
+    }
+  ]
+}

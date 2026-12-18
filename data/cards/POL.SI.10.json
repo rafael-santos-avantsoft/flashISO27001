@@ -1,0 +1,472 @@
+{
+  "doc": "POL.SI.10",
+  "title": "Política de Controle de Acesso",
+  "file": "POL.SI.10 - Politica de Controle de Acesso - AvantSoft.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações",
+  "cards": [
+    {
+      "id": "POL.SI.10-001",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "Código: POL.SI.10 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é o código da Política de Controle de Acesso?",
+      "a": "POL.SI.10.",
+      "choices": ["POL.SI.08.", "POL.SI.11.", "FOR.SI.08."],
+      "tf": { "s": "A Política de Controle de Acesso é classificada como Interno.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-002",
+      "section": "1.1. Finalidade",
+      "page": 2,
+      "quote": "O objetivo desta Política é estabelecer as diretrizes e os critérios para concessão, modificação, revisão e revogação de acessos lógicos aos sistemas, informações e demais ativos da AvantSoft, assegurando que tais acessos sejam concedidos de forma controlada, rastreável e alinhada às necessidades do negócio",
+      "q": "A Política de Controle de Acesso trata de que tipo de acessos?",
+      "a": "Acessos lógicos aos sistemas, informações e demais ativos da AvantSoft.",
+      "choices": ["Acessos físicos às instalações.", "Apenas acessos de clientes.", "Apenas acessos à rede Wi-Fi do escritório."],
+      "tf": { "s": "A Política de Controle de Acesso visa garantir que os acessos sejam concedidos de forma controlada, rastreável e alinhada às necessidades do negócio.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-003",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "abrange todos os sistemas, aplicações, serviços em nuvem (IaaS, PaaS e SaaS), ambientes de infraestrutura, ferramentas de desenvolvimento e colaboração, plataformas administrativas e demais ativos constantes no Inventário de Ativos da AvantSoft, considerando que a operação da empresa é integralmente remota e baseada em serviços de nuvem.",
+      "q": "Quais modelos de serviço em nuvem são citados no escopo da Política de Controle de Acesso?",
+      "a": "IaaS, PaaS e SaaS.",
+      "choices": ["Apenas SaaS.", "IaaS e on-premises.", "PaaS e FaaS."],
+      "cloze": { "text": "A política abrange todos os sistemas, aplicações, serviços em nuvem (IaaS, PaaS e ___).", "a": "SaaS" }
+    },
+    {
+      "id": "POL.SI.10-004",
+      "section": "1.3. Usuários",
+      "page": 2,
+      "quote": "Esta Política é de cumprimento obrigatório pelo CTO, pelo Diretor de Operações (Gestor do SGSI) e por todos os colaboradores, sócios, prestadores de serviço, fornecedores e demais terceiros que possuam, ou venham a possuir, acesso aos ambientes lógicos da AvantSoft",
+      "q": "Fornecedores e terceiros com acesso aos ambientes lógicos da AvantSoft devem cumprir a Política de Controle de Acesso?",
+      "a": "Sim, o cumprimento é obrigatório para eles também.",
+      "tf": { "s": "A Política de Controle de Acesso é obrigatória apenas para colaboradores CLT.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-005",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "Norma ISO/IEC 27001:2022, Anexo A, controles A.5.15, A.5.16, A.5.18, A.8.2 e A.8.3",
+      "q": "Quais controles do Anexo A da ISO/IEC 27001:2022 são referenciados pela Política de Controle de Acesso?",
+      "a": "A.5.15, A.5.16, A.5.18, A.8.2 e A.8.3.",
+      "choices": ["A.5.10, A.6.7 e A.8.1.", "A.7.10, A.7.14 e A.8.10.", "A.5.17, A.8.5 e A.8.15."],
+      "cloze": { "text": "Norma ISO/IEC 27001:2022, Anexo A, controles A.5.15, A.5.16, ___, A.8.2 e A.8.3.", "a": "A.5.18" }
+    },
+    {
+      "id": "POL.SI.10-006",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "FOR.SI.08 – Matriz de Controle de Acesso",
+      "q": "Qual é o código do formulário Matriz de Controle de Acesso?",
+      "a": "FOR.SI.08.",
+      "choices": ["FOR.SI.03.", "FOR.SI.07.", "PRC.SI.01."],
+      "tf": { "s": "A POL.SI.11 referenciada na Política de Controle de Acesso é a Política de Segurança com Fornecedores.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-007",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "PRC.RH.01 – Procedimento de Seleção, Contratação e Integração de Colaboradores",
+      "q": "Qual é o título do PRC.RH.01?",
+      "a": "Procedimento de Seleção, Contratação e Integração de Colaboradores.",
+      "choices": ["Procedimento de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos.", "Procedimento de Gestão de Incidentes de Segurança.", "Procedimento de Documentação e Controle de Registros."]
+    },
+    {
+      "id": "POL.SI.10-008",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Identidade – Representação única de um usuário ou entidade em um sistema, normalmente associada a um identificador exclusivo (login).",
+      "q": "Como a Política de Controle de Acesso define Identidade?",
+      "a": "Representação única de um usuário ou entidade em um sistema, normalmente associada a um identificador exclusivo (login).",
+      "tf": { "s": "Para a Política de Controle de Acesso, Acesso é a permissão concedida a um usuário para utilizar determinado sistema, recurso, informação ou funcionalidade.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-009",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Perfil de Acesso (Papel) – Conjunto estruturado de permissões previamente definidas, atribuídas de acordo com a função exercida pelo usuário na organização.",
+      "q": "O que é um Perfil de Acesso (Papel)?",
+      "a": "Conjunto estruturado de permissões previamente definidas, atribuídas de acordo com a função exercida pelo usuário.",
+      "choices": ["O login individual do usuário.", "Uma conta compartilhada por uma equipe.", "O registro de logs de um usuário privilegiado."]
+    },
+    {
+      "id": "POL.SI.10-010",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "RBAC (Role-Based Access Control) – Modelo de controle de acesso no qual os direitos são concedidos com base em papéis organizacionais previamente definidos, e não diretamente a usuários individuais.",
+      "q": "O que significa a sigla RBAC?",
+      "a": "Role-Based Access Control (Controle de Acesso Baseado em Papéis).",
+      "choices": ["Rule-Based Access Control.", "Risk-Based Authentication Control.", "Remote-Based Access Configuration."],
+      "tf": { "s": "No RBAC, os direitos são concedidos diretamente a usuários individuais.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-011",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Acesso Privilegiado – Acesso que permite realizar alterações administrativas, configurações críticas, gestão de usuários ou qualquer ação que possa impactar a segurança, disponibilidade ou integridade dos sistemas.",
+      "q": "O que caracteriza um Acesso Privilegiado?",
+      "a": "Permitir alterações administrativas, configurações críticas, gestão de usuários ou ações que possam impactar segurança, disponibilidade ou integridade dos sistemas.",
+      "tf": { "s": "A gestão de usuários é um exemplo de ação que caracteriza acesso privilegiado.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-012",
+      "section": "3. Terminologia",
+      "page": 3,
+      "quote": "Princípio do Menor Privilégio – Diretriz segundo a qual cada usuário deve possuir apenas os direitos de acesso estritamente necessários ao desempenho de suas atividades.",
+      "q": "O que estabelece o Princípio do Menor Privilégio?",
+      "a": "Que cada usuário possua apenas os direitos de acesso estritamente necessários ao desempenho de suas atividades.",
+      "cloze": { "text": "Princípio do ___: cada usuário deve possuir apenas os direitos de acesso estritamente necessários ao desempenho de suas atividades.", "a": "Menor Privilégio" }
+    },
+    {
+      "id": "POL.SI.10-013",
+      "section": "4. Diretrizes para o Controle de Acesso",
+      "page": 3,
+      "quote": "A AvantSoft opera 100% em regime remoto e depende integralmente de serviços de nuvem (IaaS, PaaS e SaaS) [...]. Por esse motivo, o controle de acesso é tratado como um componente essencial do SGSI.",
+      "q": "Por que o controle de acesso é tratado como componente essencial do SGSI da AvantSoft?",
+      "a": "Porque a AvantSoft opera 100% em regime remoto e depende integralmente de serviços de nuvem.",
+      "tf": { "s": "A AvantSoft depende integralmente de serviços de nuvem para seus processos de desenvolvimento, manutenção e entrega de software.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-014",
+      "section": "4.1. Princípios Gerais",
+      "page": 3,
+      "quote": "Nenhum acesso deve ser concedido sem autorização prévia do responsável pelo ativo ou do Diretor de Operações.",
+      "q": "Quem deve autorizar previamente a concessão de um acesso?",
+      "a": "O responsável pelo ativo ou o Diretor de Operações.",
+      "choices": ["Somente o CTO.", "A Responsável de RH.", "O gestor direto do colaborador, sem outra aprovação."],
+      "tf": { "s": "Um acesso pode ser concedido sem autorização prévia se for urgente.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-015",
+      "section": "4.1. Princípios Gerais",
+      "page": 3,
+      "quote": "Todos os acessos devem estar vinculados a uma identidade individual e única, sendo vedada a utilização de contas compartilhadas, salvo quando tecnicamente justificadas e formalmente aprovadas pelo Diretor de Operações, conforme o item 4.11.",
+      "q": "Em que condição contas compartilhadas podem ser usadas, segundo a Política de Controle de Acesso?",
+      "a": "Quando tecnicamente justificadas e formalmente aprovadas pelo Diretor de Operações (item 4.11).",
+      "choices": ["Sempre que a equipe concordar.", "Quando aprovadas pelo CTO verbalmente.", "Nunca, sem exceção."]
+    },
+    {
+      "id": "POL.SI.10-016",
+      "section": "4.1. Princípios Gerais",
+      "page": 3,
+      "quote": "Os direitos de acesso devem observar o princípio do menor privilégio e da necessidade de conhecer [...]. Sempre que aplicável, deve ser adotada a segregação de funções, reduzindo riscos operacionais e de segurança.",
+      "q": "Quais princípios os direitos de acesso devem observar, segundo os Princípios Gerais?",
+      "a": "Menor privilégio e necessidade de conhecer, com segregação de funções sempre que aplicável.",
+      "tf": { "s": "Sempre que aplicável, deve ser adotada a segregação de funções.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-017",
+      "section": "4.2. Modelo de Controle de Acesso (RBAC)",
+      "page": 4,
+      "quote": "A AvantSoft adota, sempre que possível, o Controle de Acesso Baseado em Papéis (RBAC – Role-Based Access Control) como modelo padrão",
+      "q": "Qual é o modelo padrão de controle de acesso adotado pela AvantSoft?",
+      "a": "RBAC – Controle de Acesso Baseado em Papéis.",
+      "choices": ["DAC – Controle de Acesso Discricionário.", "MAC – Controle de Acesso Mandatório.", "ABAC – Controle de Acesso Baseado em Atributos."]
+    },
+    {
+      "id": "POL.SI.10-018",
+      "section": "4.2. Modelo de Controle de Acesso (RBAC)",
+      "page": 4,
+      "quote": "Quando a adoção de um perfil RBAC não for tecnicamente possível [...], o acesso pode ser concedido diretamente ao usuário, desde que devidamente justificado, registrado e aprovado pelo Diretor de Operações.",
+      "q": "O que é necessário para conceder acesso diretamente ao usuário quando o RBAC não for tecnicamente possível?",
+      "a": "Que seja justificado, registrado e aprovado pelo Diretor de Operações.",
+      "tf": { "s": "Quando o RBAC não for possível, o acesso direto ao usuário deve ser aprovado pelo CTO.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-019",
+      "section": "4.2. Modelo de Controle de Acesso (RBAC)",
+      "page": 4,
+      "quote": "Os perfis de acesso e os respectivos direitos associados aos sistemas e serviços da AvantSoft devem estar formalmente documentados na FOR.SI.08 – Matriz de Controle de Acesso [...]. A matriz deve ser mantida atualizada pelo Diretor de Operações",
+      "q": "Onde são documentados os perfis de acesso e seus direitos, e quem mantém esse documento atualizado?",
+      "a": "Na FOR.SI.08 – Matriz de Controle de Acesso, mantida pelo Diretor de Operações.",
+      "choices": ["No FOR.SI.03, mantido pela Responsável de RH.", "No DOC.SI.01, mantido pelo CTO.", "No sistema de chamados, mantido pelo CTO."],
+      "cloze": { "text": "Os perfis de acesso devem estar formalmente documentados na ___ – Matriz de Controle de Acesso.", "a": "FOR.SI.08" }
+    },
+    {
+      "id": "POL.SI.10-020",
+      "section": "4.2. Modelo de Controle de Acesso (RBAC)",
+      "page": 4,
+      "quote": "A responsabilidade pela implementação técnica dos controles de acesso é do CTO, podendo ser delegada operacionalmente, com registro da delegação, sem prejuízo da responsabilidade final.",
+      "q": "Quem é responsável pela implementação técnica dos controles de acesso?",
+      "a": "O CTO, que pode delegar operacionalmente com registro, sem prejuízo da responsabilidade final.",
+      "choices": ["O Diretor de Operações.", "A Responsável de RH.", "Cada responsável pelo ativo."],
+      "tf": { "s": "Ao delegar a implementação técnica dos controles de acesso, o CTO deixa de ter responsabilidade final.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-021",
+      "section": "4.3. Gestão do Ciclo de Vida da Identidade",
+      "page": 4,
+      "quote": "um ciclo de vida formalmente controlado, compreendendo as etapas de criação, alteração, suspensão e revogação.",
+      "q": "Quais são as etapas do ciclo de vida da identidade?",
+      "a": "Criação, alteração, suspensão e revogação.",
+      "choices": ["Solicitação, aprovação e uso.", "Criação, uso e arquivamento.", "Cadastro, auditoria e exclusão."],
+      "cloze": { "text": "O ciclo de vida da identidade compreende as etapas de criação, alteração, ___ e revogação.", "a": "suspensão" }
+    },
+    {
+      "id": "POL.SI.10-022",
+      "section": "4.3. Gestão do Ciclo de Vida da Identidade",
+      "page": 4,
+      "quote": "A criação de identidade deve ocorrer exclusivamente mediante vínculo formal com a organização — empregatício, societário ou contratual —, conforme o PRC.RH.01 [...] Cada identidade deve ser individual, única e intransferível.",
+      "q": "Qual é a condição para criação de uma identidade de acesso?",
+      "a": "Vínculo formal com a organização (empregatício, societário ou contratual), associada a uma função previamente definida.",
+      "tf": { "s": "Cada identidade deve ser individual, única e intransferível.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-023",
+      "section": "4.3. Gestão do Ciclo de Vida da Identidade",
+      "page": 4,
+      "quote": "Alterações de função, mudança de responsabilidades ou encerramento de vínculo devem implicar revisão imediata dos direitos de acesso. No caso de desligamento ou término contratual, os acessos devem ser revogados conforme o PRC.RH.02",
+      "q": "Conforme qual procedimento os acessos são revogados no desligamento ou término contratual?",
+      "a": "PRC.RH.02.",
+      "choices": ["PRC.RH.01.", "PRC.SI.03.", "PRC.SI.01."]
+    },
+    {
+      "id": "POL.SI.10-024",
+      "section": "4.3. Gestão do Ciclo de Vida da Identidade",
+      "page": 4,
+      "quote": "A execução técnica da criação, alteração e revogação das identidades é de responsabilidade do CTO, que pode delegá-la. A Responsável de RH coordena as etapas de admissão e de desligamento, conforme o PRC.RH.01 e o PRC.RH.02",
+      "q": "Quem coordena as etapas de admissão e de desligamento no ciclo de vida da identidade?",
+      "a": "A Responsável de RH.",
+      "choices": ["O CTO.", "O Diretor de Operações.", "O gestor do projeto."],
+      "tf": { "s": "A execução técnica da criação e revogação de identidades é de responsabilidade da Responsável de RH.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-025",
+      "section": "4.4. Concessão, Alteração e Revogação de Acesso",
+      "page": 4,
+      "quote": "A concessão de acessos aos sistemas da AvantSoft deve ocorrer mediante solicitação formal, contendo justificativa, identificação do usuário, perfil requerido e aprovação do responsável pelo ativo ou do Diretor de Operações.",
+      "q": "O que deve conter a solicitação formal de concessão de acesso?",
+      "a": "Justificativa, identificação do usuário, perfil requerido e aprovação do responsável pelo ativo ou do Diretor de Operações.",
+      "tf": { "s": "A solicitação formal de acesso deve conter o perfil requerido.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-026",
+      "section": "4.4. Concessão, Alteração e Revogação de Acesso",
+      "page": 5,
+      "quote": "A solicitação é registrada no sistema de chamados. Na admissão, os acessos iniciais do perfil do cargo são registrados no Checklist de Integração, conforme o PRC.RH.01.",
+      "q": "Onde são registrados os acessos iniciais do perfil do cargo na admissão?",
+      "a": "No Checklist de Integração, conforme o PRC.RH.01.",
+      "choices": ["No FOR.SI.08.", "No FOR.SI.03.", "No Anexo Contratual de Segurança."],
+      "cloze": { "text": "Na admissão, os acessos iniciais do perfil do cargo são registrados no ___, conforme o PRC.RH.01.", "a": "Checklist de Integração" }
+    },
+    {
+      "id": "POL.SI.10-027",
+      "section": "4.4. Concessão, Alteração e Revogação de Acesso",
+      "page": 5,
+      "quote": "sendo obrigatória a manutenção de registro que permita identificar o solicitante, o aprovador, o executor da implementação e a data da concessão.",
+      "q": "O registro de concessão de acesso deve permitir identificar quais informações?",
+      "a": "O solicitante, o aprovador, o executor da implementação e a data da concessão.",
+      "tf": { "s": "A implementação técnica do acesso pode ser realizada antes da autorização, desde que registrada.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-028",
+      "section": "4.4. Concessão, Alteração e Revogação de Acesso",
+      "page": 5,
+      "quote": "A revogação ou alteração de acessos deve ocorrer sempre que houver: Mudança de função; Alteração de responsabilidades; Identificação de risco; Desligamento ou término contratual; Determinação da Alta Direção, do CTO ou do Diretor de Operações.",
+      "q": "Em quais situações a revogação ou alteração de acessos deve ocorrer?",
+      "a": "Mudança de função, alteração de responsabilidades, identificação de risco, desligamento/término contratual ou determinação da Alta Direção, do CTO ou do Diretor de Operações.",
+      "tf": { "s": "A identificação de risco é uma das situações que exigem revogação ou alteração de acessos.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-029",
+      "section": "4.4. Concessão, Alteração e Revogação de Acesso",
+      "page": 5,
+      "quote": "Todos os registros relacionados à concessão, alteração e revogação de acessos devem ser mantidos no sistema de chamados, como evidência de controle.",
+      "q": "Onde devem ser mantidos os registros de concessão, alteração e revogação de acessos?",
+      "a": "No sistema de chamados.",
+      "choices": ["No FOR.SI.08 – Matriz de Controle de Acesso.", "No Google Drive pessoal do gestor.", "Em e-mails arquivados."]
+    },
+    {
+      "id": "POL.SI.10-030",
+      "section": "4.5. Gestão de Acessos Privilegiados",
+      "page": 5,
+      "quote": "A concessão de acesso privilegiado deve ocorrer exclusivamente quando houver necessidade operacional comprovada, devendo estar vinculada a perfil específico definido na FOR.SI.08 – Matriz de Controle de Acesso. A atribuição desse tipo de acesso deve possuir justificativa formal e aprovação explícita do Diretor de Operações.",
+      "q": "Quem aprova explicitamente a atribuição de acesso privilegiado?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O responsável pelo ativo.", "A Alta Direção (CEO)."],
+      "tf": { "s": "O acesso privilegiado deve estar vinculado a perfil específico definido na FOR.SI.08.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-031",
+      "section": "4.5. Gestão de Acessos Privilegiados",
+      "page": 5,
+      "quote": "Os acessos privilegiados devem ser individualizados, sendo vedada a utilização de contas administrativas compartilhadas, salvo quando tecnicamente indispensável e acompanhada de controles compensatórios adequados.",
+      "q": "Em que condição uma conta administrativa compartilhada pode ser usada?",
+      "a": "Quando tecnicamente indispensável e acompanhada de controles compensatórios adequados.",
+      "tf": { "s": "Contas administrativas compartilhadas são permitidas livremente para equipes pequenas.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-032",
+      "section": "4.5. Gestão de Acessos Privilegiados",
+      "page": 5,
+      "quote": "Sempre que tecnicamente viável, as atividades realizadas por usuários com privilégios elevados devem ser registradas por meio de logs ou mecanismos equivalentes, permitindo rastreabilidade e auditoria posterior.",
+      "q": "Como devem ser registradas as atividades de usuários com privilégios elevados?",
+      "a": "Por meio de logs ou mecanismos equivalentes, sempre que tecnicamente viável.",
+      "cloze": { "text": "As atividades de usuários com privilégios elevados devem ser registradas por meio de ___ ou mecanismos equivalentes.", "a": "logs" }
+    },
+    {
+      "id": "POL.SI.10-033",
+      "section": "4.6. Revisão Periódica de Acessos",
+      "page": 5,
+      "quote": "A AvantSoft deve realizar revisão formal dos direitos de acesso concedidos aos usuários, com periodicidade mínima semestral",
+      "q": "Qual é a periodicidade mínima da revisão formal dos direitos de acesso?",
+      "a": "Semestral.",
+      "choices": ["Trimestral.", "Anual.", "Mensal."],
+      "tf": { "s": "A revisão formal dos direitos de acesso deve ser realizada no mínimo anualmente.", "v": false },
+      "cloze": { "text": "A revisão formal dos direitos de acesso deve ter periodicidade mínima ___.", "a": "semestral" }
+    },
+    {
+      "id": "POL.SI.10-034",
+      "section": "4.6. Revisão Periódica de Acessos",
+      "page": 6,
+      "quote": "Adequação do perfil atribuído; Existência de acessos privilegiados desnecessários; Usuários sem vínculo ativo; Acessos inconsistentes com a função atual.",
+      "q": "O que a revisão periódica de acessos deve considerar, no mínimo?",
+      "a": "Adequação do perfil, acessos privilegiados desnecessários, usuários sem vínculo ativo e acessos inconsistentes com a função atual.",
+      "tf": { "s": "A revisão periódica deve verificar usuários sem vínculo ativo.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-035",
+      "section": "4.6. Revisão Periódica de Acessos",
+      "page": 6,
+      "quote": "A revisão periódica é registrada no sistema de chamados, com os itens verificados e o resultado, sob responsabilidade do Diretor de Operações, que pode contar com o apoio de fornecedor contratado para a execução.",
+      "q": "Quem é responsável pela revisão periódica de acessos e onde ela é registrada?",
+      "a": "O Diretor de Operações; no sistema de chamados.",
+      "choices": ["O CTO; no FOR.SI.08.", "A Responsável de RH; no FOR.SI.03.", "Um auditor externo; em relatório PDF."],
+      "tf": { "s": "Inconsistências identificadas na revisão periódica devem ser ajustadas de forma imediata, com registro das alterações.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-036",
+      "section": "4.7. Acesso de Terceiros e Fornecedores",
+      "page": 6,
+      "quote": "O acesso concedido a terceiros, fornecedores ou prestadores de serviço deve ser limitado ao escopo estritamente necessário para a execução das atividades contratadas, em conformidade com a POL.SI.11 – Política de Segurança com Fornecedores.",
+      "q": "Com qual política o acesso de terceiros e fornecedores deve estar em conformidade?",
+      "a": "POL.SI.11 – Política de Segurança com Fornecedores.",
+      "choices": ["POL.SI.05 – Política de Uso Aceitável de Ativos.", "POL.SI.07 – Política de BYOD.", "POL.SI.02 – Política de Privacidade."]
+    },
+    {
+      "id": "POL.SI.10-037",
+      "section": "4.7. Acesso de Terceiros e Fornecedores",
+      "page": 6,
+      "quote": "Estar vinculado a contrato ou instrumento formal equivalente; Possuir prazo definido ou condição de encerramento estabelecida; Ser concedido mediante aprovação formal do Diretor de Operações, registrada no sistema de chamados; Estar associado a perfil previamente definido na FOR.SI.08",
+      "q": "Quais requisitos todo acesso de terceiros deve cumprir?",
+      "a": "Vínculo a contrato ou instrumento formal; prazo ou condição de encerramento; aprovação formal do Diretor de Operações registrada no sistema de chamados; perfil definido na FOR.SI.08.",
+      "tf": { "s": "O acesso de terceiros pode ser concedido por prazo indeterminado, sem condição de encerramento.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-038",
+      "section": "4.7. Acesso de Terceiros e Fornecedores",
+      "page": 6,
+      "quote": "Os acessos concedidos a terceiros devem ser revisados periodicamente e revogados imediatamente após o término do contrato ou da necessidade operacional.",
+      "q": "Quando os acessos de terceiros devem ser revogados?",
+      "a": "Imediatamente após o término do contrato ou da necessidade operacional.",
+      "choices": ["Na próxima revisão semestral.", "Em até 30 dias após o término do contrato.", "Somente a pedido do fornecedor."]
+    },
+    {
+      "id": "POL.SI.10-039",
+      "section": "4.7. Acesso de Terceiros e Fornecedores",
+      "page": 6,
+      "quote": "Quando um terceiro precisar de conta no domínio da AvantSoft, a conta é criada com perfil restrito ao necessário para a atividade (por exemplo, sem o serviço de e-mail) e segue as mesmas regras de aprovação, revisão e revogação.",
+      "q": "Como é criada a conta de um terceiro no domínio da AvantSoft?",
+      "a": "Com perfil restrito ao necessário para a atividade (por exemplo, sem o serviço de e-mail).",
+      "tf": { "s": "Contas de terceiros no domínio da AvantSoft são criadas com perfil restrito, por exemplo sem o serviço de e-mail.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-040",
+      "section": "4.8. Monitoramento e Registro de Acessos",
+      "page": 6,
+      "quote": "Os registros relacionados ao controle de acesso devem ser protegidos contra alteração indevida e mantidos pelo período definido na seção 5 desta Política.",
+      "q": "Como devem ser tratados os registros relacionados ao controle de acesso?",
+      "a": "Protegidos contra alteração indevida e mantidos pelo período definido na seção 5 (Gestão de Registros).",
+      "tf": { "s": "Sempre que tecnicamente viável, os sistemas e serviços em nuvem da AvantSoft devem possuir mecanismos de registro de atividades (logs).", "v": true }
+    },
+    {
+      "id": "POL.SI.10-041",
+      "section": "4.9. Gestão de Incidentes relacionados ao Controle de Acesso",
+      "page": 6,
+      "quote": "Qualquer suspeita ou identificação de uso indevido de credenciais, tentativa de acesso não autorizado ou falha no controle de acesso deve ser imediatamente comunicada pelo e-mail seguranca@avantsoft.com.br e tratada conforme o PRC.SI.03",
+      "q": "Como deve ser comunicada uma tentativa de acesso não autorizado?",
+      "a": "Imediatamente pelo e-mail seguranca@avantsoft.com.br, sendo tratada conforme o PRC.SI.03.",
+      "choices": ["Por chamado ao RH, em até 48 horas.", "Por mensagem ao CTO no chat.", "No relatório da revisão semestral."],
+      "cloze": { "text": "Suspeita de uso indevido de credenciais deve ser comunicada imediatamente pelo e-mail ___.", "a": "seguranca@avantsoft.com.br" }
+    },
+    {
+      "id": "POL.SI.10-042",
+      "section": "4.10. Proteção de Dados Pessoais no Controle de Acesso",
+      "page": 7,
+      "quote": "A concessão de acesso a dados pessoais deve observar os princípios de minimização e necessidade, em conformidade com a POL.SI.02 – Política de Privacidade e com a Lei nº 13.709/2018 (LGPD).",
+      "q": "Quais princípios devem ser observados na concessão de acesso a dados pessoais?",
+      "a": "Minimização e necessidade.",
+      "choices": ["Transparência e portabilidade.", "Disponibilidade e integridade.", "Publicidade e finalidade."],
+      "tf": { "s": "Sistemas que tratam dados pessoais devem possuir controle de acesso reforçado.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-043",
+      "section": "4.11. Exceções",
+      "page": 7,
+      "quote": "Quaisquer exceções às diretrizes estabelecidas nesta Política devem ser formalmente justificadas, aprovadas pelo Diretor de Operações (Gestor do SGSI) e registradas no sistema de chamados.",
+      "q": "Quem aprova exceções à Política de Controle de Acesso e onde são registradas?",
+      "a": "O Diretor de Operações (Gestor do SGSI); no sistema de chamados.",
+      "choices": ["O CTO; no FOR.SI.08.", "A Alta Direção; em ata.", "A Responsável de RH; no FOR.SI.03."]
+    },
+    {
+      "id": "POL.SI.10-044",
+      "section": "4.11. Exceções",
+      "page": 7,
+      "quote": "As exceções devem possuir prazo definido ou revisão ao menos anual e estar acompanhadas de controles compensatórios adequados, descritos no mesmo registro",
+      "q": "Quais condições uma exceção à Política de Controle de Acesso deve atender?",
+      "a": "Prazo definido ou revisão ao menos anual, e controles compensatórios adequados descritos no mesmo registro.",
+      "tf": { "s": "As exceções à Política de Controle de Acesso devem ser revisadas ao menos semestralmente.", "v": false }
+    },
+    {
+      "id": "POL.SI.10-045",
+      "section": "5. Gestão de Registros",
+      "page": 7,
+      "quote": "FOR.SI.08 – Matriz de Controle de Acesso | Diretor de Operações | Google Drive corporativo (SGSI) | Controle de acesso por usuário e senha; backup. | Enquanto vigente; versões anteriores retidas por 3 anos",
+      "q": "Qual é o tempo de retenção da FOR.SI.08 – Matriz de Controle de Acesso?",
+      "a": "Enquanto vigente; versões anteriores retidas por 3 anos.",
+      "choices": ["3 anos.", "Enquanto vigente; versões anteriores retidas por 1 ano.", "5 anos após a revisão."],
+      "tf": { "s": "A FOR.SI.08 é armazenada no Google Drive corporativo (SGSI).", "v": true }
+    },
+    {
+      "id": "POL.SI.10-046",
+      "section": "5. Gestão de Registros",
+      "page": 7,
+      "quote": "Registros de revisão periódica de acessos | Diretor de Operações | Sistema de chamados | Controle de acesso por usuário e senha; backup. | 3 anos",
+      "q": "Qual é o tempo de retenção dos registros de revisão periódica de acessos?",
+      "a": "3 anos.",
+      "choices": ["1 ano.", "6 meses.", "5 anos."],
+      "tf": { "s": "Os registros de concessão, alteração e revogação de acesso são retidos por 3 anos no sistema de chamados.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-047",
+      "section": "5. Gestão de Registros",
+      "page": 7,
+      "quote": "Registros de atividades de usuários privilegiados (logs) | CTO ou responsável de TI designado | Sistemas e provedores de nuvem utilizados pela AvantSoft | Controle de acesso restrito; proteção contra alteração indevida. | Conforme a retenção de cada plataforma; 3 anos quando viável",
+      "q": "Quem é responsável pelos registros de atividades de usuários privilegiados (logs) e qual sua retenção?",
+      "a": "O CTO ou responsável de TI designado; conforme a retenção de cada plataforma, 3 anos quando viável.",
+      "choices": ["O Diretor de Operações; 3 anos.", "A Responsável de RH; 1 ano.", "O CTO; 5 anos obrigatoriamente."]
+    },
+    {
+      "id": "POL.SI.10-048",
+      "section": "6. Validade e Gestão",
+      "page": 7,
+      "quote": "Este documento entra em vigor na data de sua aprovação e deve ser revisado anualmente [...]. O responsável pela sua gestão e atualização é o Diretor de Operações da AvantSoft, com apoio técnico do CTO.",
+      "q": "Quem é responsável pela gestão e atualização da Política de Controle de Acesso e com que frequência ela é revisada?",
+      "a": "O Diretor de Operações, com apoio técnico do CTO; revisão anual.",
+      "choices": ["O CTO; revisão semestral.", "O Gestor de RH; revisão bienal.", "A Alta Direção; revisão anual."],
+      "tf": { "s": "A Política de Controle de Acesso deve ser revisada anualmente.", "v": true }
+    },
+    {
+      "id": "POL.SI.10-049",
+      "section": "7. Histórico de Alterações",
+      "page": 8,
+      "quote": "Versão aprovada. [...] exceções com prazo ou revisão anual (4.11); registros e referências (2 e 5); escopo restrito a acessos lógicos (1).",
+      "q": "Segundo o histórico da versão 1.0, o escopo da Política de Controle de Acesso foi restrito a quê?",
+      "a": "A acessos lógicos.",
+      "choices": ["A acessos físicos.", "A acessos de terceiros.", "A acessos privilegiados."]
+    }
+  ]
+}

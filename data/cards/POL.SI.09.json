@@ -1,0 +1,334 @@
+{
+  "doc": "POL.SI.09",
+  "title": "Política de Descarte e Destruição",
+  "file": "POL.SI.09 - Política de Descarte e Destruição - v1.0 - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Gestor do SGSI",
+  "cards": [
+    {
+      "id": "POL.SI.09-001",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "Código: POL.SI.09 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é o código da Política de Descarte e Destruição?",
+      "a": "POL.SI.09.",
+      "choices": ["POL.SI.07.", "POL.SI.10.", "FOR.SI.07."],
+      "tf": { "s": "A Política de Descarte e Destruição é classificada como Interno.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-002",
+      "section": "1.1. Finalidade",
+      "page": 2,
+      "quote": "O objetivo desta Política é garantir que as informações armazenadas em equipamentos, mídias e ambientes tecnológicos da AvantSoft sejam eliminadas ou destruídas de forma segura antes de seu descarte, reutilização ou transferência, evitando o acesso indevido a informações.",
+      "q": "Qual é o objetivo da Política de Descarte e Destruição?",
+      "a": "Garantir que as informações em equipamentos, mídias e ambientes tecnológicos sejam eliminadas ou destruídas de forma segura antes do descarte, reutilização ou transferência, evitando acesso indevido.",
+      "tf": { "s": "A Política de Descarte e Destruição exige eliminação segura das informações apenas antes do descarte, não antes da reutilização.", "v": false }
+    },
+    {
+      "id": "POL.SI.09-003",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "abrange todos os equipamentos (incluindo notebooks e desktops com macOS, Windows e Linux), mídias de armazenamento, documentos em papel e ambientes tecnológicos (nuvem, máquinas virtuais e repositórios)",
+      "q": "Quais ambientes tecnológicos são citados no escopo da Política de Descarte e Destruição?",
+      "a": "Nuvem, máquinas virtuais e repositórios.",
+      "choices": ["Apenas servidores físicos.", "Apenas notebooks corporativos.", "Somente mídias removíveis."],
+      "tf": { "s": "Documentos em papel fazem parte do escopo da Política de Descarte e Destruição.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-004",
+      "section": "1.2. Escopo",
+      "page": 2,
+      "quote": "utilizados pela AvantSoft ou por seus colaboradores em regime de trabalho remoto, incluindo dispositivos próprios (BYOD) autorizados para uso profissional.",
+      "q": "Dispositivos BYOD estão no escopo da Política de Descarte e Destruição?",
+      "a": "Sim, quando autorizados para uso profissional.",
+      "tf": { "s": "Dispositivos próprios (BYOD) autorizados para uso profissional estão fora do escopo da Política de Descarte e Destruição.", "v": false }
+    },
+    {
+      "id": "POL.SI.09-005",
+      "section": "1.3. Usuários",
+      "page": 2,
+      "quote": "bem como o CTO, o responsável de TI designado, a Responsável de RH e o Gestor do SGSI, responsáveis pela definição, execução e verificação dos métodos de descarte e destruição.",
+      "q": "Quais papéis são responsáveis pela definição, execução e verificação dos métodos de descarte e destruição?",
+      "a": "O CTO, o responsável de TI designado, a Responsável de RH e o Gestor do SGSI.",
+      "choices": ["Apenas o CTO.", "Apenas o Diretor Financeiro e o Jurídico.", "A Alta Direção e os auditores externos."]
+    },
+    {
+      "id": "POL.SI.09-006",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "Norma ISO/IEC 27001:2022, Anexo A, controles A.7.10, A.7.14 e A.8.10",
+      "q": "Quais controles do Anexo A da ISO/IEC 27001:2022 são referenciados pela Política de Descarte e Destruição?",
+      "a": "A.7.10, A.7.14 e A.8.10.",
+      "choices": ["A.5.10, A.6.7 e A.8.1.", "A.5.15, A.5.18 e A.8.2.", "A.5.17, A.8.5 e A.8.12."],
+      "cloze": { "text": "Norma ISO/IEC 27001:2022, Anexo A, controles A.7.10, A.7.14 e ___.", "a": "A.8.10" }
+    },
+    {
+      "id": "POL.SI.09-007",
+      "section": "2. Documentos de Referência",
+      "page": 2,
+      "quote": "POL.SI.07 – Política de BYOD • PRC.RH.02 – Procedimento de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos",
+      "q": "Qual procedimento de RH é referenciado pela Política de Descarte e Destruição?",
+      "a": "PRC.RH.02 – Procedimento de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos.",
+      "choices": ["PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança.", "PRC.RH.01 – Procedimento de Admissão.", "FOR.SI.03 – Inventário de Ativos."],
+      "tf": { "s": "A Lei nº 13.709/2018 (LGPD) é referenciada pela Política de Descarte e Destruição.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-008",
+      "section": "3. Descarte e Destruição de Equipamentos e Mídias",
+      "page": 2,
+      "quote": "Todos os dados armazenados em equipamentos, mídias de armazenamento móvel e documentos em papel devem ser eliminados ou destruídos de forma segura antes de serem descartados, doados, vendidos ou reutilizados por outro colaborador.",
+      "q": "Quando os dados em equipamentos, mídias e papéis devem ser eliminados ou destruídos de forma segura?",
+      "a": "Antes de serem descartados, doados, vendidos ou reutilizados por outro colaborador.",
+      "tf": { "s": "Um notebook pode ser repassado a outro colaborador sem eliminação segura dos dados.", "v": false }
+    },
+    {
+      "id": "POL.SI.09-009",
+      "section": "3. Descarte e Destruição de Equipamentos e Mídias",
+      "page": 2,
+      "quote": "O responsável pela execução deve informar a Responsável de RH sobre a conclusão do processo, para que o FOR.SI.03 – Inventário de Ativos seja atualizado.",
+      "q": "A quem o responsável pela execução do descarte deve informar a conclusão do processo?",
+      "a": "À Responsável de RH, para atualizar o FOR.SI.03 – Inventário de Ativos.",
+      "choices": ["Ao CTO, para atualizar o MDM.", "Ao Gestor do SGSI, para atualizar o FOR.SI.07.", "Ao Diretor Financeiro, para baixa contábil."],
+      "cloze": { "text": "O responsável pela execução deve informar a ___ sobre a conclusão do processo, para que o FOR.SI.03 seja atualizado.", "a": "Responsável de RH" }
+    },
+    {
+      "id": "POL.SI.09-010",
+      "section": "3.1. Equipamentos e Ambientes Tecnológicos",
+      "page": 3,
+      "quote": "O apagamento seguro dos equipamentos corporativos é executado pelo CTO ou pelo responsável de TI designado, antes de seu descarte, doação, venda ou reutilização por outro colaborador",
+      "q": "Quem executa o apagamento seguro dos equipamentos corporativos?",
+      "a": "O CTO ou o responsável de TI designado.",
+      "choices": ["A Responsável de RH.", "O próprio colaborador.", "O Gestor do SGSI."],
+      "tf": { "s": "O apagamento seguro dos equipamentos corporativos é executado pela Responsável de RH.", "v": false }
+    },
+    {
+      "id": "POL.SI.09-011",
+      "section": "3.1. Equipamentos e Ambientes Tecnológicos",
+      "page": 3,
+      "quote": "Apagamento criptográfico: destruição da chave que protege o volume criptografado, tornando o conteúdo do disco permanentemente ilegível. Ideal para unidades SSD e NVMe.",
+      "q": "Qual método de apagamento seguro é indicado como ideal para unidades SSD e NVMe?",
+      "a": "Apagamento criptográfico.",
+      "choices": ["Sobrescrita completa.", "Formatação rápida.", "Destruição física."],
+      "cloze": { "text": "Apagamento criptográfico: destruição da ___ que protege o volume criptografado.", "a": "chave" }
+    },
+    {
+      "id": "POL.SI.09-012",
+      "section": "3.1. Equipamentos e Ambientes Tecnológicos",
+      "page": 3,
+      "quote": "Sobrescrita completa: gravação de dados (zeros ou padrões aleatórios) sobre toda a área utilizável do disco, eliminando o conteúdo anterior.",
+      "q": "Em que consiste o método de sobrescrita completa?",
+      "a": "Gravação de dados (zeros ou padrões aleatórios) sobre toda a área utilizável do disco.",
+      "choices": ["Destruição da chave de criptografia do volume.", "Exclusão lógica dos arquivos pela lixeira.", "Trituração física do disco."],
+      "tf": { "s": "A sobrescrita completa consiste na destruição da chave que protege o volume criptografado.", "v": false }
+    },
+    {
+      "id": "POL.SI.09-013",
+      "section": "3.1. Equipamentos e Ambientes Tecnológicos",
+      "page": 3,
+      "quote": "Após a execução de qualquer um dos métodos, o equipamento deve ser restaurado ao estado de fábrica e o sistema operacional reinstalado.",
+      "q": "O que deve ser feito com o equipamento após o apagamento seguro?",
+      "a": "Restaurá-lo ao estado de fábrica e reinstalar o sistema operacional.",
+      "tf": { "s": "Após o apagamento seguro, o equipamento deve ser restaurado ao estado de fábrica e o sistema operacional reinstalado.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-014",
+      "section": "3.1. Equipamentos e Ambientes Tecnológicos",
+      "page": 3,
+      "quote": "Equipamentos gerenciados por solução de MDM devem ser removidos da ferramenta antes do descarte.",
+      "q": "Quando um equipamento gerenciado por MDM deve ser removido da ferramenta?",
+      "a": "Antes do descarte.",
+      "choices": ["Após o descarte.", "Somente se houver incidente.", "Um ano após o descarte."]
+    },
+    {
+      "id": "POL.SI.09-015",
+      "section": "3.1. Equipamentos e Ambientes Tecnológicos",
+      "page": 3,
+      "quote": "Nos dispositivos pessoais (BYOD), a AvantSoft não executa o apagamento do equipamento: no desligamento, ou quando o dispositivo deixa de ser usado no trabalho, o colaborador remove os dados e acessos da AvantSoft e confirma a remoção por escrito",
+      "q": "Nos dispositivos pessoais (BYOD), quem remove os dados e acessos da AvantSoft no desligamento?",
+      "a": "O próprio colaborador, que confirma a remoção por escrito.",
+      "choices": ["O CTO, por apagamento criptográfico.", "A Responsável de RH, via MDM.", "Uma empresa terceirizada de descarte."],
+      "tf": { "s": "A AvantSoft executa o apagamento completo dos dispositivos pessoais (BYOD) no desligamento.", "v": false }
+    },
+    {
+      "id": "POL.SI.09-016",
+      "section": "3.1. Equipamentos e Ambientes Tecnológicos",
+      "page": 3,
+      "quote": "Máquinas virtuais, contêineres e ambientes em nuvem associados a projetos encerrados devem ser destruídos, incluindo cópias de segurança e snapshots vinculados, respeitados os prazos de retenção contratuais e legais aplicáveis.",
+      "q": "O que deve ser feito com máquinas virtuais, contêineres e ambientes em nuvem de projetos encerrados?",
+      "a": "Devem ser destruídos, incluindo cópias de segurança e snapshots, respeitados os prazos de retenção contratuais e legais.",
+      "tf": { "s": "Na destruição de ambientes em nuvem de projetos encerrados, os snapshots vinculados também devem ser destruídos.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-017",
+      "section": "3.2. Mídia de Armazenamento Móvel",
+      "page": 3,
+      "quote": "O uso de mídias removíveis (pen drives, cartões de memória e discos externos) para armazenar informações da AvantSoft deve ser evitado e, para informações Restritas ou Confidenciais, depende de autorização do Diretor de Operações, conforme a POL.SI.05",
+      "q": "Quem autoriza o uso de mídias removíveis para armazenar informações Restritas ou Confidenciais?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "O Gestor do SGSI.", "A Responsável de RH."],
+      "tf": { "s": "O uso de mídias removíveis para armazenar informações da AvantSoft deve ser evitado.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-018",
+      "section": "3.2. Mídia de Armazenamento Móvel",
+      "page": 3,
+      "quote": "Quando utilizadas, essas mídias devem ser apagadas por sobrescrita completa antes de reutilização ou descarte.",
+      "q": "Qual método deve ser usado para apagar mídias removíveis antes de reutilização ou descarte?",
+      "a": "Sobrescrita completa.",
+      "choices": ["Apagamento criptográfico.", "Formatação rápida.", "Exclusão lógica."],
+      "cloze": { "text": "Mídias removíveis devem ser apagadas por ___ antes de reutilização ou descarte.", "a": "sobrescrita completa" }
+    },
+    {
+      "id": "POL.SI.09-019",
+      "section": "3.2. Mídia de Armazenamento Móvel",
+      "page": 3,
+      "quote": "Caso a sobrescrita não seja possível, ou a mídia tenha armazenado informação classificada como Confidencial, ela deve ser fisicamente destruída.",
+      "q": "Em que situações uma mídia removível deve ser fisicamente destruída?",
+      "a": "Quando a sobrescrita não for possível ou a mídia tiver armazenado informação Confidencial.",
+      "tf": { "s": "Uma mídia removível que armazenou informação Confidencial pode ser reutilizada após sobrescrita completa.", "v": false }
+    },
+    {
+      "id": "POL.SI.09-020",
+      "section": "3.3. Mídia em Papel",
+      "page": 3,
+      "quote": "Documentos em papel contendo informações classificadas como Restrita ou Confidencial devem ser destruídos pelo próprio colaborador antes do descarte, em picotadora ou rasgados manualmente em pedaços pequenos, de modo que o conteúdo não possa ser lido.",
+      "q": "Quem destrói documentos em papel com informações Restritas ou Confidenciais e como?",
+      "a": "O próprio colaborador, em picotadora ou rasgando manualmente em pedaços pequenos.",
+      "choices": ["A Responsável de RH, por incineração.", "Uma empresa terceirizada certificada.", "O CTO, em picotadora central."],
+      "tf": { "s": "Documentos em papel com informação Restrita devem ser destruídos pelo próprio colaborador antes do descarte.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-021",
+      "section": "3.3. Mídia em Papel",
+      "page": 3,
+      "quote": "É proibido o descarte desses documentos em lixo comum sem fragmentação prévia.",
+      "q": "É permitido descartar em lixo comum documentos em papel Restritos ou Confidenciais?",
+      "a": "Não sem fragmentação prévia.",
+      "tf": { "s": "É permitido descartar documentos Confidenciais em lixo comum se forem dobrados.", "v": false }
+    },
+    {
+      "id": "POL.SI.09-022",
+      "section": "3.4. Eliminação e Destruição de Registros",
+      "page": 3,
+      "quote": "Devem ser mantidos registros de eliminação e destruição para todos os ativos que armazenaram informações classificadas como Restrita ou Confidencial, incluindo dados pessoais, e para os equipamentos que os processaram.",
+      "q": "Para quais ativos devem ser mantidos registros de eliminação e destruição?",
+      "a": "Para todos os ativos que armazenaram informações Restritas ou Confidenciais (incluindo dados pessoais) e para os equipamentos que os processaram.",
+      "choices": ["Apenas para equipamentos com valor acima de um limite.", "Apenas para documentos em papel.", "Para todos os ativos, inclusive os de uso Interno."]
+    },
+    {
+      "id": "POL.SI.09-023",
+      "section": "3.4. Eliminação e Destruição de Registros",
+      "page": 3,
+      "quote": "O registro deve conter, no mínimo: identificação do ativo, método utilizado, data, e responsável pela execução.",
+      "q": "Quais informações mínimas o registro de eliminação e destruição deve conter?",
+      "a": "Identificação do ativo, método utilizado, data e responsável pela execução.",
+      "tf": { "s": "O registro de eliminação e destruição deve conter, no mínimo, o método utilizado e a data.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-024",
+      "section": "3.4. Eliminação e Destruição de Registros",
+      "page": 3,
+      "quote": "O processo de eliminação ou destruição deve ser validado pelo Gestor do SGSI.",
+      "q": "Quem valida o processo de eliminação ou destruição?",
+      "a": "O Gestor do SGSI.",
+      "choices": ["O CTO.", "A Responsável de RH.", "O Diretor Financeiro."],
+      "tf": { "s": "O processo de eliminação ou destruição deve ser validado pelo CTO.", "v": false },
+      "cloze": { "text": "O processo de eliminação ou destruição deve ser validado pelo ___.", "a": "Gestor do SGSI" }
+    },
+    {
+      "id": "POL.SI.09-025",
+      "section": "3.4. Eliminação e Destruição de Registros",
+      "page": 4,
+      "quote": "o responsável pela execução deve fazer o registro no sistema de chamados, com os campos do FOR.SI.07 – Registro de Eliminação e Destruição (Anexo I desta Política), logo após a conclusão do processo. O Gestor do SGSI valida o registro no próprio chamado.",
+      "q": "Onde e quando o responsável pela execução registra a eliminação de um ativo com informação Restrita ou Confidencial?",
+      "a": "No sistema de chamados, com os campos do FOR.SI.07, logo após a conclusão do processo.",
+      "choices": ["No FOR.SI.03, ao fim de cada trimestre.", "Em planilha no Google Drive, ao fim do mês.", "Por e-mail ao Gestor do SGSI, em até 30 dias."],
+      "tf": { "s": "O Gestor do SGSI valida o registro de eliminação no próprio chamado.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-026",
+      "section": "3.4. Eliminação e Destruição de Registros",
+      "page": 4,
+      "quote": "Para os dispositivos pessoais, o registro é a confirmação assinada prevista no PRC.RH.02.",
+      "q": "Para dispositivos pessoais, qual é o registro de eliminação?",
+      "a": "A confirmação assinada prevista no PRC.RH.02.",
+      "choices": ["O FOR.SI.07 preenchido pelo CTO.", "O relatório do MDM.", "O FOR.SI.03 atualizado."]
+    },
+    {
+      "id": "POL.SI.09-027",
+      "section": "3.4. Eliminação e Destruição de Registros",
+      "page": 4,
+      "quote": "A eliminação de dados pessoais e de registros cujo prazo de retenção terminou, conforme os prazos do FOR.SI.03 – Inventário de Ativos (Inventário de Dados Pessoais) e das tabelas de gestão de registros dos documentos do SGSI, segue este item e é registrada da mesma forma.",
+      "q": "Como é tratada a eliminação de dados pessoais e registros cujo prazo de retenção terminou?",
+      "a": "Segue o item 3.4 e é registrada da mesma forma (sistema de chamados com os campos do FOR.SI.07).",
+      "tf": { "s": "Os prazos de retenção de dados pessoais constam no FOR.SI.03 – Inventário de Ativos (Inventário de Dados Pessoais).", "v": true }
+    },
+    {
+      "id": "POL.SI.09-028",
+      "section": "4. Gestão de Registros",
+      "page": 4,
+      "quote": "FOR.SI.07 – Registro de Eliminação e Destruição | Sistema de chamados | Gestor do SGSI | Controle de acesso por usuário e senha; backup. | 3 anos",
+      "q": "Qual é o tempo de retenção do FOR.SI.07 – Registro de Eliminação e Destruição?",
+      "a": "3 anos.",
+      "choices": ["1 ano.", "5 anos.", "10 anos."],
+      "tf": { "s": "O responsável pelo FOR.SI.07 – Registro de Eliminação e Destruição é o Gestor do SGSI.", "v": true },
+      "cloze": { "text": "O FOR.SI.07 – Registro de Eliminação e Destruição fica armazenado no ___, com retenção de 3 anos.", "a": "sistema de chamados" }
+    },
+    {
+      "id": "POL.SI.09-029",
+      "section": "5. Validade e Gestão de Documentos",
+      "page": 4,
+      "quote": "O proprietário do documento é o Gestor do SGSI, que deve verificar e, se necessário, atualizar o documento pelo menos uma vez por ano ou sempre que ocorrerem mudanças relevantes no parque de equipamentos ou nos ambientes tecnológicos da AvantSoft.",
+      "q": "Quem é o proprietário da Política de Descarte e Destruição?",
+      "a": "O Gestor do SGSI.",
+      "choices": ["O Diretor de Operações.", "O CTO.", "A Responsável de RH."],
+      "tf": { "s": "A Política de Descarte e Destruição deve ser verificada pelo menos uma vez por ano.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-030",
+      "section": "6. Histórico de Alterações",
+      "page": 4,
+      "quote": "09/09/2026 | 0.1 | Versão inicial, aprovada em 10/09/2026.",
+      "q": "Quando foi aprovada a versão inicial (0.1) da Política de Descarte e Destruição?",
+      "a": "10/09/2026.",
+      "choices": ["12/08/2026.", "16/12/2026.", "09/09/2026."]
+    },
+    {
+      "id": "POL.SI.09-031",
+      "section": "Anexo I – FOR.SI.07 – Registro de Eliminação e Destruição",
+      "page": 5,
+      "quote": "Tipo de ativo | ( ) Equipamento ( ) Mídia removível ( ) Documento em papel ( ) Ambiente em nuvem/VM",
+      "q": "Quais tipos de ativo podem ser assinalados no FOR.SI.07?",
+      "a": "Equipamento, mídia removível, documento em papel e ambiente em nuvem/VM.",
+      "tf": { "s": "O FOR.SI.07 inclui o campo \"Envolve dados pessoais?\".", "v": true }
+    },
+    {
+      "id": "POL.SI.09-032",
+      "section": "Anexo I – FOR.SI.07 – Registro de Eliminação e Destruição",
+      "page": 5,
+      "quote": "Método utilizado | ( ) Apagamento criptográfico ( ) Sobrescrita completa ( ) Fragmentação (papel) ( ) Destruição física da mídia ( ) Exclusão lógica (nuvem/VM)",
+      "q": "Qual método do FOR.SI.07 se aplica a ambientes em nuvem/VM?",
+      "a": "Exclusão lógica (nuvem/VM).",
+      "choices": ["Fragmentação.", "Destruição física da mídia.", "Sobrescrita completa."]
+    },
+    {
+      "id": "POL.SI.09-033",
+      "section": "Anexo I – FOR.SI.07 – Registro de Eliminação e Destruição",
+      "page": 5,
+      "quote": "Motivo | ( ) Desligamento ( ) Fim de vida útil ( ) Reutilização ( ) Defeito ( ) Perda/Furto ( ) Encerramento de projeto ( ) Outro: _______",
+      "q": "Cite motivos de eliminação previstos no FOR.SI.07.",
+      "a": "Desligamento, fim de vida útil, reutilização, defeito, perda/furto, encerramento de projeto ou outro.",
+      "tf": { "s": "Perda/Furto é um dos motivos previstos no FOR.SI.07.", "v": true }
+    },
+    {
+      "id": "POL.SI.09-034",
+      "section": "Anexo I – FOR.SI.07 – Registro de Eliminação e Destruição",
+      "page": 5,
+      "quote": "Classificação da informação armazenada | ( ) Uso Interno ( ) Restrita ( ) Confidencial",
+      "q": "Quais níveis de classificação da informação aparecem no FOR.SI.07?",
+      "a": "Uso Interno, Restrita e Confidencial.",
+      "choices": ["Público, Interno e Secreto.", "Baixo, Médio e Alto.", "Público, Restrita e Ultrassecreto."]
+    }
+  ]
+}

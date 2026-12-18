@@ -1,0 +1,618 @@
+{
+  "doc": "POL.SI.07",
+  "title": "Política de BYOD (Traga seu próprio dispositivo)",
+  "file": "POL.SI.07 - Política de BYOD.docx - Clicksign.pdf",
+  "version": "1.0",
+  "versionDate": "16/12/2026",
+  "owner": "Diretor de Operações",
+  "cards": [
+    {
+      "id": "POL.SI.07-001",
+      "section": "Cabeçalho",
+      "page": 1,
+      "quote": "POL.SI.07 | Versão: 1.0 | Data da versão: 16/12/2026 | Classificação: Interno",
+      "q": "Qual é a classificação da POL.SI.07 – Política de BYOD?",
+      "a": "Interno.",
+      "choices": ["Público.", "Restrito.", "Confidencial."],
+      "tf": { "s": "A Política de BYOD (POL.SI.07) é classificada como Interno.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-002",
+      "section": "Histórico de Alterações",
+      "page": 1,
+      "quote": "Autorização e registro conforme a prática, com o Anexo Contratual de Segurança no lugar do FOR.SI.07 (5 e 11)",
+      "q": "Na versão 1.0 da Política de BYOD, qual documento substituiu o FOR.SI.07 na autorização e registro?",
+      "a": "O Anexo Contratual de Segurança.",
+      "choices": ["O FOR.SI.03 – Inventário de Ativos.", "O PRC.RH.02.", "O DOC.SI.01 – Manual de Gestão do SGSI."],
+      "tf": { "s": "Na versão 1.0, o FOR.SI.07 passou a ser usado no lugar do Anexo Contratual de Segurança.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-003",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "Esta política visa assegurar a proteção da Confidencialidade, Integridade, Disponibilidade e Privacidade (CIDP) das informações corporativas e de clientes tratadas em dispositivos que não são de propriedade da empresa.",
+      "q": "O que significa a sigla CIDP usada na Política de BYOD?",
+      "a": "Confidencialidade, Integridade, Disponibilidade e Privacidade.",
+      "choices": ["Confidencialidade, Integridade, Disponibilidade e Proteção.", "Controle, Integridade, Disponibilidade e Privacidade.", "Confidencialidade, Identidade, Disponibilidade e Privacidade."],
+      "cloze": { "text": "A política visa assegurar a proteção da Confidencialidade, Integridade, Disponibilidade e ___ (CIDP) das informações.", "a": "Privacidade" }
+    },
+    {
+      "id": "POL.SI.07-004",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "Abrange todos os dispositivos pessoais — notebooks, desktops, smartphones e tablets — utilizados por colaboradores, estagiários e prestadores de serviço para acessar sistemas, informações ou ambientes corporativos da AvantSoft.",
+      "q": "Quais tipos de dispositivos pessoais são abrangidos pela Política de BYOD?",
+      "a": "Notebooks, desktops, smartphones e tablets.",
+      "choices": ["Apenas notebooks e smartphones.", "Apenas notebooks corporativos.", "Somente smartphones e tablets."],
+      "tf": { "s": "A Política de BYOD abrange apenas smartphones e tablets pessoais.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-005",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "Esta política aplica-se a todo o Sistema de Gestão da Segurança da Informação (SGSI) da AvantSoft, conforme definido no DOC.SI.01 – Manual de Gestão do SGSI.",
+      "q": "Em qual documento está definido o SGSI ao qual a Política de BYOD se aplica?",
+      "a": "DOC.SI.01 – Manual de Gestão do SGSI.",
+      "choices": ["POL.SI.01 – Política de Segurança da Informação.", "FOR.SI.03 – Inventário de Ativos.", "PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança."],
+      "tf": { "s": "A Política de BYOD aplica-se a todo o SGSI conforme definido no DOC.SI.01.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-006",
+      "section": "1. Finalidade, Escopo e Usuários",
+      "page": 3,
+      "quote": "bem como a Alta Direção, o Diretor de Operações (COO e Gestor do SGSI), o CTO e demais gestores responsáveis pela segurança da informação. Este documento também serve como referência para auditores internos e externos.",
+      "q": "Segundo a Política de BYOD, quem é o Gestor do SGSI?",
+      "a": "O Diretor de Operações (COO).",
+      "choices": ["O CTO.", "A Responsável de RH.", "O CEO (Alta Direção)."],
+      "tf": { "s": "A Política de BYOD também serve como referência para auditores internos e externos.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-007",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "Norma ABNT NBR ISO/IEC 27001:2022 – Cláusulas A.5.10 (Uso aceitável de informações e outros ativos associados), A.6.7 (Trabalho remoto) e A.8.1 (Dispositivos de usuário final).",
+      "q": "Quais controles da ISO/IEC 27001:2022 são referenciados pela Política de BYOD?",
+      "a": "A.5.10, A.6.7 e A.8.1.",
+      "choices": ["A.5.17, A.8.5 e A.8.10.", "A.5.15, A.5.18 e A.8.2.", "A.7.10, A.7.14 e A.8.10."],
+      "tf": { "s": "O controle A.6.7 da ISO/IEC 27001:2022, referenciado na Política de BYOD, trata de Trabalho remoto.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-008",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "A.8.1 (Dispositivos de usuário final).",
+      "q": "Na Política de BYOD, qual é o tema do controle A.8.1 da ISO/IEC 27001:2022?",
+      "a": "Dispositivos de usuário final.",
+      "choices": ["Trabalho remoto.", "Uso aceitável de informações e outros ativos associados.", "Informações de autenticação."],
+      "cloze": { "text": "A.8.1 (Dispositivos de ___ final).", "a": "usuário" }
+    },
+    {
+      "id": "POL.SI.07-009",
+      "section": "2. Documentos de Referência",
+      "page": 3,
+      "quote": "Lei nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais (LGPD).",
+      "q": "Qual lei brasileira é referenciada na Política de BYOD?",
+      "a": "Lei nº 13.709/2018 – LGPD.",
+      "choices": ["Lei nº 14.063/2020.", "Lei nº 12.965/2014 – Marco Civil da Internet.", "Lei nº 12.737/2012."],
+      "cloze": { "text": "Lei nº ___ – Lei Geral de Proteção de Dados Pessoais (LGPD).", "a": "13.709/2018" }
+    },
+    {
+      "id": "POL.SI.07-010",
+      "section": "2. Documentos de Referência",
+      "page": 4,
+      "quote": "PRC.RH.02 – Procedimento de Desligamento, Remoção de Acessos, Devolução e Descarte de Equipamentos",
+      "q": "Qual procedimento referenciado na Política de BYOD trata de desligamento, remoção de acessos, devolução e descarte de equipamentos?",
+      "a": "PRC.RH.02.",
+      "choices": ["PRC.SI.03.", "FOR.SI.03.", "POL.SI.06."],
+      "tf": { "s": "O PRC.SI.03 é o Procedimento de Gestão de Incidentes de Segurança.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-011",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "BYOD (Bring Your Own Device): prática em que o colaborador utiliza seu dispositivo pessoal (notebook, desktop, smartphone ou tablet) para execução de atividades profissionais da AvantSoft, mediante autorização formal.",
+      "q": "Segundo a definição de BYOD, sob qual condição o colaborador utiliza seu dispositivo pessoal para atividades profissionais?",
+      "a": "Mediante autorização formal.",
+      "choices": ["Livremente, sem autorização.", "Mediante reembolso da empresa.", "Somente com o MDM obrigatório instalado."],
+      "cloze": { "text": "BYOD é a prática em que o colaborador utiliza seu dispositivo pessoal para atividades profissionais da AvantSoft, mediante autorização ___.", "a": "formal" }
+    },
+    {
+      "id": "POL.SI.07-012",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "Dados corporativos: quaisquer informações pertencentes à AvantSoft ou a seus clientes, incluindo código-fonte, documentação de projetos, dados pessoais, credenciais de acesso, comunicações internas e artefatos de desenvolvimento.",
+      "q": "Segundo a Política de BYOD, o que são dados corporativos?",
+      "a": "Quaisquer informações pertencentes à AvantSoft ou a seus clientes (ex.: código-fonte, documentação, dados pessoais, credenciais, comunicações internas, artefatos de desenvolvimento).",
+      "tf": { "s": "Pela definição da Política de BYOD, credenciais de acesso e código-fonte são considerados dados corporativos.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-013",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "MDM (Mobile Device Management): solução de gerenciamento de dispositivos adotada pela AvantSoft (Mosyle) para aplicação remota de políticas de segurança, monitoramento e configuração.",
+      "q": "Qual é a solução de MDM adotada pela AvantSoft?",
+      "a": "Mosyle.",
+      "choices": ["Microsoft Intune.", "Jamf.", "Google Endpoint Management."],
+      "cloze": { "text": "MDM (Mobile Device Management): solução de gerenciamento de dispositivos adotada pela AvantSoft (___).", "a": "Mosyle" }
+    },
+    {
+      "id": "POL.SI.07-014",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "Wipe corporativo: exclusão seletiva dos dados corporativos armazenados no dispositivo pessoal, sem afetar os dados pessoais do colaborador.",
+      "q": "O que é o wipe corporativo, segundo a Política de BYOD?",
+      "a": "A exclusão seletiva dos dados corporativos no dispositivo pessoal, sem afetar os dados pessoais do colaborador.",
+      "tf": { "s": "O wipe corporativo apaga todos os dados do dispositivo pessoal, inclusive os dados pessoais do colaborador.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-015",
+      "section": "3. Definições",
+      "page": 4,
+      "quote": "ZTNA (Zero Trust Network Access): modelo de acesso seguro à rede que verifica continuamente a identidade e o contexto do dispositivo antes de conceder acesso a recursos corporativos.",
+      "q": "O que significa a sigla ZTNA?",
+      "a": "Zero Trust Network Access.",
+      "choices": ["Zero Trust Network Authentication.", "Zone Trusted Network Access.", "Zero Threat Network Analysis."],
+      "tf": { "s": "O ZTNA verifica continuamente a identidade e o contexto do dispositivo antes de conceder acesso a recursos corporativos.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-016",
+      "section": "4.1. Posição Institucional",
+      "page": 4,
+      "quote": "A AvantSoft permite amplamente o uso de dispositivos pessoais (BYOD) para fins de trabalho. Essa prática é parte do modelo operacional da empresa, considerando que a AvantSoft opera 100% em regime remoto",
+      "q": "Qual é a posição institucional da AvantSoft sobre o uso de BYOD?",
+      "a": "Permite amplamente o uso de dispositivos pessoais para fins de trabalho.",
+      "choices": ["Proíbe o uso de dispositivos pessoais.", "Permite apenas em casos excepcionais aprovados pelo CEO.", "Permite apenas smartphones pessoais."],
+      "tf": { "s": "A AvantSoft opera 100% em regime remoto.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-017",
+      "section": "4.1. Posição Institucional",
+      "page": 5,
+      "quote": "seu uso está condicionado ao cumprimento integral dos requisitos de segurança definidos nesta política e nas POL.SI.05 – Política de Uso Aceitável de Ativos e POL.SI.06 – Política de Dispositivo Móvel e Trabalho Remoto.",
+      "q": "Além da própria Política de BYOD, o uso de BYOD está condicionado ao cumprimento de quais políticas?",
+      "a": "POL.SI.05 e POL.SI.06.",
+      "choices": ["POL.SI.08 e POL.SI.09.", "POL.SI.01 e POL.SI.02.", "POL.SI.03 e POL.SI.10."]
+    },
+    {
+      "id": "POL.SI.07-018",
+      "section": "4.1. Posição Institucional",
+      "page": 5,
+      "quote": "A AvantSoft reserva-se o direito de negar ou revogar a autorização de uso de BYOD caso o dispositivo não atenda aos requisitos mínimos de segurança ou represente risco às informações da empresa ou de seus clientes.",
+      "q": "Em que casos a AvantSoft pode negar ou revogar a autorização de BYOD?",
+      "a": "Quando o dispositivo não atender aos requisitos mínimos de segurança ou representar risco às informações da empresa ou de clientes.",
+      "tf": { "s": "A AvantSoft reserva-se o direito de negar ou revogar a autorização de BYOD se o dispositivo representar risco às informações.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-019",
+      "section": "4.2. Propriedade dos Dados",
+      "page": 5,
+      "quote": "Todos os dados corporativos armazenados, processados ou acessíveis por meio de um dispositivo BYOD são de propriedade exclusiva da AvantSoft ou de seus clientes, conforme aplicável.",
+      "q": "De quem é a propriedade dos dados corporativos armazenados em um dispositivo BYOD?",
+      "a": "Exclusivamente da AvantSoft ou de seus clientes, conforme aplicável.",
+      "choices": ["Do colaborador, dono do dispositivo.", "Compartilhada entre o colaborador e a AvantSoft.", "Do fabricante do dispositivo."],
+      "tf": { "s": "O fato de os dados estarem em um dispositivo pessoal altera sua titularidade, passando a pertencer ao colaborador.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-020",
+      "section": "4.2. Propriedade dos Dados",
+      "page": 5,
+      "quote": "O colaborador reconhece que o uso do dispositivo pessoal para fins de trabalho não transfere à AvantSoft qualquer direito sobre o dispositivo em si",
+      "q": "O uso do dispositivo pessoal para trabalho transfere à AvantSoft algum direito sobre o dispositivo?",
+      "a": "Não. Não transfere qualquer direito sobre o dispositivo em si.",
+      "tf": { "s": "O uso de BYOD transfere à AvantSoft direitos sobre o dispositivo pessoal.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-021",
+      "section": "4.3. Ausência de Reembolso",
+      "page": 5,
+      "quote": "A AvantSoft não reembolsa, subsidia ou compensa financeiramente o uso de dispositivos pessoais para fins de trabalho. O colaborador que optar pelo BYOD assume integralmente os custos de aquisição, manutenção, reparo e substituição do equipamento.",
+      "q": "Quem arca com os custos de aquisição, manutenção, reparo e substituição de um dispositivo BYOD?",
+      "a": "O colaborador, integralmente.",
+      "choices": ["A AvantSoft, integralmente.", "A AvantSoft e o colaborador, em partes iguais.", "A AvantSoft, mediante reembolso anual."],
+      "tf": { "s": "A AvantSoft subsidia parcialmente o uso de dispositivos pessoais para trabalho.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-022",
+      "section": "4.3. Ausência de Reembolso",
+      "page": 5,
+      "quote": "A empresa não se responsabiliza por danos, perdas, furtos ou mau funcionamento de dispositivos pessoais, ainda que utilizados para atividades profissionais.",
+      "q": "A AvantSoft se responsabiliza por furto de um dispositivo pessoal usado para trabalho?",
+      "a": "Não. A empresa não se responsabiliza por danos, perdas, furtos ou mau funcionamento.",
+      "tf": { "s": "A AvantSoft não se responsabiliza por danos, perdas ou furtos de dispositivos pessoais, mesmo quando usados para trabalho.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-023",
+      "section": "5.1. Processo de Autorização",
+      "page": 5,
+      "quote": "O uso de dispositivo pessoal para fins de trabalho é definido na contratação e depende de autorização do Diretor de Operações (COO), que é dada pelo registro do dispositivo no FOR.SI.03 – Inventário de Ativos.",
+      "q": "Quem autoriza o uso de dispositivo pessoal para fins de trabalho (BYOD)?",
+      "a": "O Diretor de Operações (COO).",
+      "choices": ["O CTO.", "A Responsável de RH.", "A Alta Direção (CEO)."],
+      "tf": { "s": "A autorização de BYOD é dada pelo CTO por e-mail.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-024",
+      "section": "5.1. Processo de Autorização",
+      "page": 5,
+      "quote": "que é dada pelo registro do dispositivo no FOR.SI.03 – Inventário de Ativos.",
+      "q": "Como é formalizada a autorização do Diretor de Operações para uso de BYOD?",
+      "a": "Pelo registro do dispositivo no FOR.SI.03 – Inventário de Ativos.",
+      "choices": ["Pela assinatura do FOR.SI.07.", "Por e-mail para seguranca@avantsoft.com.br.", "Por abertura de chamado no Jira."],
+      "cloze": { "text": "A autorização do COO é dada pelo registro do dispositivo no ___ – Inventário de Ativos.", "a": "FOR.SI.03" }
+    },
+    {
+      "id": "POL.SI.07-025",
+      "section": "5.1. Processo de Autorização",
+      "page": 5,
+      "quote": "Na contratação, o colaborador informa à Responsável de RH o tipo de dispositivo, o modelo, o fabricante e o sistema operacional.",
+      "q": "Na contratação, a quem o colaborador informa o tipo, modelo, fabricante e sistema operacional do dispositivo BYOD?",
+      "a": "À Responsável de RH.",
+      "choices": ["Ao CTO.", "Ao Diretor de Operações.", "Ao gestor direto do projeto."]
+    },
+    {
+      "id": "POL.SI.07-026",
+      "section": "5.1. Processo de Autorização",
+      "page": 5,
+      "quote": "O colaborador instala o antivírus corporativo e comprova a criptografia de disco por captura de tela, e a Responsável de RH confere se o dispositivo atende aos requisitos mínimos de segurança",
+      "q": "Como o colaborador comprova a criptografia de disco no processo de autorização de BYOD?",
+      "a": "Por captura de tela.",
+      "choices": ["Por relatório do MDM.", "Por declaração assinada.", "Por inspeção presencial do CTO."],
+      "tf": { "s": "No processo de autorização, o colaborador comprova a criptografia de disco por captura de tela.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-027",
+      "section": "5.1. Processo de Autorização",
+      "page": 6,
+      "quote": "O colaborador assina o Anexo Contratual de Segurança, pelo qual declara ciência e aceite das políticas do SGSI, incluindo esta.",
+      "q": "Qual documento o colaborador assina para declarar ciência e aceite das políticas do SGSI no processo de BYOD?",
+      "a": "O Anexo Contratual de Segurança.",
+      "choices": ["O FOR.SI.07 – Termo de BYOD.", "O FOR.SI.03 – Inventário de Ativos.", "O Termo de Confidencialidade do cliente."],
+      "cloze": { "text": "O colaborador assina o ___, pelo qual declara ciência e aceite das políticas do SGSI.", "a": "Anexo Contratual de Segurança" }
+    },
+    {
+      "id": "POL.SI.07-028",
+      "section": "5.2. Registro e Controle",
+      "page": 6,
+      "quote": "O Diretor de Operações é responsável por manter a lista atualizada de dispositivos BYOD autorizados e de seus respectivos usuários. Essa lista é parte integrante do FOR.SI.03 – Inventário de Ativos",
+      "q": "Quem é responsável por manter a lista atualizada de dispositivos BYOD autorizados?",
+      "a": "O Diretor de Operações.",
+      "choices": ["O CTO.", "A Responsável de RH.", "Cada colaborador."]
+    },
+    {
+      "id": "POL.SI.07-029",
+      "section": "5.2. Registro e Controle",
+      "page": 6,
+      "quote": "Nome do colaborador (proprietário do dispositivo). Tipo, modelo e fabricante do equipamento. Sistema operacional e versão. Status do MDM (instalado/não instalado). Status do antivírus. Localização do colaborador.",
+      "q": "Quais informações mínimas a lista de dispositivos BYOD deve conter?",
+      "a": "Nome do colaborador; tipo, modelo e fabricante; sistema operacional e versão; status do MDM; status do antivírus; localização do colaborador.",
+      "tf": { "s": "A lista de dispositivos BYOD deve conter, no mínimo, o status do MDM (instalado/não instalado).", "v": true }
+    },
+    {
+      "id": "POL.SI.07-030",
+      "section": "5.2. Registro e Controle",
+      "page": 6,
+      "quote": "O inventário deve ser revisado pelo menos trimestralmente, ou sempre que houver alterações relevantes no parque de dispositivos.",
+      "q": "Com que frequência mínima o inventário de dispositivos BYOD deve ser revisado?",
+      "a": "Pelo menos trimestralmente.",
+      "choices": ["Pelo menos mensalmente.", "Pelo menos semestralmente.", "Pelo menos anualmente."],
+      "tf": { "s": "O inventário de dispositivos BYOD deve ser revisado pelo menos anualmente.", "v": false },
+      "cloze": { "text": "O inventário deve ser revisado pelo menos ___, ou sempre que houver alterações relevantes no parque de dispositivos.", "a": "trimestralmente" }
+    },
+    {
+      "id": "POL.SI.07-031",
+      "section": "6. Requisitos Obrigatórios de Segurança",
+      "page": 6,
+      "quote": "Preferencialmente possuir a solução de MDM (Mosyle) da AvantSoft instalada e ativa, permitindo a aplicação remota de políticas de segurança e o monitoramento do dispositivo, caso o proprietário do ativo permita.",
+      "q": "A instalação do MDM (Mosyle) em dispositivos BYOD é obrigatória?",
+      "a": "Não; é preferencial, caso o proprietário do ativo permita.",
+      "choices": ["Sim, é obrigatória em todos os dispositivos.", "Sim, apenas em smartphones.", "Não é permitida em dispositivos pessoais."],
+      "tf": { "s": "A Política de BYOD exige obrigatoriamente o MDM instalado em todo dispositivo pessoal.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-032",
+      "section": "6. Requisitos Obrigatórios de Segurança",
+      "page": 6,
+      "quote": "Possuir o antivírus corporativo fornecido pela AvantSoft instalado, ativo e atualizado.",
+      "q": "Qual requisito de antivírus se aplica a dispositivos BYOD?",
+      "a": "Possuir o antivírus corporativo fornecido pela AvantSoft instalado, ativo e atualizado.",
+      "tf": { "s": "Dispositivos BYOD devem possuir o antivírus corporativo fornecido pela AvantSoft instalado, ativo e atualizado.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-033",
+      "section": "6. Requisitos Obrigatórios de Segurança",
+      "page": 6,
+      "quote": "Possuir criptografia de disco completa habilitada (FileVault para macOS, BitLocker para Windows ou equivalente para Linux).",
+      "q": "Qual ferramenta de criptografia de disco é citada para dispositivos Windows na Política de BYOD?",
+      "a": "BitLocker.",
+      "choices": ["FileVault.", "VeraCrypt.", "LUKS."],
+      "cloze": { "text": "Possuir criptografia de disco completa habilitada (___ para macOS, BitLocker para Windows ou equivalente para Linux).", "a": "FileVault" }
+    },
+    {
+      "id": "POL.SI.07-034",
+      "section": "6. Requisitos Obrigatórios de Segurança",
+      "page": 7,
+      "quote": "Possuir proteção por senha, PIN, biometria ou outro mecanismo de bloqueio de tela, com bloqueio automático após período máximo de 5 minutos de inatividade.",
+      "q": "Após quanto tempo máximo de inatividade um dispositivo BYOD deve bloquear a tela automaticamente?",
+      "a": "5 minutos.",
+      "choices": ["10 minutos.", "15 minutos.", "2 minutos."],
+      "tf": { "s": "Dispositivos BYOD devem bloquear a tela automaticamente após no máximo 15 minutos de inatividade.", "v": false },
+      "cloze": { "text": "Bloqueio automático após período máximo de ___ minutos de inatividade.", "a": "5" }
+    },
+    {
+      "id": "POL.SI.07-035",
+      "section": "6. Requisitos Obrigatórios de Segurança",
+      "page": 7,
+      "quote": "Utilizar exclusivamente a solução de ZTNA designada pela AvantSoft para acesso a ambientes internos protegidos, quando o colaborador tiver esse acesso.",
+      "q": "Qual solução o dispositivo BYOD deve usar para acessar ambientes internos protegidos da AvantSoft?",
+      "a": "Exclusivamente a solução de ZTNA designada pela AvantSoft.",
+      "choices": ["Qualquer VPN comercial.", "Acesso direto via Wi-Fi doméstico.", "Área de trabalho remota pessoal."]
+    },
+    {
+      "id": "POL.SI.07-036",
+      "section": "6. Requisitos Obrigatórios de Segurança",
+      "page": 7,
+      "quote": "Não possuir softwares piratas, não licenciados ou de origem desconhecida instalados. [...] Manter o firewall do sistema operacional ativo.",
+      "q": "Além de antivírus, criptografia e bloqueio de tela, cite outros requisitos obrigatórios de segurança para BYOD.",
+      "a": "SO atualizado com os patches mais recentes, nenhum software pirata/não licenciado/de origem desconhecida, uso do ZTNA designado e firewall do SO ativo.",
+      "tf": { "s": "Dispositivos BYOD devem manter o firewall do sistema operacional ativo.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-037",
+      "section": "6. Requisitos Obrigatórios de Segurança",
+      "page": 7,
+      "quote": "Dispositivos que não atendam a qualquer destes requisitos não serão autorizados para uso como BYOD ou terão sua autorização suspensa até que a conformidade seja restabelecida.",
+      "q": "O que acontece com um dispositivo BYOD que deixa de atender a algum requisito obrigatório de segurança?",
+      "a": "Tem sua autorização suspensa até que a conformidade seja restabelecida.",
+      "choices": ["É apagado remotamente pelo MDM.", "Recebe uma advertência, mas continua autorizado.", "É confiscado pela empresa."]
+    },
+    {
+      "id": "POL.SI.07-038",
+      "section": "7.1. Uso Aceitável",
+      "page": 7,
+      "quote": "Realizar backup periódico dos dados corporativos nos repositórios oficiais da AvantSoft (GitHub, Google Workspace corporativo, Jira).",
+      "q": "Quais são os repositórios oficiais da AvantSoft citados para backup de dados corporativos?",
+      "a": "GitHub, Google Workspace corporativo e Jira.",
+      "choices": ["Google Drive pessoal, Dropbox e OneDrive.", "HD externo e pen drive.", "iCloud, GitHub e Slack."],
+      "tf": { "s": "O colaborador deve fazer backup dos dados corporativos em seu Google Drive pessoal.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-039",
+      "section": "7.1. Uso Aceitável",
+      "page": 7,
+      "quote": "Reportar imediatamente qualquer incidente de segurança pelo e-mail seguranca@avantsoft.com.br, conforme o PRC.SI.03 – Procedimento de Gestão de Incidentes de Segurança.",
+      "q": "Por qual canal o colaborador deve reportar incidentes de segurança envolvendo BYOD?",
+      "a": "Pelo e-mail seguranca@avantsoft.com.br.",
+      "choices": ["Por mensagem ao CTO no chat.", "Pelo sistema de chamados do RH.", "Por telefone ao Diretor de Operações."],
+      "cloze": { "text": "Reportar imediatamente qualquer incidente de segurança pelo e-mail ___.", "a": "seguranca@avantsoft.com.br" }
+    },
+    {
+      "id": "POL.SI.07-040",
+      "section": "7.1. Uso Aceitável",
+      "page": 7,
+      "quote": "Manter separação clara entre dados pessoais e dados corporativos sempre que possível.",
+      "q": "No uso aceitável de BYOD, o que o colaborador deve manter entre dados pessoais e corporativos?",
+      "a": "Separação clara, sempre que possível.",
+      "tf": { "s": "No uso aceitável de BYOD, o colaborador deve armazenar informações corporativas exclusivamente em repositórios, ferramentas e ambientes autorizados pela empresa.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-041",
+      "section": "7.2. Atividades Proibidas",
+      "page": 8,
+      "quote": "Armazenar informações classificadas da AvantSoft ou de clientes em serviços de armazenamento em nuvem pessoais (Google Drive pessoal, Dropbox pessoal, OneDrive pessoal ou similares).",
+      "q": "É permitido armazenar informações classificadas da AvantSoft no Dropbox pessoal de um dispositivo BYOD?",
+      "a": "Não. É expressamente proibido armazená-las em nuvens pessoais.",
+      "tf": { "s": "É permitido armazenar informações classificadas em nuvem pessoal desde que o disco esteja criptografado.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-042",
+      "section": "7.2. Atividades Proibidas",
+      "page": 8,
+      "quote": "Transferir dados corporativos ou de clientes para dispositivos não autorizados, mídias externas (pen drives, HDs externos) ou contas pessoais de e-mail.",
+      "q": "Para onde é proibido transferir dados corporativos ou de clientes a partir de um dispositivo BYOD?",
+      "a": "Para dispositivos não autorizados, mídias externas (pen drives, HDs externos) ou contas pessoais de e-mail.",
+      "tf": { "s": "Transferir dados corporativos para um pen drive é expressamente proibido no uso de BYOD.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-043",
+      "section": "7.2. Atividades Proibidas",
+      "page": 8,
+      "quote": "Desativar, desinstalar ou alterar as configurações do MDM, antivírus, ZTNA, criptografia de disco ou firewall sem autorização expressa do CTO.",
+      "q": "Quem pode autorizar expressamente a desativação ou alteração do MDM, antivírus, ZTNA, criptografia ou firewall em um dispositivo BYOD?",
+      "a": "O CTO.",
+      "choices": ["O Diretor de Operações.", "A Responsável de RH.", "O próprio colaborador."],
+      "tf": { "s": "Alterar as configurações do antivírus em um BYOD exige autorização expressa da Responsável de RH.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-044",
+      "section": "7.2. Atividades Proibidas",
+      "page": 8,
+      "quote": "Conectar o dispositivo a redes Wi-Fi públicas, abertas ou de confiança desconhecida para acessar ambientes internos protegidos da AvantSoft sem utilizar a solução de ZTNA.",
+      "q": "Em que condição é proibido usar Wi-Fi público para acessar ambientes internos protegidos da AvantSoft?",
+      "a": "Sem utilizar a solução de ZTNA.",
+      "choices": ["Sem MDM instalado.", "Fora do horário comercial.", "Sem autorização do RH."]
+    },
+    {
+      "id": "POL.SI.07-045",
+      "section": "7.2. Atividades Proibidas",
+      "page": 8,
+      "quote": "Armazenar senhas ou credenciais corporativas em locais não protegidos (arquivos de texto, notas desprotegidas ou qualquer local fora de um gerenciador de senhas homologado, conforme o item 8 da POL.SI.08 – Política de Senhas).",
+      "q": "Onde devem ficar senhas e credenciais corporativas em um dispositivo BYOD?",
+      "a": "Em um gerenciador de senhas homologado (item 8 da POL.SI.08).",
+      "choices": ["Em um arquivo de texto no desktop.", "Em notas do celular.", "No navegador pessoal."],
+      "tf": { "s": "Compartilhar o dispositivo BYOD com familiares para acesso a sistemas corporativos é expressamente proibido.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-046",
+      "section": "8.1. Acesso a Dados Corporativos",
+      "page": 8,
+      "quote": "A AvantSoft poderá solicitar ao colaborador o acesso, a visualização, a cópia ou a exclusão de dados corporativos armazenados no dispositivo BYOD, sempre mediante consentimento do colaborador.",
+      "q": "Sob qual condição a AvantSoft pode acessar, copiar ou excluir dados corporativos em um dispositivo BYOD?",
+      "a": "Sempre mediante consentimento do colaborador.",
+      "choices": ["A qualquer momento, sem aviso.", "Somente com ordem judicial.", "Mediante aprovação do CEO, sem consentimento."],
+      "tf": { "s": "A AvantSoft realiza acessos unilaterais ao equipamento pessoal quando necessário.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-047",
+      "section": "8.1. Acesso a Dados Corporativos",
+      "page": 8,
+      "quote": "A Responsável de RH, o CTO ou o responsável de TI designado estão autorizados a configurar e monitorar, por meio do console do antivírus corporativo, do MDM ou de outras ferramentas, exclusivamente os aspectos de segurança corporativa do dispositivo",
+      "q": "Quem está autorizado a configurar e monitorar os aspectos de segurança corporativa de um dispositivo BYOD?",
+      "a": "A Responsável de RH, o CTO ou o responsável de TI designado.",
+      "choices": ["Somente o Diretor de Operações.", "Somente a Alta Direção.", "Qualquer gestor de projeto."],
+      "tf": { "s": "O monitoramento de dispositivos BYOD se limita exclusivamente aos aspectos de segurança corporativa.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-048",
+      "section": "8.2. Remoção de Dados Corporativos",
+      "page": 9,
+      "quote": "Em caso de desligamento do colaborador, término do contrato de prestação de serviço, revogação da autorização de BYOD ou incidente de segurança, a AvantSoft solicitará ao colaborador que remova todos os dados corporativos de seu dispositivo pessoal.",
+      "q": "Em quais situações a AvantSoft solicitará a remoção dos dados corporativos de um dispositivo BYOD?",
+      "a": "Desligamento, término do contrato de prestação de serviço, revogação da autorização de BYOD ou incidente de segurança.",
+      "tf": { "s": "Um incidente de segurança é uma das situações em que a AvantSoft solicita a remoção dos dados corporativos do BYOD.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-049",
+      "section": "8.2. Remoção de Dados Corporativos",
+      "page": 9,
+      "quote": "O setor de RH notificará o colaborador sobre a necessidade de remoção dos dados corporativos, estabelecendo prazo máximo para conclusão.",
+      "q": "Quem notifica o colaborador sobre a necessidade de remover os dados corporativos do dispositivo BYOD?",
+      "a": "O setor de RH.",
+      "choices": ["O CTO.", "O Diretor de Operações.", "O jurídico."]
+    },
+    {
+      "id": "POL.SI.07-050",
+      "section": "8.2. Remoção de Dados Corporativos",
+      "page": 9,
+      "quote": "O colaborador deve confirmar formalmente ao setor de RH que a remoção foi realizada de forma completa.",
+      "q": "A quem o colaborador deve confirmar formalmente que removeu os dados corporativos do BYOD?",
+      "a": "Ao setor de RH.",
+      "choices": ["Ao CTO.", "Ao Diretor de Operações.", "Ao e-mail seguranca@avantsoft.com.br."],
+      "cloze": { "text": "O colaborador deve confirmar formalmente ao setor de ___ que a remoção foi realizada de forma completa.", "a": "RH" }
+    },
+    {
+      "id": "POL.SI.07-051",
+      "section": "8.2. Remoção de Dados Corporativos",
+      "page": 9,
+      "quote": "A remoção do dispositivo do console do antivírus corporativo e, quando aplicável, do MDM é feita após a confirmação da remoção dos dados e da revogação dos acessos corporativos, conforme o PRC.RH.02.",
+      "q": "Quando o dispositivo é removido do console do antivírus corporativo e do MDM?",
+      "a": "Após a confirmação da remoção dos dados e da revogação dos acessos corporativos, conforme o PRC.RH.02.",
+      "tf": { "s": "O dispositivo é removido do console do antivírus antes de o colaborador confirmar a remoção dos dados.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-052",
+      "section": "9. Descarte, Venda e Manutenção do Dispositivo",
+      "page": 9,
+      "quote": "O colaborador que utilize dispositivo pessoal para fins de trabalho na AvantSoft deve obrigatoriamente notificar o Diretor de Operações antes de:",
+      "q": "Quem o colaborador deve notificar antes de vender, doar, descartar ou enviar para manutenção um dispositivo BYOD?",
+      "a": "O Diretor de Operações.",
+      "choices": ["A Responsável de RH.", "O CTO.", "O gestor do projeto."],
+      "tf": { "s": "Antes de vender o dispositivo BYOD, o colaborador deve notificar o CTO.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-053",
+      "section": "9. Descarte, Venda e Manutenção do Dispositivo",
+      "page": 9,
+      "quote": "Vender ou doar o dispositivo BYOD a terceiros. Descartar ou destinar o dispositivo para reciclagem. Enviar o dispositivo para manutenção técnica realizada por terceiros (assistência técnica, loja autorizada ou profissional autônomo). Emprestar o dispositivo a outra pessoa por período prolongado.",
+      "q": "Quais ações exigem notificação prévia ao Diretor de Operações na Política de BYOD?",
+      "a": "Vender ou doar; descartar ou reciclar; enviar para manutenção por terceiros; emprestar por período prolongado.",
+      "tf": { "s": "Emprestar o dispositivo BYOD a outra pessoa por período prolongado exige notificação prévia ao Diretor de Operações.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-054",
+      "section": "9. Descarte, Venda e Manutenção do Dispositivo",
+      "page": 9,
+      "quote": "Antes de qualquer uma dessas ações, o colaborador deve garantir que todos os dados corporativos foram completamente removidos do dispositivo, incluindo dados em cache, tokens de sessão, credenciais salvas e configurações do MDM.",
+      "q": "Antes de vender ou descartar um dispositivo BYOD, o que deve ser completamente removido?",
+      "a": "Todos os dados corporativos, incluindo dados em cache, tokens de sessão, credenciais salvas e configurações do MDM.",
+      "tf": { "s": "O CTO ou o responsável de TI poderá auxiliar o colaborador na remoção dos dados corporativos antes do descarte.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-055",
+      "section": "9. Descarte, Venda e Manutenção do Dispositivo",
+      "page": 9,
+      "quote": "A não notificação prévia constitui violação desta política e sujeita o colaborador às sanções previstas no item 4.7 da POL.SI.01 – Política de Segurança da Informação.",
+      "q": "Onde estão previstas as sanções para quem não notifica previamente a venda ou descarte de um BYOD?",
+      "a": "No item 4.7 da POL.SI.01 – Política de Segurança da Informação.",
+      "choices": ["No item 7 do PRC.SI.03.", "No item 11 da POL.SI.08.", "No item 4.7 da POL.SI.05."],
+      "cloze": { "text": "A não notificação prévia sujeita o colaborador às sanções previstas no item ___ da POL.SI.01.", "a": "4.7" }
+    },
+    {
+      "id": "POL.SI.07-056",
+      "section": "10. Papéis e Responsabilidades",
+      "page": 10,
+      "quote": "Alta Direção (CEO) | Aprovar esta política; garantir recursos adequados para implementação dos controles de segurança em dispositivos BYOD.",
+      "q": "Qual é o papel da Alta Direção (CEO) na Política de BYOD?",
+      "a": "Aprovar a política e garantir recursos adequados para implementação dos controles de segurança em BYOD.",
+      "tf": { "s": "Cabe à Alta Direção (CEO) administrar o MDM (Mosyle).", "v": false }
+    },
+    {
+      "id": "POL.SI.07-057",
+      "section": "10. Papéis e Responsabilidades",
+      "page": 10,
+      "quote": "CTO / Responsável de TI | Avaliar se o dispositivo atende aos requisitos mínimos de segurança; administrar o MDM (Mosyle); configurar e monitorar aspectos de segurança nos dispositivos",
+      "q": "Quem administra o MDM (Mosyle), segundo a tabela de papéis da Política de BYOD?",
+      "a": "O CTO / Responsável de TI.",
+      "choices": ["A Responsável de RH.", "O Diretor de Operações.", "A Alta Direção (CEO)."]
+    },
+    {
+      "id": "POL.SI.07-058",
+      "section": "10. Papéis e Responsabilidades",
+      "page": 10,
+      "quote": "Responsável de RH | Registrar os dispositivos no inventário de ativos; conferir a instalação do antivírus corporativo e a comprovação da criptografia de disco; administrar o console do antivírus corporativo",
+      "q": "Quem administra o console do antivírus corporativo, segundo a Política de BYOD?",
+      "a": "A Responsável de RH.",
+      "choices": ["O CTO.", "O Diretor de Operações.", "O próprio colaborador."],
+      "tf": { "s": "A Responsável de RH registra os dispositivos no inventário de ativos.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-059",
+      "section": "10. Papéis e Responsabilidades",
+      "page": 10,
+      "quote": "Diretor de Operações / COO (Gestor do SGSI) | Autorizar o uso de BYOD; manter o inventário de dispositivos atualizado; coordenar a remoção de dados corporativos em desligamentos; monitorar a conformidade com esta política; gerenciar incidentes; revisar esta política periodicamente.",
+      "q": "Cite responsabilidades do Diretor de Operações na Política de BYOD.",
+      "a": "Autorizar o BYOD; manter o inventário atualizado; coordenar a remoção de dados em desligamentos; monitorar a conformidade; gerenciar incidentes; revisar a política.",
+      "tf": { "s": "Gerenciar incidentes é uma das responsabilidades do Diretor de Operações na Política de BYOD.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-060",
+      "section": "11. Gestão de Registros",
+      "page": 10,
+      "quote": "FOR.SI.03 – Inventário de Ativos (aba Workstations) | Google Drive corporativo | Diretor de Operações | Controle de acesso por usuário e senha; backup periódico | 3 anos",
+      "q": "Qual é o tempo de retenção do FOR.SI.03 – Inventário de Ativos (aba Workstations)?",
+      "a": "3 anos.",
+      "choices": ["1 ano.", "5 anos.", "3 anos após término do contrato."],
+      "cloze": { "text": "FOR.SI.03 – Inventário de Ativos (aba ___).", "a": "Workstations" }
+    },
+    {
+      "id": "POL.SI.07-061",
+      "section": "11. Gestão de Registros",
+      "page": 10,
+      "quote": "Anexo Contratual de Segurança assinado | Google Drive corporativo | Responsável de RH | Controle de acesso por usuário e senha; backup periódico | 3 anos após término do contrato",
+      "q": "Qual é o tempo de retenção do Anexo Contratual de Segurança assinado?",
+      "a": "3 anos após término do contrato.",
+      "choices": ["3 anos.", "5 anos após término do contrato.", "Enquanto durar o contrato."],
+      "tf": { "s": "O Anexo Contratual de Segurança assinado é retido por 3 anos após o término do contrato, sob responsabilidade da Responsável de RH.", "v": true }
+    },
+    {
+      "id": "POL.SI.07-062",
+      "section": "11. Gestão de Registros",
+      "page": 10,
+      "quote": "Confirmações de remoção de dados corporativos | Google Drive corporativo | Responsável de RH | Controle de acesso por usuário e senha; backup periódico | 3 anos",
+      "q": "Quem é responsável pelo registro das confirmações de remoção de dados corporativos?",
+      "a": "A Responsável de RH.",
+      "choices": ["O Diretor de Operações.", "O CTO.", "O colaborador desligado."],
+      "tf": { "s": "As confirmações de remoção de dados corporativos ficam armazenadas no sistema de chamados.", "v": false }
+    },
+    {
+      "id": "POL.SI.07-063",
+      "section": "12. Validade e Gestão de Documentos",
+      "page": 11,
+      "quote": "O proprietário do documento é o Diretor de Operações da AvantSoft, que deve verificar e, se necessário, atualizar o documento pelo menos uma vez a cada 12 meses",
+      "q": "Quem é o proprietário da Política de BYOD e com que frequência ela deve ser revisada?",
+      "a": "O Diretor de Operações; pelo menos uma vez a cada 12 meses.",
+      "choices": ["O CTO; a cada 6 meses.", "A Responsável de RH; a cada 24 meses.", "O CEO; a cada 12 meses."],
+      "tf": { "s": "A Política de BYOD deve ser revisada pelo menos uma vez a cada 24 meses.", "v": false },
+      "cloze": { "text": "O proprietário deve verificar e, se necessário, atualizar o documento pelo menos uma vez a cada ___ meses.", "a": "12" }
+    }
+  ]
+}
